@@ -33,6 +33,7 @@
 | [About](#about-the-tingen-web-service) |
 | [Features](#features)                  |
 | [Getting started](#getting-started)    |
+| [Support and security](#support-and-security) |
 | [How AI is used](#how-ai-is-used)      |
 | [Built with](#built-with)              |
 | [Related projects](#related-projects)  |
@@ -58,6 +59,11 @@ The **Tingen Web Service** is one such custom web service which includes various
 ## Getting started
 
 You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/README.md).
+
+## Support and security
+
+* Bugs and feature requests: [file or search GitHub Issues](docs/SUPPORT.md) before opening a new one.
+* Security vulnerabilities: do not report them publicly. Follow the [security policy](docs/SECURITY.md) instead.
 
 ## How AI is used
 

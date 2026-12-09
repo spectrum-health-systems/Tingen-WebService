@@ -8,9 +8,12 @@
 
 </div>
 
-## R26.9 - 2026-08-DD
+## R26.9 - 2026-08-31
 
 > Please see the [release notes](./rn/rn26.9.md) for more details.
+
+`CHANGED` Repository documentation: AGENTS.md routing table and agent-file links corrected  
+`CHANGED` README: support and security section added
 
 ## R26.8 - 2026-08-31
 
