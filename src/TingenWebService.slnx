@@ -6,4 +6,5 @@
     </Project>
   </Folder>
   <Project Path="TingenWebService.csproj" Id="40cd0800-3c3d-4aac-b2ed-85e35f1eaf31" />
+  <Project Path="TingenWebService.Tests/TingenWebService.Tests.csproj" />
 </Solution>
