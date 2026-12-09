@@ -18,6 +18,7 @@ AGENTS.override.md
 */AppData/Import/*
 */AppData/Export/*
 */AppData/Database/*
+*/AppData/TestLogs/*
 
 #### =======================================================
 #### Operating Systems

@@ -4,7 +4,7 @@ using TingenWebService.Core.Trove;
 namespace TingenWebService.Tests.Core.Trove
 {
     [TestClass]
-    public class RunningLogTests
+    public class RunningLogTests : TestBase
     {
         [TestMethod]
         public void ParseRequest_IncludesHeaderAndRequest()

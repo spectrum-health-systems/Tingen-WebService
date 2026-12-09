@@ -6,7 +6,7 @@ using TingenWebService.Du;
 namespace TingenWebService.Tests.Du
 {
     [TestClass]
-    public class DuDirectoryTests
+    public class DuDirectoryTests : TestBase
     {
         private string _root;
 

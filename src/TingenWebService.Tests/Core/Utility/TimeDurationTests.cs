@@ -5,7 +5,7 @@ using TingenWebService.Core.Utility;
 namespace TingenWebService.Tests.Core.Utility
 {
     [TestClass]
-    public class TimeDurationTests
+    public class TimeDurationTests : TestBase
     {
         [TestMethod]
         public void GetDuration_ReturnsElapsedTimeAndMilliseconds()

@@ -4,7 +4,7 @@ using TingenWebService.Core.Avatar;
 namespace TingenWebService.Tests.Core.Avatar
 {
     [TestClass]
-    public class AvatarScriptParameterTests
+    public class AvatarScriptParameterTests : TestBase
     {
         // The failure branch of WasSent() is not tested: it writes a primeval log to C:\Tingen_Data.
         [DataTestMethod]

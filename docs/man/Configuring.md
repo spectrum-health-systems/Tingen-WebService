@@ -11,7 +11,7 @@
   <br/>
   <br/>
 
-  ![RELEASE](https://img.shields.io/badge/Release-26.7-teal)
+  ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
 <h1>Configuring the Tingen Web Service</h1>
 

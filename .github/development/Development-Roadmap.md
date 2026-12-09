@@ -8,11 +8,10 @@
 | [Code](#code) |
 | [Features](#features) |
 
-***
-  
+---
+
 - [ ] Cleanup CHANGELOG.md and remaining Release Notes
 - [ ] Fix API documentation path in SHFB
-
 
 ## Code
 
@@ -28,6 +27,7 @@
 
 ## Features
 
+- [ ] Implement level 2/3 unit tests
 - [ ] Open Incident report functionality complete
   - [ ] Open Incident report thing - Pt name, involved, etc.
 - [ ] Logging
@@ -55,7 +55,7 @@
 - [ ] How to reset everything using the daily file
 - [ ] How to comment/uncomment primeval logs in source code files
 - [ ] Trace log levels
-    ```
+    ```text
     0 - No trace logs
     1 - Method entry
     2 - Method exit
@@ -69,7 +69,6 @@
     ```
 
 ### Project documentation
-
 
 ### Source code documentation
 

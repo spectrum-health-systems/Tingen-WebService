@@ -5,7 +5,7 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 namespace TingenWebService.Tests
 {
     [TestClass]
-    public class TingenWebServiceTests
+    public class TingenWebServiceTests : TestBase
     {
         [TestMethod]
         public void GetVersion_ReturnsVersionPrefixedWithVersionKeyword()

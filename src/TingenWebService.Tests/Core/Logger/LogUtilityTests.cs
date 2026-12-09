@@ -6,7 +6,7 @@ using TingenWebService.Core.Logger;
 namespace TingenWebService.Tests.Core.Logger
 {
     [TestClass]
-    public class LogUtilityTests
+    public class LogUtilityTests : TestBase
     {
         private string _root;
 

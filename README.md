@@ -11,7 +11,7 @@
 
   <h3>A custom web service for Netsmart's AvatarNX™ EHR platform</h3>
 
-  ![RELEASE](https://img.shields.io/badge/release-26.9-teal)&nbsp;
+  ![RELEASE](https://img.shields.io/badge/release-26.12-teal)&nbsp;
   ![STAGE](https://img.shields.io/badge/DEVELOPMENT-orange)&nbsp; <!-- Alpha = Red, Beta = Yellow, Stable = Green, Development = Orange -->
   ![LICENSE](https://img.shields.io/badge/license-apache-blue)&nbsp;
   ![Platform](https://img.shields.io/badge/platform-windows-lightgrey)&nbsp;
@@ -76,6 +76,8 @@ To run the tests:
 1. Open `src/TingenWebService.slnx` in Visual Studio.
 2. Build the solution.
 3. Run the tests from **Test Explorer** (**Test** > **Test Explorer**).
+
+Each test run writes its results to `src/AppData/TestLogs/YYMMDD-HHMMSS/results.log` (for example, `261209-145220`), with one line per test and a summary at the end. These logs are ignored by Git.
 
 > [!NOTE]  
 > The web service is a classic .NET Framework web project, so `dotnet build` and `dotnet test` cannot load it. Use Visual Studio, or Visual Studio's `MSBuild.exe` with the `-restore` option.

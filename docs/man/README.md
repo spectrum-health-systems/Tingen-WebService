@@ -9,7 +9,7 @@
   <br/>
   <br/>
   
-  ![RELEASE](https://img.shields.io/badge/Release-26.9-teal)
+  ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
 </div>
 

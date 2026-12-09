@@ -8,6 +8,15 @@
 
 </div>
 
+## R26.12 - 2026-12-09
+
+> Please see the [release notes](./rn/rn26.12.md) for more details.
+
+`ADDED` Unit test project (MSTest)  
+`ADDED` Test run logging to `AppData/TestLogs`  
+`CHANGED` Web service version to 26.12.0.0  
+`CHANGED` Repository documentation: agent guidance, protected projects rule, README testing section
+
 ## R26.9 - 2026-08-31
 
 > Please see the [release notes](./rn/rn26.9.md) for more details.

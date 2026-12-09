@@ -6,7 +6,7 @@ using TingenWebService.Du;
 namespace TingenWebService.Tests.Du
 {
     [TestClass]
-    public class DuJsonTests
+    public class DuJsonTests : TestBase
     {
         public class Sample
         {
