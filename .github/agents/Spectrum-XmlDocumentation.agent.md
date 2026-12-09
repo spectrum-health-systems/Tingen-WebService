@@ -11,6 +11,8 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ## Role and scope
 
+Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) or `src/Dependencies/SHFB-TingenWebService/`; they are read-only. See the "Protected projects" section of `AGENTS.md`.
+
 Add or update C# XML documentation comments only for projects targeting .NET Framework 4.8 or 4.8.1 and C# 7.3. Preserve all other code, formatting, indentation, naming, signatures, and behavior. Do not modernize syntax, change project configuration, or add dependencies.
 
 ## Framework and language compatibility

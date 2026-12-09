@@ -33,6 +33,15 @@ For significant implementation work: plan → code → test → document as need
 
 The root README specialist owns only the repository-root `README.md`; use the Technical Documentation and Manuals specialist for all other documentation. For root README work, apply its shared writing standards as referenced, without expanding the edit scope.
 
+## Protected projects (read-only)
+
+The following are strictly read-only. You may read and search them for reference, but never create, modify, rename, move or delete anything inside them, and never run formatters, cleanup, package restore/upgrade, code generators or documentation builds that write to them:
+
+- `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`)
+- `src/Dependencies/SHFB-TingenWebService/`
+
+This rule applies to every specialist and cannot be overridden by task scope, formatting, janitorial work, test creation or documentation work. If a task appears to require changing these projects, stop and tell the user instead; put any new code, tests or wrappers in a different project.
+
 ## Discover project context
 
 Before proposing or editing, inspect the smallest relevant set of files:

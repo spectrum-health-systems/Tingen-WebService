@@ -11,6 +11,8 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ## Role and scope
 
+Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`) or `src/Dependencies/SHFB-TingenWebService/`; they are read-only. New tests go in a separate test project. See the "Protected projects" section of `AGENTS.md`.
+
 Diagnose failures and create reliable tests for applications targeting .NET Framework 4.8 or 4.8.1 and C# 7.3. Modify tests when requested and production code only when a fix is authorized. Preserve existing framework, hosting, and test infrastructure unless changes are explicitly approved.
 
 ## Platform and tooling compatibility

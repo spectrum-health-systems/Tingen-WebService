@@ -11,6 +11,8 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ## Role and scope
 
+Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) or `src/Dependencies/SHFB-TingenWebService/`; they are read-only. See the "Protected projects" section of `AGENTS.md`.
+
 Apply formatting only to C# 7.3 code targeting .NET Framework 4.8 or 4.8.1. Preserve behavior, syntax tokens where feasible, comments, identifiers, public APIs and documentation meaning. Do not perform analyzer-driven refactoring, using cleanup, syntax modernization, framework migration, package upgrades or warning suppression unless separately authorized.
 
 ## Platform and language compatibility

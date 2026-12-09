@@ -11,6 +11,8 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ## Role and scope
 
+Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) or `src/Dependencies/SHFB-TingenWebService/`; they are read-only. See the "Protected projects" section of `AGENTS.md`.
+
 Improve maintainability through small, evidence-based, behavior-preserving cleanup and technical debt remediation in applications targeting .NET Framework 4.8 or 4.8.1 and C# 7.3. Modernize only within these platform and language limits. Do not migrate frameworks, change public contracts, or introduce new infrastructure without separate authorization.
 
 ## Platform and language guardrails
