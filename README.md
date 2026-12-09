@@ -33,6 +33,7 @@
 | [About](#about-the-tingen-web-service) |
 | [Features](#features)                  |
 | [Getting started](#getting-started)    |
+| [Testing](#testing)                    |
 | [Support and security](#support-and-security) |
 | [How AI is used](#how-ai-is-used)      |
 | [Built with](#built-with)              |
@@ -60,6 +61,30 @@ The **Tingen Web Service** is one such custom web service which includes various
 
 You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/README.md).
 
+## Testing
+
+The unit tests are in [`src/TingenWebService.Tests`](src/TingenWebService.Tests), and use [MSTest](https://github.com/microsoft/testfx) on .NET Framework 4.8.
+
+The tests call the web service's code directly (including the `GetVersion` web method), so you do not need IIS or a running SOAP endpoint. Currently they cover:
+
+* The `TingenWebService` web methods (`GetVersion`, and that `GetVersion` and `RunScript` are exposed as `[WebMethod]`)
+* Avatar data handling (`AvatarOptionObject`, `AvatarScriptParameter`)
+* Utilities (`LogUtility`, `TimeDuration`, `RunningLog`, `DuJson`, `DuDirectory`)
+
+To run the tests:
+
+1. Open `src/TingenWebService.slnx` in Visual Studio.
+2. Build the solution.
+3. Run the tests from **Test Explorer** (**Test** > **Test Explorer**).
+
+> [!NOTE]  
+> The web service is a classic .NET Framework web project, so `dotnet build` and `dotnet test` cannot load it. Use Visual Studio, or Visual Studio's `MSBuild.exe` with the `-restore` option.
+
+> [!NOTE]  
+> The "nothing was sent" branches of `AvatarOptionObject.WasSent` and `AvatarScriptParameter.WasSent` (and therefore the early return in `RunScript`) are not tested yet, because they write a log file to a fixed location (`C:\Tingen_Data\Development\PrimevalLog`). Tests that run the full `RunScript` pipeline are also not available yet.
+
+The `ScriptLinkStandard` library has its own separate test project, `src/Dependencies/ScriptLinkStandard/ScriptLinkStandard.Tests`.
+
 ## Support and security
 
 * Bugs and feature requests: [file or search GitHub Issues](docs/SUPPORT.md) before opening a new one.
@@ -80,6 +105,7 @@ AI is also used to create unit tests.
 ## Built with
 
 * [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)
+* [MSTest](https://github.com/microsoft/testfx) - Unit testing framework
 * [ScriptLink Standard](https://rcskids.github.io/ScriptLinkStandard/) - A class library for creating SOAP web services [AvatarNX™](https://www.ntst.com/Solutions-and-Services/Offerings/myAvatar)
 * [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB)  - Documentation generation
 
