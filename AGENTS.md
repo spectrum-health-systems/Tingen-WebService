@@ -23,9 +23,11 @@ Read this master file first, then the relevant specialist before acting. Special
 | Whitespace, formatting and style-only work | [Spectrum-CodeFormatting.agent.md](.github/agents/Spectrum-CodeFormatting.agent.md) |
 | Add or update C# XML comments | [Spectrum-XmlDocumentation.agent.md](.github/agents/Spectrum-XmlDocumentation.agent.md) |
 | Technical guides, manuals, non-root READMEs, operational docs | [Spectrum-TechnicalDocumentationAndManuals.agent.md](.github/agents/Spectrum-TechnicalDocumentationAndManuals.agent.md) |
-| Create, review or update the repository-root README.md | [Spectrum-RepositoryReadme.agent.md](.github/agents/Spectrum-RepositoryReadme.agent.md) |
+| Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
 | Project structure and runtime diagrams | [Spectrum-ProjectFlowcharts.agent.md](.github/agents/Spectrum-ProjectFlowcharts.agent.md) |
 | Cleanup, technical debt and behavior-preserving modernization | [Spectrum-DotnetJanitor.agent.md](.github/agents/Spectrum-DotnetJanitor.agent.md) |
+| Create, review or update the repository-root CHANGELOG.md | [Repository-Changelog.md](.github/agents/Repository-Changelog.md) |
+| Generate Git commit messages from staged changes or a description | [GitHub-CommitMessage.md](.github/agents/GitHub-CommitMessage.md) |
 
 For significant implementation work: plan → code → test → document as needed. Formatting is a separate pass when needed; janitorial work is not an automatic part of every task. Review-only requests never authorize edits. For pasted code edits, return the entire supplied file or the exact supplied selection, preserving its boundaries; if no edits are necessary, say so rather than repeating unchanged code. If a linked file cannot be read, disclose that limitation and work within the clearly authorized scope or request the file.
 

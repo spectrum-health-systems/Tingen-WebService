@@ -12,7 +12,7 @@
   <h3>A custom web service for Netsmart's AvatarNX™ EHR platform</h3>
 
   ![RELEASE](https://img.shields.io/badge/release-26.9-teal)&nbsp;
-  ![STAGE](https://img.shields.io/badge/DEVELOPMENT-red)&nbsp; <!-- Alpha = Red, Beta = Yellow, Stable = Green, Development = Orange -->
+  ![STAGE](https://img.shields.io/badge/DEVELOPMENT-orange)&nbsp; <!-- Alpha = Red, Beta = Yellow, Stable = Green, Development = Orange -->
   ![LICENSE](https://img.shields.io/badge/license-apache-blue)&nbsp;
   ![Platform](https://img.shields.io/badge/platform-windows-lightgrey)&nbsp;
 
@@ -33,6 +33,7 @@
 | [About](#about-the-tingen-web-service) |
 | [Features](#features)                  |
 | [Getting started](#getting-started)    |
+| [How AI is used](#how-ai-is-used)      |
 | [Built with](#built-with)              |
 | [Related projects](#related-projects)  |
 | [License](#license)                    |
@@ -53,11 +54,22 @@ The **Tingen Web Service** is one such custom web service which includes various
 * A solid foundation to build additional AvatarNX™ custom tools and utilities
 * Extremely customizable
 * Robust logging
-* ...and more!
 
 ## Getting started
 
 You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/README.md).
+
+## How AI is used
+
+AI is used to create the first drafts of the following documentation (which is then reviewed/modified by a real-life human being):
+
+  - Source code XML documentation
+  - Technical documentation (flowcharts, etc.)
+  - Manuals
+  - CHANGELOGS and Release Notes
+  - Repository README.md
+
+AI is also used to create unit tests.
 
 ## Built with
 
