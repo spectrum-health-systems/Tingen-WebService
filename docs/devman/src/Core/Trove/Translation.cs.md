@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
 
 # Translation.cs
 
-This diagram shows the structure of the `Translation` class and its nested `FormId` class in [Translation.cs](../../../../../src/Core/Trove/Translation.cs). The nested class maps form IDs to form names, and the outer class exports that map as a translation file.
+`Translation` exports the form ID mappings as JSON translation files. Its nested [FormId](./FormId.cs.md) class initializes the mapping, and `ExportTranslations()` chooses the corresponding catalog name and writes the mapping with `DuJson`. Both classes are declared in [Translation.cs](../../../../../src/Core/Trove/Translation.cs).
 
 ```mermaid
 classDiagram
@@ -10,9 +10,7 @@ classDiagram
         +ExportTranslations(string translationRoot)$ void
     }
 
-    class FormId {
-        +Dictionary~string, string~ ToFormName
-    }
+    class FormId
 
     class DuJson {
         +ExportFile(object jsonObject, string filePath, bool prettyJson)$ void
@@ -34,4 +32,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs

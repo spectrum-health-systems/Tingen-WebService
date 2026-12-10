@@ -15,6 +15,15 @@ Create accurate, practical documentation for contributors developing the Tingen 
 
 The manual is maintained as a set of linked Markdown pages. Use `docs/devman/README.md` as its contents page and update it whenever manual pages are added, removed, or renamed. Keep the project diagrams under `docs/devman/src/` and link to `src/README.md` from the manual index. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
 
+### Class reference coverage
+
+Maintain one class page for every first-party class compiled into `src/TingenWebService.csproj`.
+
+* Map namespaces beneath `TingenWebService` to folders under `docs/devman/src/`; the root namespace maps directly to `src/`. For example, `TingenWebService.Core.Session.Tracer` maps to `Core/Session/Tracer.cs.md`.
+* Name each page after the class (`%ClassName%.cs.md`), not necessarily the source file. Document nested and helper classes separately. Do not edit generated source; document generated classes from their source-of-generation where applicable.
+* Each page must link to the source, include a Mermaid class diagram, and provide a high-level explanation of the class's purpose and how it works. Describe its key responsibilities, data or control flow, and important collaborators. State explicitly when a class is empty or has no runtime behavior.
+* When application classes or namespaces are added, renamed, moved, or removed, add, rename, update, or remove the corresponding pages and repair all links. Keep `docs/devman/src/README.md` synchronized with the class pages.
+
 ### Project and platform context
 
 * Verify framework, language version, solution/project structure, tools, configuration, and hosting from the repository before documenting them. This project targets .NET Framework 4.8; do not assume ASP.NET Core or modern .NET conventions.

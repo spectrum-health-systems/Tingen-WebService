@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../../dev/devman/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService.asmx.cs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService
 
-# TingenWebService.asmx.cs
+# TingenWebService.cs
 
-This diagram shows the control flow of the `TingenWebService` entry class in [TingenWebService.asmx.cs](../../../src/TingenWebService.asmx.cs). It covers the two Avatar-facing web methods (`GetVersion()` and `RunScript()`) and the internal `StartApp()` method that builds the session.
+This class is the ASMX endpoint for Avatar requests. `GetVersion()` returns the assembly version; `RunScript()` validates the incoming OptionObject and script parameter, builds a session through `StartApp()`, parses the request, logs the session, and returns the completed OptionObject. The implementation is in [TingenWebService.asmx.cs](../../../src/TingenWebService.asmx.cs).
 
 ```mermaid
 flowchart TD
@@ -10,7 +10,7 @@ flowchart TD
 
     avatarRunScript([Avatar]) -->|"RunScript(sentOptObj, sentScriptParam)"| runScript
 
-    subgraph entry ["TingenWebService.asmx.cs"]
+    subgraph entry ["TingenWebService"]
         runScript["RunScript()"] --> wasSent{"AvatarOptionObject.WasSent and<br/>AvatarScriptParameter.WasSent?"}
         wasSent -->|No| returnEmpty["sentOptObj.ToReturnOptionObject(0, blank)"]
         wasSent -->|Yes| startApp["StartApp()"]
@@ -39,4 +39,4 @@ flowchart TD
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../../dev/devman/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService.asmx.cs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService

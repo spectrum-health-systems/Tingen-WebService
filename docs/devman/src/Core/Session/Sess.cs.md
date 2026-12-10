@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Sess.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Sess.cs
 
 # Sess.cs
 
-This diagram shows the classes in [Sess.cs](../../../../../src/Core/Session/Sess.cs). `Sess` holds everything a single request needs. `Tracer` and `ModuleSetting` are supporting classes in the same file.
+`Sess` is the per-request context passed through the service. `StartSession()` loads application settings, builds the Avatar OptionObject wrapper and tracer, and initializes the running log fields. The supporting [Tracer](./Tracer.cs.md) and [ModuleSetting](./ModuleSetting.cs.md) classes are documented separately; all three are declared in [Sess.cs](../../../../../src/Core/Session/Sess.cs).
 
 ```mermaid
 classDiagram
@@ -75,4 +75,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Sess.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Sess.cs
