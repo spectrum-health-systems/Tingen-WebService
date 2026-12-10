@@ -53,6 +53,29 @@ flowchart LR
 - [Sess.cs](./TingenWebService/Core/Session/Sess.cs.md): Structure of the session object and its supporting classes.
 - [SessUtility.cs](./TingenWebService/Core/Session/SessUtility.cs.md): Structure of the session maintenance class (currently empty).
 
+#### Trove
+
+- [Blueprint.cs](./TingenWebService/Core/Trove/Blueprint.cs.md): Structure of the blueprint template builders and exporter.
+- [Catalog.cs](./TingenWebService/Core/Trove/Catalog.cs.md): Structure of the folder and file name lists.
+- [ErrorMessage.cs](./TingenWebService/Core/Trove/ErrorMessage.cs.md): Structure of the generic error message builder.
+- [Redprint.cs](./TingenWebService/Core/Trove/Redprint.cs.md): Structure of the system log text builders.
+- [RunningLog.cs](./TingenWebService/Core/Trove/RunningLog.cs.md): Structure of the running log line formatters.
+- [SysMsg.cs](./TingenWebService/Core/Trove/SysMsg.cs.md): Structure of the numbered system messages.
+- [Translation.cs](./TingenWebService/Core/Trove/Translation.cs.md): Structure of the form ID translation map and exporter.
+
+#### Utility
+
+- [AvatarForm.cs](./TingenWebService/Core/Utility/AvatarForm.cs.md): Structure of the Avatar form ID translation helper.
+- [TimeDuration.cs](./TingenWebService/Core/Utility/TimeDuration.cs.md): Structure of the elapsed time calculation helper.
+
+### Module
+
+#### OpenIncident
+
+- [OpenIncidentEvent.cs](./TingenWebService/Module/OpenIncident/OpenIncidentEvent.cs.md): Placeholder for the OpenIncident events class (currently empty).
+- [OpenIncidentRequest.cs](./TingenWebService/Module/OpenIncident/OpenIncidentRequest.cs.md): Structure of the OpenIncident request entry point and bypass check.
+- [OpenIncidentSetting.cs](./TingenWebService/Module/OpenIncident/OpenIncidentSetting.cs.md): Structure of the OpenIncident settings class and its config loader.
+
 ***
 
 ❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ Diagrams and flowcharts
