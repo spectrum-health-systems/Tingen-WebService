@@ -11,7 +11,9 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ### Role and scope
 
-Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) or `src/Dependencies/SHFB-TingenWebService/`; they are read-only. See the "Protected projects" section of `AGENTS.md`.
+Follow the protected-project rules in `AGENTS.md` for every documentation change.
+
+For Tingen Web Service documentation, use the specialist agents listed in `AGENTS.md` (the development manual and the end-user manual) instead of this generic guide. They hold the project-specific rules.
 
 Produce accurate, audience-appropriate documentation for applications targeting .NET Framework 4.8 or 4.8.1 and C# 7.3. Limit edits to documentation; never modify implementation merely to match a manual. XML comments belong to the XML Documentation agent. Repository-root README.md belongs to [Repository-Readme.agent.md](Repository-Readme.agent.md); its specialist may reuse the writing standards below without expanding edit scope.
 

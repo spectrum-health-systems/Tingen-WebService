@@ -7,11 +7,23 @@
 
 # Tingen Web Service User Manual Agent
 
-Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the end-user manual in `docs/man/`. For developer documentation, use [Spectrum-TingenWebService-DevelopmentManual.md](Spectrum-TingenWebService-DevelopmentManual.md) instead.
+Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the end-user manual in `docs/man/`. For developer documentation, use [Spectrum-TingenWebService-DevelopmentManual.agent.md](Spectrum-TingenWebService-DevelopmentManual.agent.md) instead.
 
 ### Role and scope
 
 Write accurate, plain-language documentation for people who use the Tingen Web Service through AvatarNX™ and for the administrators who configure it. Keep edits within `docs/man/` unless the user asks for related navigation changes, such as a link in the repository README. Do not modify application source, project configuration, generated documentation, or deployment files.
+
+The protected projects in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) and `src/Dependencies/SHFB-TingenWebService/` are read-only. You may read them for reference, but never change anything in them. Apply the general writing standards in [Spectrum-TechnicalDocumentationAndManuals.agent.md](Spectrum-TechnicalDocumentationAndManuals.agent.md#standards) in addition to the rules below.
+
+### User task pages
+
+For a page that explains how to do something:
+
+* State who the page is for and what they need before they start, such as access to the Avatar system or the configuration folder.
+* Give numbered steps in the order the user performs them. Say what the user should see after each important step.
+* Describe the limitations of the feature and how to recover if a step goes wrong.
+* Warn before any action that changes configuration or interrupts the service, using a `> [!WARNING]` or `> [!CAUTION]` callout placed before the step.
+* Keep examples synthetic, with placeholder user IDs and folder paths.
 
 ### Audience and tone
 
