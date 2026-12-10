@@ -12,15 +12,72 @@
 
 ## Overview
 
-```mermaid
-flowchart LR
-    asmx["TingenWebService.asmx.cs<br/>(entry class)"] -->|"StartApp()"| runtime["RuntimeSetting<br/>(runtime values)"]
-    asmx -->|"Sess.StartSession()"| sess["Sess<br/>(session)"]
-    sess -->|"loads TingenWebService.config"| app["AppSetting<br/>(application settings)"]
+The map below shows the solution projects, the main application components, and the request path through the ASMX service. Grouping represents project and source boundaries; arrows show solution/project references or runtime flow.
 
-    click asmx "./TingenWebService/TingenWebService.asmx.cs.md" "View TingenWebService.asmx.cs diagram"
-    click runtime "./TingenWebService/Core/RuntimeSetting.cs.md" "View RuntimeSetting.cs diagram"
-    click app "./TingenWebService/Core/AppSetting.cs.md" "View AppSetting.cs diagram"
+```mermaid
+flowchart TD
+    avatar["AvatarNX client"] -->|"SOAP request"| hosting["IIS / ASP.NET ASMX hosting"]
+
+    subgraph repository["Tingen Web Service repository"]
+        subgraph solution["src/TingenWebService.slnx"]
+            subgraph web["TingenWebService.csproj<br/>ASP.NET ASMX / .NET Framework 4.8"]
+                endpoint["TingenWebService.asmx<br/>TingenWebService.asmx.cs"]
+
+                subgraph application["Application components"]
+                    avatarCore["Core.Avatar<br/>OptionObject and script parameter"]
+                    runtimeSettings["Core.RuntimeSetting"]
+                    appSettings["Core.AppSetting"]
+                    framework["Core.Framework<br/>FrameworkSetting / FrameworkUtility"]
+                    session["Core.Session<br/>Sess / SessUtility"]
+                    logging["Core.Logger<br/>LogEvent / LogUtility / LogComponents"]
+                    trove["Core.Trove<br/>messages / catalogs / templates"]
+                    utility["Core.Utility<br/>AvatarForm / TimeDuration"]
+                    du["Du<br/>file / directory / JSON helpers"]
+                    openIncident["Module.OpenIncident<br/>request / settings / event"]
+                end
+
+                subgraph content["Project content and configuration"]
+                    webConfig["Web.config<br/>Web.Debug.config / Web.Release.config"]
+                    appData["AppData<br/>XML documentation"]
+                    properties["Properties<br/>assembly metadata / settings"]
+                    packages["packages.config<br/>NuGet dependencies"]
+                end
+            end
+
+            tests["TingenWebService.Tests<br/>MSTest"]
+            scriptLink["Dependencies/ScriptLinkStandard<br/>ScriptLinkStandard class library"]
+            shfb["Dependencies/SHFB-TingenWebService<br/>Sandcastle documentation project"]
+        end
+
+        docs["docs<br/>manuals / development docs / diagrams"]
+    end
+
+    hosting --> endpoint
+    endpoint --> avatarCore
+    endpoint --> runtimeSettings
+    runtimeSettings --> framework
+    framework --> session
+    session --> avatarCore
+    session --> appSettings
+    avatarCore --> openIncident
+    session --> logging
+    openIncident --> logging
+    endpoint -->|"returns completed OptionObject"| avatar
+
+    web -->|"ProjectReference"| scriptLink
+    tests -->|"ProjectReference"| web
+    solution -.->|"listed; Debug solution build disabled"| shfb
+
+    click endpoint "./TingenWebService/TingenWebService.asmx.cs.md" "View TingenWebService.asmx.cs diagram"
+    click runtimeSettings "./TingenWebService/Core/RuntimeSetting.cs.md" "View RuntimeSetting.cs diagram"
+    click appSettings "./TingenWebService/Core/AppSetting.cs.md" "View AppSetting.cs diagram"
+    click avatarCore "./TingenWebService/Core/AvatarData/AvatarScriptParameter.cs.md" "View AvatarScriptParameter.cs diagram"
+    click framework "./TingenWebService/Core/Framework/FrameworkSetting.cs.md" "View FrameworkSetting.cs diagram"
+    click session "./TingenWebService/Core/Session/Sess.cs.md" "View Sess.cs diagram"
+    click logging "./TingenWebService/Core/Logger/LogEvent.cs.md" "View LogEvent.cs diagram"
+    click trove "./TingenWebService/Core/Trove/Blueprint.cs.md" "View Blueprint.cs diagram"
+    click utility "./TingenWebService/Core/Utility/AvatarForm.cs.md" "View AvatarForm.cs diagram"
+    click openIncident "./TingenWebService/Module/OpenIncident/OpenIncidentRequest.cs.md" "View OpenIncidentRequest.cs diagram"
 ```
 
 ## Tingen Web Service
