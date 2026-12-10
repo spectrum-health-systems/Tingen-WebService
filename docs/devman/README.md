@@ -1,0 +1,47 @@
+❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [Development resources](../dev/README.md) ❬ Development manual
+
+<div align="center">
+
+  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+
+  <h1>Development manual</h1>
+
+</div>
+
+This manual is for developers who build, test, and publish the Tingen Web Service. Start with the requirements, then read the stages and guidelines before you publish a build.
+
+| CONTENTS |
+|----------|
+| [Development requirements](#development-requirements) |
+| [Development stages](#development-stages) |
+| [Development guidelines](#development-guidelines) |
+| [Publish to UAT](#publish-to-uat) |
+| [Diagrams and flowcharts](#diagrams-and-flowcharts) |
+
+***
+
+## Development requirements
+
+Read [Requirements.md](./Requirements.md) for the .NET Framework, ScriptLink Standard, documentation tools, and Visual Studio workloads needed to develop the service.
+
+## Development stages
+
+Read [Stages.md](./Stages.md) for the development lifecycle and the order of work from planning through release.
+
+## Development guidelines
+
+Read [Guidelines.md](./Guidelines.md) for coding, documentation, and review conventions.
+
+## Publish to UAT
+
+Read [PublishToUat.md](./PublishToUat.md) for the steps to publish a build to the UAT environment. UAT and production are separate environments, so do not use these steps to publish to production.
+
+## Diagrams and flowcharts
+
+Read [src/README.md](./src/README.md) for the project overview flowchart and the class reference pages. Each class page includes a Mermaid class diagram and an explanation of what the class does.
+
+<br/>
+
+***
+
+❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [Development resources](../dev/README.md) ❬ Development manual
