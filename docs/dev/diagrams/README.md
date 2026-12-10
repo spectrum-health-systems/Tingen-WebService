@@ -10,12 +10,15 @@
 
 <br/>
 
+## Tingen Web Service
+
+- [TingenWebService.asmx.cs](./TingenWebService/TingenWebService.asmx.cs.md): Control flow for the `GetVersion()`, `RunScript()`, and `StartApp()` methods.
+
+### Core
+
+- [AppSetting.cs](./TingenWebService/Core/AppSetting.cs.md): Structure of the `TingenWebService.config` settings class.
+- [RuntimeSetting.cs](./TingenWebService/Core/RuntimeSetting.cs.md): Structure of the runtime settings class and its dependencies.
+
 ***
 
 ❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ Diagrams and flowcharts
-
-
-Create a Mermaid diagram for the following classes, and place them in `docs/dev/diagrams/TingenWebService/Core/*`:
-
-- RuntimeSetting.cs
-- AppSetting.cs
