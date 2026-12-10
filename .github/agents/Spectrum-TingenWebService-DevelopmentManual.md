@@ -13,7 +13,7 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agen
 
 Create accurate, practical documentation for contributors developing the Tingen Web Service. Keep edits within `docs/devman/` unless the user requests related navigation changes. Do not modify application source, project configuration, generated documentation, or deployment files to make the manual appear consistent.
 
-The manual is maintained as a set of linked Markdown pages. Use `docs/devman/README.md` as its contents page and update it whenever manual pages are added, removed, or renamed. Keep the project diagrams under `docs/devman/src/` and link to `src/README.md` from the manual index. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
+The manual is maintained as a set of linked Markdown pages. Use `docs/devman/README.md` as its contents page, which lists the requirements, stages, guidelines, Publish to UAT, and diagrams pages. Update it whenever manual pages are added, removed, or renamed. Keep the project diagrams under `docs/devman/src/` and link to `src/README.md` from the manual index. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
 
 ### Class reference coverage
 
@@ -36,7 +36,7 @@ Maintain one class page for every first-party class compiled into `src/TingenWeb
 
 * Write for a developer who may be new to the repository. State the task and prerequisites before steps; order procedures chronologically and describe expected outcomes and recovery where relevant.
 * Use this page template, matching `docs/devman/Requirements.md`:
-  * Header breadcrumb on one line, using `❰` and `❬` separators, ending with the current page name (for example `❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Development requirements`). Compute relative links from the page's depth.
+  * Header breadcrumb on one line, using `❰` and `❬` separators, ending with the current page name. For a page directly in `docs/devman/`, use `❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [Development resources](../dev/README.md) ❬ [Development manual](README.md) ❬ Development requirements`. For pages in `docs/devman/src/`, add one `../` for each extra folder level. Verify each breadcrumb and logo target exists from the page's folder.
   * Centered `<div align="center">` block containing the logo `<img>` (path relative to the page) and an `<h1>` page title.
   * Optional release badge and a `| CONTENTS |` table for longer pages, linking to each section heading.
   * Section headings separated by a `***` line, with a `<br/>` before the closing separator when the page ends.
