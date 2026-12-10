@@ -23,6 +23,7 @@ Read this master file first, then the relevant specialist before acting. Special
 | Whitespace, formatting and style-only work | [Spectrum-CodeFormatting.agent.md](.github/agents/Spectrum-CodeFormatting.agent.md) |
 | Add or update C# XML comments | [Spectrum-XmlDocumentation.agent.md](.github/agents/Spectrum-XmlDocumentation.agent.md) |
 | Create, review or update the development manual in `docs/devman/` | [Spectrum-TingenWebService-DevelopmentManual.md](.github/agents/Spectrum-TingenWebService-DevelopmentManual.md) |
+| Create, review or update the end-user manual in `docs/man/` | [Spectrum-TingenWebService-Manual.md](.github/agents/Spectrum-TingenWebService-Manual.md) |
 | Technical guides, manuals, non-root READMEs, operational docs | [Spectrum-TechnicalDocumentationAndManuals.agent.md](.github/agents/Spectrum-TechnicalDocumentationAndManuals.agent.md) |
 | Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
 | Project structure and runtime diagrams | [Spectrum-ProjectFlowcharts.agent.md](.github/agents/Spectrum-ProjectFlowcharts.agent.md) |
