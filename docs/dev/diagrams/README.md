@@ -10,6 +10,15 @@
 
 <br/>
 
+## Overview
+
+```mermaid
+flowchart LR
+    asmx["TingenWebService.asmx.cs<br/>(entry class)"] -->|"StartApp()"| runtime["RuntimeSetting<br/>(runtime values)"]
+    asmx -->|"Sess.StartSession()"| sess["Sess<br/>(session)"]
+    sess -->|"loads TingenWebService.config"| app["AppSetting<br/>(application settings)"]
+```
+
 ## Tingen Web Service
 
 - [TingenWebService.asmx.cs](./TingenWebService/TingenWebService.asmx.cs.md): Control flow for the `GetVersion()`, `RunScript()`, and `StartApp()` methods.
