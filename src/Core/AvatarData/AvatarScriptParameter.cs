@@ -28,10 +28,10 @@ namespace TingenWebService.Core.Avatar
         /// The <see cref="AvatarScriptParameter">Script Parameter</see> to verify.
         /// </param>
         /// <remarks>
-        /// <para>The <see cref="AvatarScriptParameter">Script Parameter</see> is required, so if Avatar didn't sendone, that's a big
+        /// <para>The <see cref="AvatarScriptParameter">Script Parameter</see> is required, so if Avatar didn't send one, that's a big
         /// mistake! <i>Big!</i> <i><b>Huge!</b></i><br/>
         /// <br/>
-        /// And by "big, huge mistake", I mean that the Tingen Web Service will log an error return an unmodified
+        /// And by "big, huge mistake", I mean that the Tingen Web Service will log an error and return an unmodified
         /// <see cref="AvatarOptionObject">OptionObject</see> back to Avatar. </para>
         /// </remarks>
         /// <returns>

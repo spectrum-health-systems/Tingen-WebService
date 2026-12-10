@@ -9,6 +9,7 @@ using TingenWebService.Du;
 
 namespace TingenWebService.Module.OpenIncident
 {
+    /// <summary>Represents the configuration settings for the OpenIncident module.</summary>
     public class OpenIncidentSetting
     {
         /// <summary>The OpenIncident Module operating mode.</summary>
@@ -121,14 +122,13 @@ namespace TingenWebService.Module.OpenIncident
         /// </remarks>
         public int UnknownUserDescriptionErrCode { get; set; }
 
-        /// <summary>Load the Tingen Web Service configuration from a file.</summary>
-        /// <param name="configPath">The path to the configuration file.</param>
-        /// <param name="traceLimit">The trace limit for logging.</param>
-        /// <param name="sessFolder">The session folder for logging.</param>
+        /// <summary>Loads the OpenIncident module configuration from a file.</summary>
         /// <remarks>
         /// If the configuration file does not exist, a new configuration file is created with default values.
         /// </remarks>
-        /// <returns>The loaded Tingen Web Service configuration.</returns>
+        /// <param name="configPath">The path to the configuration file.</param>
+        /// <param name="trc">The tracer object for logging.</param>
+        /// <returns>The loaded OpenIncident module configuration.</returns>
         internal static OpenIncidentSetting Load(string configPath, Tracer trc)
         {
             LogEvent.Trace(1, trc.Lmt, trc.Fld);
@@ -141,16 +141,13 @@ namespace TingenWebService.Module.OpenIncident
             }
 
             LogEvent.Trace(1, trc.Lmt, trc.Fld);
-            OpenIncidentSetting t = DuJson.ImportFile<OpenIncidentSetting>(configPath);
-            LogEvent.Trace(1, trc.Lmt, trc.Fld);
 
             return DuJson.ImportFile<OpenIncidentSetting>(configPath);
         }
 
-        /// <summary>Create a new Tingen Web Service configuration file.</summary>
+        /// <summary>Creates a new OpenIncident module configuration file with default values.</summary>
         /// <param name="configPath">The path to the configuration file.</param>
-        /// <param name="traceLimit">The trace limit for logging.</param>
-        /// <param name="sessFolder">The session folder for logging.</param>
+        /// <param name="trc">The tracer object for logging.</param>
         private static void Build(string configPath, Tracer trc)
         {
             LogEvent.Trace(1, trc.Lmt, trc.Fld);

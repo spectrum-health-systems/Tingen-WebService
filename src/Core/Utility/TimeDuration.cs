@@ -4,8 +4,15 @@ using System;
 
 namespace TingenWebService.Core.Utility
 {
+    /// <summary>Provides time duration calculations for session and trace logs.</summary>
     internal class TimeDuration
     {
+        /// <summary>Calculates the duration between two times.</summary>
+        /// <param name="start">The start time, in the <c>HHmmss</c> format.</param>
+        /// <param name="startMs">The start milliseconds, in the <c>fffffff</c> format.</param>
+        /// <param name="end">The end time, in the <c>HHmmss</c> format.</param>
+        /// <param name="endMs">The end milliseconds, in the <c>fffffff</c> format.</param>
+        /// <returns>The duration, in the <c>hh:mm:ss.fffffff</c> format.</returns>
         internal static string GetDuration(string start, string startMs, string end, string endMs)
         {
             //LogEvent.Primeval("PRELOG-TRACE-TimeDuration-GetDuration");

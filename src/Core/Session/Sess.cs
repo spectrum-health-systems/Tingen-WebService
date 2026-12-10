@@ -33,9 +33,11 @@ namespace TingenWebService.Core.Session
         /// <summary>The Tingen Web Service <see cref="Core.AppSetting"> configuration settings</see>.</summary>
         public AppSetting AppSetting { get; set; }
 
+        /// <summary>The module settings for the session.</summary>
         public ModuleSetting ModuleSetting { get; set; }
 
-        /// <remarks>Used to create the session folder.</remarks>
+        /// <summary>The script parameter sent from Avatar.</summary>
+        /// <remarks>Written to the session log.</remarks>
         public string SentScriptParameter { get; set; }
 
         /// <summary>The Avatar OptionObjects associated with the session.</summary>
@@ -47,11 +49,11 @@ namespace TingenWebService.Core.Session
         /// <summary>The folder path that will store session data.</summary>
         public string SessionFolder { get; set; }
 
-        /// <summary>Details about the session.</summary>
+        /// <summary>The running log for the session.</summary>
         /// <remarks>The running log.</remarks>
         public string RunningLog { get; set; }
 
-        /// <summary>Details about the session.</summary>
+        /// <summary>The running details for the session.</summary>
         /// <remarks>The running detail.</remarks>
         public string RunningDetail { get; set; }
 
@@ -83,13 +85,21 @@ namespace TingenWebService.Core.Session
         }
     }
 
+    /// <summary>Provides trace logging settings for a session.</summary>
     internal class Tracer
     {
         //LogEvent.Primeval("PRELOG-TRACE-Sess-StartSession");
 
+        /// <summary>The trace level limit. Trace logs above this level are not written.</summary>
         public int Lmt { get; set; }
+
+        /// <summary>The folder where trace logs are written.</summary>
         public string Fld { get; set; }
 
+        /// <summary>Builds a new tracer.</summary>
+        /// <param name="traceLimit">The trace level limit.</param>
+        /// <param name="sessionFolder">The folder where trace logs are written.</param>
+        /// <returns>A new tracer object.</returns>
         public static Tracer Build(int traceLimit, string sessionFolder)
         {
             return new Tracer()
@@ -100,8 +110,10 @@ namespace TingenWebService.Core.Session
         }
     }
 
+    /// <summary>Contains the module-specific settings for a session.</summary>
     public class ModuleSetting
     {
+        /// <summary>The OpenIncident module configuration.</summary>
         public OpenIncidentSetting OpenIncidentConfig { get; set; }
     }
 

@@ -36,11 +36,11 @@ namespace TingenWebService.Core.Avatar
         public OptionObject2015 CompleteOptionObject { get; set; }
 
         /// <summary>Initialize a new <see cref="AvatarOptionObject"/>.</summary>
-        /// <param name="sentOptionObject">The <see cref="SentOptionObject">OptionObject</see> sent from Avatar.</param>
         /// <remarks>
-        /// The <see cref="AvatarOptionObject"/> instance bundles all of the necessary OptionObjects that the Tingen Web
-        /// Service needs to process a request, all in a cute little package that laughs when tickled.
+        /// The <see cref="AvatarOptionObject"/> instance bundles all of the OptionObjects that the Tingen Web Service needs to
+        /// process a request. The <see cref="WorkerOptionObject"/> is a clone of the sent OptionObject.
         /// </remarks>
+        /// <param name="sentOptionObject">The <see cref="SentOptionObject">OptionObject</see> sent from Avatar.</param>
         /// <returns>A new instance of <see cref="AvatarOptionObject"/>.</returns>
         internal static AvatarOptionObject Build(OptionObject2015 sentOptionObject)
         {
@@ -61,15 +61,10 @@ namespace TingenWebService.Core.Avatar
         }
 
         /// <summary>Verify whether the <see cref="SentOptionObject">OptionObject</see> was sent from Avatar.</summary>
-        /// <param name="sentOptionObject">The <see cref="SentOptionObject">OptionObject</see> to verify.</param>
         /// <remarks>
-        /// <para>The <see cref="AvatarOptionObject">sent OptionObject</see> is required, so if Avatar didn't send one, it's game over,
-        /// man! <i>It's game over!</i><br/>
-        /// <br/>
-        /// And by "game over", I mean that the Tingen Web Service will log an error and return an unmodified
-        /// <see cref="AvatarOptionObject">OptionObject</see> back to Avatar.
-        /// </para>
+        /// The sent OptionObject is required. If Avatar did not send one, an error is logged and <c>false</c> is returned.
         /// </remarks>
+        /// <param name="sentOptionObject">The <see cref="SentOptionObject">OptionObject</see> to verify.</param>
         /// <returns><c>True</c> if an <see cref="AvatarOptionObject">OptionObject</see> was sent; otherwise, <c>false</c>.</returns>
         internal static bool WasSent(OptionObject2015 sentOptionObject)
         {
@@ -122,11 +117,12 @@ namespace TingenWebService.Core.Avatar
 
         /// <summary>Export a <see cref="OptionObject2015"/> as HTML and JSON formatted data.</summary>
         /// <remarks>This is primarily used for troubleshooting.</remarks>
-        /// <param name="sentOptionObject">The <see cref="AvatarOptionObject">OptionObject</see> sent from Avatar. </param>
+        /// <param name="sentOptionObject">The <see cref="AvatarOptionObject">OptionObject</see> sent from Avatar.</param>
         /// <param name="exportPath">The directory path where the exported files will be saved.</param>
+        /// <param name="trc">The tracer object for logging.</param>
         /// <example>
         /// <code>
-        /// AvatarOptionObject.ExportOptObj(sentOptionObject, @"C:\Tingen_Data\WebService\%AvatarSystem%\Export\");
+        /// AvatarOptionObject.ExportOptionObject(sentOptionObject, @"C:\Tingen_Data\WebService\%AvatarSystem%\Export\");
         /// //Exports:
         /// //C:\Tingen_Data\WebService\%AvatarSystem%\Export\OptionObject\20260515_103045.html
         /// //C:\Tingen_Data\WebService\%AvatarSystem%\Export\OptionObject\20260515_103045.json

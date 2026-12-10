@@ -3,6 +3,7 @@
 
 namespace TingenWebService.Core.Trove
 {
+    /// <summary>Builds the error messages written to the logs.</summary>
     internal class ErrorMessage
     {
         /// <summary>Generic error with message.</summary>

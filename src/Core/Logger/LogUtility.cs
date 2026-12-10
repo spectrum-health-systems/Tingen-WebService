@@ -9,6 +9,7 @@ using TingenWebService.Du;
 
 namespace TingenWebService.Core.Logger
 {
+    /// <summary>Provides utility methods for writing and maintaining log files.</summary>
     internal class LogUtility
     {
         /// <summary>Extracts the class name (without extension) from a full source file path.</summary>
@@ -63,7 +64,7 @@ namespace TingenWebService.Core.Logger
         /// LogUtility.AppendLocal(
         ///     @"C:\Tingen_Data\LIVE\AppData\History",
         ///     "2026-05-15.history",
-        ///     $"[{HistoryLog.Timestamp()}] Service started.{Environment.NewLine}");
+        ///     $"[{DateTime.Now:HH:mm:ss}] Service started.{Environment.NewLine}");
         /// </code>
         /// </example>
         internal static void AppendLocal(string fileFolder, string fileName, string fileContent)

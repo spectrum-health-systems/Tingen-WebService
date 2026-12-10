@@ -10,6 +10,8 @@ namespace TingenWebService.Core.Trove
     /// <remarks><include file='AppData/XmlDoc/TopicDoc.xml' path='Topics/Topic[@name="Trove"]/AboutRedprints/*'/></remarks>
     internal static class Redprint
     {
+        /// <summary>Build the daily log template.</summary>
+        /// <returns>The daily log template with placeholders for the log values.</returns>
         internal static string DailyLog() =>
             $"v~VERSION~BUILD~{Environment.NewLine}" +
             $"~STARTIME~{Environment.NewLine}" +

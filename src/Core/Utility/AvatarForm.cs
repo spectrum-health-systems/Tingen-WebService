@@ -9,6 +9,7 @@ using TingenWebService.Du;
 
 namespace TingenWebService.Core.Utility
 {
+    /// <summary>Provides form name translation for Avatar form requests.</summary>
     public class AvatarForm
     {
         /// <summary>Gets the form name from the translation table based on the original option ID sent by Avatar.</summary>
@@ -18,10 +19,10 @@ namespace TingenWebService.Core.Utility
         /// <remarks>
         /// This translates the FormId to the corresponding FormName using the translation table located at <c>FormIdToName.translation</c> in the translation path.
         /// </remarks>
-        /// <returns>The name of the form corresponding to the original option ID.</returns>
+        /// <returns>The name of the form corresponding to the original option ID, or an empty string if it cannot be translated.</returns>
         /// <example>
         /// <code>
-        /// var formName = AvatarScriptParameter.GetFormName(tngnWsvcSession);
+        /// var formName = AvatarForm.GetTranslatedName(translationPath, formId, trc);
         /// Console.WriteLine($"Resolved form name: {formName}");
         /// </code>
         /// </example>

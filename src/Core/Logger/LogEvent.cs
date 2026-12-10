@@ -163,7 +163,7 @@ namespace TingenWebService.Core.Logger
 
         /// <summary>Writes a trace log entry when the supplied trace level is within the configured limit.</summary>
         /// <remarks>
-        /// <include file='AppData/XmlDoc/Topics.xml' path='Topics/Topic[@name="Logger"]/TraceLogLevels/*'/>
+        /// <include file='AppData/XmlDoc/TopicDoc.xml' path='Topics/Topic[@name="Logger"]/TraceLogLevels/*'/>
         /// <br/> The <paramref name="classPath"/>, <paramref name="methodName"/>, and <paramref name="lineNumber"/>
         /// parameters are populated automatically by the compiler via caller-info attributes.
         /// </remarks>
@@ -179,7 +179,7 @@ namespace TingenWebService.Core.Logger
         /// </param>
         /// <example>
         /// <code>
-        /// LogEvent.Trace(9, TwsSession.TwsConfig.TraceLevelLimit, TwsSession.SessionFolder);
+        /// LogEvent.Trace(9, sess.Trc.Lmt, sess.Trc.Fld);
         /// </code>
         /// </example>
         internal static void Trace(int traceLevel, int levelLimit, string sessionFolder, [CallerFilePath] string classPath = "", [CallerMemberName] string methodName = "", [CallerLineNumber] int lineNumber = 0)

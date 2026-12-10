@@ -25,7 +25,7 @@ namespace TingenWebService.Core
 
         /// <summary>Trace level limit.</summary>
         /// <remarks>
-        /// LINKTO Logging/TraceLevelLimit documentation
+        /// <include file='AppData/XmlDoc/TopicDoc.xml' path='Topics/Topic[@name="Logger"]/TraceLogLevels/*'/>
         /// </remarks>
         public int TraceLimit { get; set; }
 
@@ -48,7 +48,7 @@ namespace TingenWebService.Core
         /// <summary>Indicates whether session logs should be written in Markdown format.</summary>
         public bool SessionLogMarkdownFormat { get; set; }
 
-        /// <summary>Session timeout is too damn high!</summary>
+        /// <summary>The session timeout, as a two-digit value (e.g., <c>05</c>), matched against the seconds portion of the session duration.</summary>
         public string SessionTimeout { get; set; }
 
         /// <summary>Indicates whether error logs should be written in plain text format.</summary>
@@ -78,11 +78,11 @@ namespace TingenWebService.Core
         /// <summary>The password used to authenticate with NTST web services.</summary>
         public string NtstWsvcPassword { get; set; }
 
-        /// <summary>Load the Tingen Web Service configuration from a file.</summary>
-        /// <param name="configPath">The path to the configuration file.</param>
+        /// <summary>Loads the Tingen Web Service configuration from a file.</summary>
         /// <remarks>
         /// If the configuration file does not exist, a new configuration file is created with default values.
         /// </remarks>
+        /// <param name="configPath">The path to the configuration file.</param>
         /// <returns>The loaded Tingen Web Service configuration.</returns>
         internal static AppSetting Load(string configPath)
         {
@@ -98,9 +98,8 @@ namespace TingenWebService.Core
             return DuJson.ImportFile<AppSetting>(configPath);
         }
 
-        /// <summary>Create a new Tingen Web Service configuration file.</summary>
+        /// <summary>Creates a new Tingen Web Service configuration file with default values.</summary>
         /// <param name="configPath">The path to the configuration file.</param>
-        /// <remarks>Add to redprint.</remarks>
         private static void Build(string configPath)
         {
             //LogEvent.Primeval("PRELOG-TRACE-AppSetting-Build");

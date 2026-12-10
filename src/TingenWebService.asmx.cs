@@ -25,8 +25,7 @@ namespace TingenWebService
         /// <br/>
         /// This is set in <c>Properties.AssemblyInfo.cs</c>.
         /// </remarks>
-        /// <returns>A string representing the current release.</returns>
-        /// <value>e.g., "R26.8.0.0"</value>
+        /// <value>The assembly version in <c>major.minor.build.revision</c> format, e.g., "26.12.0.0".</value>
         private static string _appVersion { get; set; } = Assembly.GetExecutingAssembly().GetName().Version.ToString();
 
         /// <summary>Initializes a Tingen Web Service session instance.</summary>
@@ -63,6 +62,7 @@ namespace TingenWebService
 
             if (!AvatarOptionObject.WasSent(sentOptObj) || !AvatarScriptParameter.WasSent(sentScriptParam))
             {
+                // TODO - What if the OptionObject wasn't sent?
                 return sentOptObj.ToReturnOptionObject(0, "");
             }
             else
@@ -86,7 +86,6 @@ namespace TingenWebService
         /// <param name="sentScriptParameter">The <see cref="AvatarScriptParameter.SentScriptParameter"/> sent from Avatar.</param>
         /// <remarks>
         /// <include file='AppData/XmlDoc/TopicDoc.xml' path='Topics/Topic[@name="Asmx"]/TheMagicOfStartApp/*'/>
-        /// This method is required by Avatar.
         /// </remarks>
         internal void StartApp(OptionObject2015 sentOptionObject, string sentScriptParameter)
         {

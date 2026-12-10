@@ -10,9 +10,8 @@ namespace TingenWebService.Core.Session
         /// <remarks>
         /// This maintenance is done for every session.
         /// </remarks>
-        /// <param name="rtConfig">The runtime configuration.</param>
-        /// <param name="twsFramework">The framework instance.</param>
-        /// <param name="twsConfig">The TWS configuration.</param>
+        /// <param name="runtimeSetting">The runtime configuration.</param>
+        /// <param name="frameworkSetting">The framework configuration.</param>
         internal static void InitializeNewSession(RuntimeSetting runtimeSetting, Framework.FrameworkSetting frameworkSetting)
         {
             //LogEvent.Primeval("PRELOG-TRACE-SessMaint-InitializeNewSession");

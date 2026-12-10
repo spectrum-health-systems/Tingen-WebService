@@ -26,7 +26,7 @@ namespace TingenWebService.Core.Trove
                 frameworkSetting.TranslationRoot
             };
 
-        /// <summary>Build the list of system logs that are created during the framework verification process.</summary>
+        /// <summary>Build the list of system log file names for the runtime and framework logs.</summary>
         /// <returns>A list of system log file names.</returns>
         internal static List<string> PreSystemLogFileNames() =>
             new List<string>
@@ -35,7 +35,7 @@ namespace TingenWebService.Core.Trove
                 "Framework",
             };
 
-        /// <summary>Build the list of system log file names.</summary>
+        /// <summary>Build the list of system log file names for the configuration and module logs.</summary>
         /// <returns>A list of system log file names.</returns>
         internal static List<string> PostSystemLogFileNames() =>
             new List<string>
@@ -55,6 +55,8 @@ namespace TingenWebService.Core.Trove
                 "SessLogMd"
             };
 
+        /// <summary>Build the list of translation file names.</summary>
+        /// <returns>A list of translation file names.</returns>
         internal static List<string> TranslationNames() =>
             new List<string>
             {
@@ -67,6 +69,8 @@ namespace TingenWebService.Core.Trove
         ////internal static string TranslateFormIdToName() =>
         ////    "INCIDENT1=OpenIncident";
 
+        /// <summary>Build the message indicating that translation files have been exported.</summary>
+        /// <returns>The translation files exported message.</returns>
         internal static string TranslationFilesExported() =>
             $"[Translation files built]{System.Environment.NewLine}";
     }

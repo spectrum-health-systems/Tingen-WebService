@@ -7,10 +7,10 @@ using TingenWebService.Du;
 
 namespace TingenWebService.Core.Trove
 {
-    /// <summary>Represents a JSON object used within the Tingen Web Service.</summary>
+    /// <summary>Contains the translation objects that are exported as JSON translation files.</summary>
     internal class Translation
     {
-        /// <summary>Represents a form ID mapping used within the JSON object.</summary>
+        /// <summary>Contains the form ID to form name translations.</summary>
         internal class FormId
         {
             /// <summary>Gets a dictionary mapping form IDs to form names.</summary>

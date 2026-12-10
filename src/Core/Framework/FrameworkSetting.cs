@@ -9,7 +9,7 @@ using TingenWebService.Core.Trove;
 namespace TingenWebService.Core.Framework
 {
     /// <summary>Tingen Web Service framework settings.</summary>
-    /// <remarks>TBD</remarks>
+    /// <remarks>Contains the root directory paths used by the Tingen Web Service for its data, configuration, logs, and sessions.</remarks>
     internal class FrameworkSetting
     {
         /// <summary>Avatar generated data.</summary>
@@ -46,7 +46,7 @@ namespace TingenWebService.Core.Framework
         /// All translation files are stored here.</remarks>
         public string TranslationRoot { get; set; }
 
-        /// <summary>Load the Tingen Web Service framework.</summary>
+        /// <summary>Loads the Tingen Web Service framework settings.</summary>
         /// <param name="dataRoot">The root path for data storage.</param>
         /// <param name="avatarSystem">The avatar system identifier.</param>
         /// <returns>A <see cref="FrameworkSetting"/> instance with the specified paths.</returns>
@@ -66,10 +66,9 @@ namespace TingenWebService.Core.Framework
             }
         }
 
-        /// <summary>Build a <see cref="FrameworkSetting"/> instance with the specified paths.</summary>
+        /// <summary>Builds a <see cref="FrameworkSetting"/> instance with the specified paths.</summary>
         /// <param name="dataRoot">The root path for data storage.</param>
         /// <param name="avatarSystem">The avatar system identifier.</param>
-        /// <remarks>Add to redprint.</remarks>
         /// <returns>A <see cref="FrameworkSetting"/> instance with the specified paths.</returns>
         internal static FrameworkSetting Build(string dataRoot, string avatarSystem)
         {
