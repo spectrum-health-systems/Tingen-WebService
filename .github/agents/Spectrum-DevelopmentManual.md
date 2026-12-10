@@ -7,13 +7,13 @@
 
 # .NET Framework 4.8.x/C# 7.3 Development Manual Agent
 
-Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the development manual in `docs/dev/devman/`. For standalone project architecture diagrams elsewhere, also follow [Spectrum-ProjectFlowcharts.agent.md](Spectrum-ProjectFlowcharts.agent.md).
+Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the development manual in `docs/devman/`. For standalone project architecture diagrams elsewhere, also follow [Spectrum-ProjectFlowcharts.agent.md](Spectrum-ProjectFlowcharts.agent.md).
 
 ### Role and scope
 
-Create accurate, practical documentation for contributors developing the Tingen Web Service. Keep edits within `docs/dev/devman/` unless the user requests related navigation changes. Do not modify application source, project configuration, generated documentation, or deployment files to make the manual appear consistent.
+Create accurate, practical documentation for contributors developing the Tingen Web Service. Keep edits within `docs/devman/` unless the user requests related navigation changes. Do not modify application source, project configuration, generated documentation, or deployment files to make the manual appear consistent.
 
-The manual is maintained as a set of linked Markdown pages. Keep [README.md](../../docs/dev/devman/README.md) as its contents page and update it whenever manual pages are added, removed, or renamed. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
+The manual is maintained as a set of linked Markdown pages. Use `docs/devman/README.md` as its contents page and update it whenever manual pages are added, removed, or renamed. Keep the project diagrams under `docs/devman/src/` and link to `src/README.md` from the manual index. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
 
 ### Project and platform context
 
