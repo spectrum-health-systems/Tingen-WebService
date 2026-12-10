@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ LogUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ LogUtility.cs
 
 # LogUtility.cs
 
-This diagram shows the structure of the `LogUtility` class in [LogUtility.cs](../../../../../../src/Core/Logger/LogUtility.cs). The class provides the file-writing helpers that the other logger classes use, and it recreates the system log files.
+This diagram shows the structure of the `LogUtility` class in [LogUtility.cs](../../../../../src/Core/Logger/LogUtility.cs). The class provides the file-writing helpers that the other logger classes use, and it recreates the system log files.
 
 ```mermaid
 classDiagram
@@ -49,4 +49,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ LogUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ LogUtility.cs

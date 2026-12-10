@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ RunningLog.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ RunningLog.cs
 
 # RunningLog.cs
 
-This diagram shows the structure of the `RunningLog` class in [RunningLog.cs](../../../../../../src/Core/Trove/RunningLog.cs). The class formats the lines that are added to the running log during a request.
+This diagram shows the structure of the `RunningLog` class in [RunningLog.cs](../../../../../src/Core/Trove/RunningLog.cs). The class formats the lines that are added to the running log during a request.
 
 ```mermaid
 classDiagram
@@ -29,4 +29,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ RunningLog.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ RunningLog.cs

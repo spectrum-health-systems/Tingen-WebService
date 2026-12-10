@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ AvatarScriptParameter.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AvatarScriptParameter.cs
 
 # AvatarScriptParameter.cs
 
-This diagram shows the structure of the `AvatarScriptParameter` class in [AvatarScriptParameter.cs](../../../../../../src/Core/AvatarData/AvatarScriptParameter.cs). The class validates the Avatar Script Parameter, then routes the request. Requests that start with `_` are treated as form requests.
+This diagram shows the structure of the `AvatarScriptParameter` class in [AvatarScriptParameter.cs](../../../../../src/Core/AvatarData/AvatarScriptParameter.cs). The class validates the Avatar Script Parameter, then routes the request. Requests that start with `_` are treated as form requests.
 
 ```mermaid
 classDiagram
@@ -40,4 +40,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ AvatarScriptParameter.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AvatarScriptParameter.cs

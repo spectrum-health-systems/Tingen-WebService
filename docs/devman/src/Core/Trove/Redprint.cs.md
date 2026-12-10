@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Redprint.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Redprint.cs
 
 # Redprint.cs
 
-This diagram shows the structure of the `Redprint` class in [Redprint.cs](../../../../../../src/Core/Trove/Redprint.cs). The class builds the text for the system log files that describe the runtime and framework settings.
+This diagram shows the structure of the `Redprint` class in [Redprint.cs](../../../../../src/Core/Trove/Redprint.cs). The class builds the text for the system log files that describe the runtime and framework settings.
 
 ```mermaid
 classDiagram
@@ -42,4 +42,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Redprint.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Redprint.cs

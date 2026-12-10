@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ AvatarOptionObject.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AvatarOptionObject.cs
 
 # AvatarOptionObject.cs
 
-This diagram shows the structure of the `AvatarOptionObject` class in [AvatarOptionObject.cs](../../../../../../src/Core/AvatarData/AvatarOptionObject.cs). The class bundles the OptionObjects that Avatar sends and that the web service returns.
+This diagram shows the structure of the `AvatarOptionObject` class in [AvatarOptionObject.cs](../../../../../src/Core/AvatarData/AvatarOptionObject.cs). The class bundles the OptionObjects that Avatar sends and that the web service returns.
 
 ```mermaid
 classDiagram
@@ -41,4 +41,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ AvatarOptionObject.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AvatarOptionObject.cs

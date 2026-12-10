@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ TingenWebService.asmx.cs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../../dev/devman/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService.asmx.cs
 
 # TingenWebService.asmx.cs
 
-This diagram shows the control flow of the `TingenWebService` entry class in [TingenWebService.asmx.cs](../../../../src/TingenWebService.asmx.cs). It covers the two Avatar-facing web methods (`GetVersion()` and `RunScript()`) and the internal `StartApp()` method that builds the session.
+This diagram shows the control flow of the `TingenWebService` entry class in [TingenWebService.asmx.cs](../../../src/TingenWebService.asmx.cs). It covers the two Avatar-facing web methods (`GetVersion()` and `RunScript()`) and the internal `StartApp()` method that builds the session.
 
 ```mermaid
 flowchart TD
@@ -39,4 +39,4 @@ flowchart TD
 
 ***
 
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ TingenWebService.asmx.cs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../../dev/devman/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService.asmx.cs

@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ ErrorMessage.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ ErrorMessage.cs
 
 # ErrorMessage.cs
 
-This diagram shows the structure of the `ErrorMessage` class in [ErrorMessage.cs](../../../../../../src/Core/Trove/ErrorMessage.cs). The class builds the standard error text that is written to the logs.
+This diagram shows the structure of the `ErrorMessage` class in [ErrorMessage.cs](../../../../../src/Core/Trove/ErrorMessage.cs). The class builds the standard error text that is written to the logs.
 
 ```mermaid
 classDiagram
@@ -33,4 +33,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ ErrorMessage.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ ErrorMessage.cs

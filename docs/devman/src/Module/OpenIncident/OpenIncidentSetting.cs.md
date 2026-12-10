@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ OpenIncidentSetting.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ OpenIncidentSetting.cs
 
 # OpenIncidentSetting.cs
 
-This diagram shows the structure of the `OpenIncidentSetting` class in [OpenIncidentSetting.cs](../../../../../../src/Module/OpenIncident/OpenIncidentSetting.cs). The class holds the OpenIncident module settings, and it loads them from `OpenIncident.config`, creating the file with default values when it is missing.
+This diagram shows the structure of the `OpenIncidentSetting` class in [OpenIncidentSetting.cs](../../../../../src/Module/OpenIncident/OpenIncidentSetting.cs). The class holds the OpenIncident module settings, and it loads them from `OpenIncident.config`, creating the file with default values when it is missing.
 
 ```mermaid
 classDiagram
@@ -49,4 +49,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ OpenIncidentSetting.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ OpenIncidentSetting.cs

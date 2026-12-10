@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ SysMsg.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ SysMsg.cs
 
 # SysMsg.cs
 
-This diagram shows the structure of the `SysMsg` class in [SysMsg.cs](../../../../../../src/Core/Trove/SysMsg.cs). The class holds the numbered system messages (`ERR1120`, `ERR1130`, `ERR1140`, `ERR1210`, and `Error7516`) and the pre-trace start message.
+This diagram shows the structure of the `SysMsg` class in [SysMsg.cs](../../../../../src/Core/Trove/SysMsg.cs). The class holds the numbered system messages (`ERR1120`, `ERR1130`, `ERR1140`, `ERR1210`, and `Error7516`) and the pre-trace start message.
 
 ```mermaid
 classDiagram
@@ -30,4 +30,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ SysMsg.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ SysMsg.cs

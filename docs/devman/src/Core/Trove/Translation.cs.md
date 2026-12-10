@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
 
 # Translation.cs
 
-This diagram shows the structure of the `Translation` class and its nested `FormId` class in [Translation.cs](../../../../../../src/Core/Trove/Translation.cs). The nested class maps form IDs to form names, and the outer class exports that map as a translation file.
+This diagram shows the structure of the `Translation` class and its nested `FormId` class in [Translation.cs](../../../../../src/Core/Trove/Translation.cs). The nested class maps form IDs to form names, and the outer class exports that map as a translation file.
 
 ```mermaid
 classDiagram
@@ -34,4 +34,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs

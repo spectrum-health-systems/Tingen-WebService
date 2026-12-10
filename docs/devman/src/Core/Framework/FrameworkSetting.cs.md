@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ FrameworkSetting.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ FrameworkSetting.cs
 
 # FrameworkSetting.cs
 
-This diagram shows the structure of the `FrameworkSetting` class in [FrameworkSetting.cs](../../../../../../src/Core/Framework/FrameworkSetting.cs). The class holds the root paths that the web service uses for its data, configuration, logs, and sessions.
+This diagram shows the structure of the `FrameworkSetting` class in [FrameworkSetting.cs](../../../../../src/Core/Framework/FrameworkSetting.cs). The class holds the root paths that the web service uses for its data, configuration, logs, and sessions.
 
 ```mermaid
 classDiagram
@@ -39,4 +39,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ FrameworkSetting.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ FrameworkSetting.cs

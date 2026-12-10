@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AppSetting.cs
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ AppSetting.cs
 
 # AppSetting.cs
 
-This diagram shows the structure of the `AppSetting` class in [AppSetting.cs](../../../../../src/Core/AppSetting.cs). The class maps to `TingenWebService.config` in the Avatar `Config` folder. `Sess.StartSession()` loads it for each session.
+This diagram shows the structure of the `AppSetting` class in [AppSetting.cs](../../../../src/Core/AppSetting.cs). The class maps to `TingenWebService.config` in the Avatar `Config` folder. `Sess.StartSession()` loads it for each session.
 
 ```mermaid
 classDiagram
@@ -49,4 +49,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ AppSetting.cs
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ AppSetting.cs

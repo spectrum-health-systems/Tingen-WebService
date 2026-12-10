@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ FrameworkUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ FrameworkUtility.cs
 
 # FrameworkUtility.cs
 
-This diagram shows the structure of the `FrameworkUtility` class in [FrameworkUtility.cs](../../../../../../src/Core/Framework/FrameworkUtility.cs). The class runs the daily check that confirms the framework folders, system logs, blueprints, and translation files are in place.
+This diagram shows the structure of the `FrameworkUtility` class in [FrameworkUtility.cs](../../../../../src/Core/Framework/FrameworkUtility.cs). The class runs the daily check that confirms the framework folders, system logs, blueprints, and translation files are in place.
 
 ```mermaid
 classDiagram
@@ -66,4 +66,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ FrameworkUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ FrameworkUtility.cs

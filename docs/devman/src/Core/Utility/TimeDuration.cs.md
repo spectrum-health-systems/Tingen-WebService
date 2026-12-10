@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ TimeDuration.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ TimeDuration.cs
 
 # TimeDuration.cs
 
-This diagram shows the structure of the `TimeDuration` class in [TimeDuration.cs](../../../../../../src/Core/Utility/TimeDuration.cs). The class calculates the elapsed time between two timestamps for the framework.
+This diagram shows the structure of the `TimeDuration` class in [TimeDuration.cs](../../../../../src/Core/Utility/TimeDuration.cs). The class calculates the elapsed time between two timestamps for the framework.
 
 ```mermaid
 classDiagram
@@ -24,4 +24,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ TimeDuration.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ TimeDuration.cs

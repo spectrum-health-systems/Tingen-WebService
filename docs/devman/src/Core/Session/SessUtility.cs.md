@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ SessUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ SessUtility.cs
 
 # SessUtility.cs
 
-This diagram shows the structure of the `SessUtility` class in [SessUtility.cs](../../../../../../src/Core/Session/SessUtility.cs). The class is meant to run session maintenance, but it currently does nothing.
+This diagram shows the structure of the `SessUtility` class in [SessUtility.cs](../../../../../src/Core/Session/SessUtility.cs). The class is meant to run session maintenance, but it currently does nothing.
 
 ```mermaid
 classDiagram
@@ -27,4 +27,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ SessUtility.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ SessUtility.cs

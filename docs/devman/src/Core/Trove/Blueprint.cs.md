@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Blueprint.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Blueprint.cs
 
 # Blueprint.cs
 
-This diagram shows the structure of the `Blueprint` class in [Blueprint.cs](../../../../../../src/Core/Trove/Blueprint.cs). The class builds the text for the error, session, and markdown log templates, and it exports those templates as files when they are missing.
+This diagram shows the structure of the `Blueprint` class in [Blueprint.cs](../../../../../src/Core/Trove/Blueprint.cs). The class builds the text for the error, session, and markdown log templates, and it exports those templates as files when they are missing.
 
 ```mermaid
 classDiagram
@@ -37,4 +37,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Blueprint.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Blueprint.cs

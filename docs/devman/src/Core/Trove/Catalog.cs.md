@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Catalog.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Catalog.cs
 
 # Catalog.cs
 
-This diagram shows the structure of the `Catalog` class in [Catalog.cs](../../../../../../src/Core/Trove/Catalog.cs). The class lists the folders and file names the framework uses, and it reports when translation files have been exported.
+This diagram shows the structure of the `Catalog` class in [Catalog.cs](../../../../../src/Core/Trove/Catalog.cs). The class lists the folders and file names the framework uses, and it reports when translation files have been exported.
 
 ```mermaid
 classDiagram
@@ -41,4 +41,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Development manual](../../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../../README.md) ❬ Catalog.cs
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Development manual](../../../../dev/devman/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Catalog.cs
