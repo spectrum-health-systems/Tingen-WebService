@@ -13,3 +13,9 @@
 ***
 
 ❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ Diagrams and flowcharts
+
+
+Create a Mermaid diagram for the following classes, and place them in `docs/dev/diagrams/TingenWebService/Core/*`:
+
+- RuntimeSetting.cs
+- AppSetting.cs
