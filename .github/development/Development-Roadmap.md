@@ -13,6 +13,13 @@
 - [ ] Cleanup CHANGELOG.md and remaining Release Notes
 - [ ] Fix API documentation path in SHFB
 
+TingenWebService.config matches AppSetting.cs except for one missing key:
+
+Missing: ErrorLogHtmlFormat. The class defines it and Build() writes it as false, but the UAT file doesn't have it.
+Extra keys: none.
+Impact: none today. The deserializer leaves a missing bool at false, which is the same value the source default uses. The file is still incomplete, and it won't be regenerated because Build() only runs when the file doesn't exist.
+Fix: add "ErrorLogHtmlFormat": false, after ErrorLogMarkdownFormat.
+
 ## Code
 
 - [ ] Add error handling to where needed (e.g., "try...catch")
