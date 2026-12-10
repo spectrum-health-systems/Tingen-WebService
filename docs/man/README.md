@@ -5,9 +5,6 @@
   <h1>Documentation</h1>
 
 </div>
-  ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
-
-</div>
 
 | CONTENTS |
 |:---------|

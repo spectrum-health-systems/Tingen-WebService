@@ -4,9 +4,12 @@
 
   <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
+  <br/>
+  <br/>
+
   ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
-<h1>Deploying the Tingen Web Service</h1>
+  <h1>Deploying the Tingen Web Service</h1>
 
 </div>
 

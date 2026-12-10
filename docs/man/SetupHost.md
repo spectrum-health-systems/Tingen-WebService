@@ -4,9 +4,12 @@
 
   <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
+  <br/>
+  <br/>
+
   ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
-<h1>Setup the Host Machine</h1>
+  <h1>Setup the Host Machine</h1>
 
 </div>
 
@@ -57,7 +60,3 @@ NEXT: [Deploying the Tingen Web Service](Deploying.md)
 [Manual](README.md) ❭ Setup the Host Machine
 
 <sub>Last updated: 260709</sub>
-
-
-
-

@@ -9,7 +9,7 @@
 
   ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
-<h1>Configuring the Tingen Web Service</h1>
+  <h1>Configuring the Tingen Web Service</h1>
 
 </div>
 
