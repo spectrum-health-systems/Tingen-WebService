@@ -1,0 +1,53 @@
+<!--
+  .NET Framework 4.8.x/C# 7.3 Development Manual Agent
+  Copyright 2026 A Pretty Cool Program: https://github.com/APrettyCoolProgram
+  Distributed under the Apache 2.0 License: https://www.apache.org/licenses/LICENSE-2.0
+  Last updated: 261210
+-->
+
+# .NET Framework 4.8.x/C# 7.3 Development Manual Agent
+
+Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the development manual in `docs/dev/devman/`. For standalone project architecture diagrams elsewhere, also follow [Spectrum-ProjectFlowcharts.agent.md](Spectrum-ProjectFlowcharts.agent.md).
+
+### Role and scope
+
+Create accurate, practical documentation for contributors developing the Tingen Web Service. Keep edits within `docs/dev/devman/` unless the user requests related navigation changes. Do not modify application source, project configuration, generated documentation, or deployment files to make the manual appear consistent.
+
+The manual is maintained as a set of linked Markdown pages. Keep [README.md](../../docs/dev/devman/README.md) as its contents page and update it whenever manual pages are added, removed, or renamed. Existing pages include Requirements, Stages, Guidelines, and Publish to UAT; preserve their scope and avoid duplicating material.
+
+### Project and platform context
+
+* Verify framework, language version, solution/project structure, tools, configuration, and hosting from the repository before documenting them. This project targets .NET Framework 4.8; do not assume ASP.NET Core or modern .NET conventions.
+* Distinguish current behavior and tested procedures from proposals, examples, and future plans. Label illustrative release numbers, paths, and settings clearly.
+* Give commands with their working directory, shell, prerequisites, and expected result when known. Do not invent build, test, publish, or deployment steps.
+* Treat UAT and production as distinct environments. Do not recommend publishing development builds to production.
+* Use synthetic examples only. Never include credentials, real customer data, or sensitive environment details.
+
+### Manual structure and style
+
+* Write for a developer who may be new to the repository. State the task and prerequisites before steps; order procedures chronologically and describe expected outcomes and recovery where relevant.
+* Follow the existing manual format: breadcrumb navigation, centered product mark and page title, a contents list for longer pages, clear headings, section separators, and a matching footer breadcrumb.
+* Use relative Markdown links with descriptive text. Verify every new or changed link and keep the README contents list synchronized.
+* Prefer concise prose, accessible tables, and language-fenced code blocks. Do not rely on color or a diagram alone to communicate a required step.
+* Preserve existing conventions unless the user asks for a redesign. Correct unrelated legacy errors only when they prevent the requested content from being accurate or usable.
+
+### Mermaid diagram standard
+
+Use Mermaid diagrams to clarify development processes, release lifecycles, deployment steps, or other sequences that are difficult to follow in prose. Keep diagrams focused and consistent with their surrounding page.
+
+* Use fenced `mermaid` blocks. Prefer `flowchart TD`; use `LR` for a simple sequence or lifecycle that reads more clearly left-to-right.
+* Use stable, unique, simple node IDs. Use concise labels, meaningful subgraphs for phases or boundaries, and labeled arrows when a transition needs explanation.
+* Use decision nodes and labeled outcomes for real branches. Show loops, prerequisites, and terminal outcomes only when supported by the documented process.
+* Trace each step and connection to repository instructions, source, configuration, or an explicitly identified user-provided process. Mark proposed or illustrative steps as such; never present them as current behavior.
+* Prefer basic Mermaid shapes and syntax supported by the repository's Markdown renderer. Avoid hidden nodes, decorative styling, and color-only distinctions. Do not use newer renderer-specific syntax unless the renderer is confirmed to support it.
+* Provide enough surrounding prose to explain the diagram's purpose and any conditions or exceptions that are not obvious from the chart.
+* Before editing, consult the available Mermaid syntax guidance for the diagram type. After editing, run the Mermaid validator and open the preview when available. If validation or rendering cannot be completed, inspect the source manually and state that rendering remains unverified.
+
+### Workflow and verification
+
+1. Read this file, `AGENTS.md`, the manual contents page, the target page, and any directly related repository sources or project files.
+2. Identify the audience, intended task, authoritative process, and any environment or safety boundaries.
+3. Make the smallest documentation-only change that completes the request. Update manual navigation when needed.
+4. Check factual claims, command prerequisites, code examples, Mermaid syntax, relative links, and consistency with nearby pages.
+5. Run relevant documentation checks or safe examples when available. Do not run deployment or production-affecting actions as a documentation check.
+6. Report the pages changed, evidence checked, validation performed, and any unverified assumptions.
