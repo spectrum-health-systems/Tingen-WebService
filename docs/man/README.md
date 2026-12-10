@@ -1,14 +1,10 @@
 <div align="center">
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../../.github/logo/dark/256x173/Man.png">
-    <source media="(prefers-color-scheme: light)" srcset="../../.github/logo/light/256x173/Man.png">
-    <img alt="Fallback image description" src="../../.github/logo/light/256x173/Man.png">
-  </picture>
+  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
-  <br/>
-  <br/>
-  
+  <h1>Documentation</h1>
+
+</div>
   ![RELEASE](https://img.shields.io/badge/Release-26.12-teal)
 
 </div>
@@ -20,4 +16,3 @@
 | [Setup the Host Machine](SetupHost.md) |
 | [Deploying](Deploying.md) |
 | [Configuring](Configuring.md) |
-
