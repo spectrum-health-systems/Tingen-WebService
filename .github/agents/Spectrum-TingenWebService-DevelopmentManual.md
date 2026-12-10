@@ -35,7 +35,13 @@ Maintain one class page for every first-party class compiled into `src/TingenWeb
 ### Manual structure and style
 
 * Write for a developer who may be new to the repository. State the task and prerequisites before steps; order procedures chronologically and describe expected outcomes and recovery where relevant.
-* Follow the existing manual format: breadcrumb navigation, centered product mark and page title, a contents list for longer pages, clear headings, section separators, and a matching footer breadcrumb.
+* Use this page template, matching `docs/devman/Requirements.md`:
+  * Header breadcrumb on one line, using `❰` and `❬` separators, ending with the current page name (for example `❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Development requirements`). Compute relative links from the page's depth.
+  * Centered `<div align="center">` block containing the logo `<img>` (path relative to the page) and an `<h1>` page title.
+  * Optional release badge and a `| CONTENTS |` table for longer pages, linking to each section heading.
+  * Section headings separated by a `***` line, with a `<br/>` before the closing separator when the page ends.
+  * Footer breadcrumb matching the header. Optionally add `<sub>Last updated: YYMMDD</sub>` and a `NEXT:` link when the page is part of a sequence.
+* Do not copy legacy `docs/man/` pages (for example, a `[Manual](README.md) ❭` breadcrumb, or links to `dev/madc/` or `Appendix/`). Those paths and styles are obsolete; link only to current `docs/devman/` pages.
 * Use relative Markdown links with descriptive text. Verify every new or changed link and keep the README contents list synchronized.
 * Prefer concise prose, accessible tables, and language-fenced code blocks. Do not rely on color or a diagram alone to communicate a required step.
 * Preserve existing conventions unless the user asks for a redesign. Correct unrelated legacy errors only when they prevent the requested content from being accurate or usable.
