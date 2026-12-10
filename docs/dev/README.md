@@ -9,7 +9,7 @@
 </div>
 
 * [Development manual](devman/README.md)
-* [Diagrams and flowcharts](diagrams/README.md)
+* [Diagrams and flowcharts](../devman/src/README.md)
 * [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/Welcome.htm)
 * [Source code documentation](source-code/README.md)
 * [Testing procedures](testing/README.md)

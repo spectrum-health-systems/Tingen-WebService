@@ -73,7 +73,7 @@ Finished the requested documentation and the config check.
 
 **UAT config check (report only, no files changed):** `TingenWebService.config` is missing `ErrorLogHtmlFormat`, which the source in `src/Core/AppSetting.cs` expects. `OpenIncident.config` has all 17 properties, but `"Mode": null` is set. `OpenIncidentSetting.Build()` also leaves `Mode` unset.
 
-**Diagrams created under `docs/dev/diagrams/TingenWebService/`:**
+**Diagrams created under `docs/devman/src/TingenWebService/`:**
 - `TingenWebService.asmx.cs.md`
 - `Core/AppSetting.cs.md`, `Core/RuntimeSetting.cs.md`
 - `Core/AvatarData/` (2 pages). The source namespace is `TingenWebService.Core.Avatar`, but the folder name you asked for was used.
@@ -84,7 +84,7 @@ Finished the requested documentation and the config check.
 - `Core/Utility/` (2 pages)
 - `Module/OpenIncident/` (3 pages: `OpenIncidentSetting`, `OpenIncidentRequest`, `OpenIncidentEvent`)
 
-**README (`docs/dev/diagrams/README.md`):** Now an overview Mermaid flowchart with clickable nodes linking to the asmx, runtime, and app pages, plus indexed sections for every namespace and for `Module/OpenIncident`. All relative links resolve.
+**README (`docs/devman/src/README.md`):** Now an overview Mermaid flowchart with clickable nodes linking to the asmx, runtime, and app pages, plus indexed sections for every namespace and for `Module/OpenIncident`. All relative links resolve.
 
 **Notes:**
 - Rendering was not confirmed. The Mermaid validator timed out and the preview returned no visible output, so please open the pages in a Markdown preview to check them.

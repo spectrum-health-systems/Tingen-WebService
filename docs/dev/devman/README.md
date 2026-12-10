@@ -28,6 +28,7 @@
 | [Stages](Stages.md) |
 | [Guidelines](Guidelines.md) |
 | [Publish to UAT](PublishToUat.md) |
+| [Project source diagrams](../../devman/src/README.md) |
 
 </div>
 
