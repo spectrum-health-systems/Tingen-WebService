@@ -24,6 +24,7 @@ Read this master file first, then the relevant specialist before acting. Special
 | Add or update C# XML comments | [Spectrum-XmlDocumentation.agent.md](.github/agents/Spectrum-XmlDocumentation.agent.md) |
 | Create, review or update the development manual in `docs/devman/` | [Spectrum-TingenWebService-DevelopmentManual.agent.md](.github/agents/Spectrum-TingenWebService-DevelopmentManual.agent.md) |
 | Create, review or update the end-user manual in `docs/man/` | [Spectrum-TingenWebService-Manual.agent.md](.github/agents/Spectrum-TingenWebService-Manual.agent.md) |
+| Create, review or update the testing documentation in `docs/devman/testing/` | [Spectrum-TingenWebService-TestingManual.agent.md](.github/agents/Spectrum-TingenWebService-TestingManual.agent.md) |
 | Technical guides, manuals, non-root READMEs, operational docs | [Spectrum-TechnicalDocumentationAndManuals.agent.md](.github/agents/Spectrum-TechnicalDocumentationAndManuals.agent.md) |
 | Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
 | Project structure and runtime diagrams | [Spectrum-ProjectFlowcharts.agent.md](.github/agents/Spectrum-ProjectFlowcharts.agent.md) |

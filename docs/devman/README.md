@@ -16,6 +16,7 @@ This manual is for developers who build, test, and publish the Tingen Web Servic
 | [Development stages](#development-stages) |
 | [Development guidelines](#development-guidelines) |
 | [Publish to UAT](#publish-to-uat) |
+| [Testing](#testing) |
 | [Diagrams and flowcharts](#diagrams-and-flowcharts) |
 
 ***
@@ -35,6 +36,10 @@ Read [Guidelines.md](./Guidelines.md) for coding, documentation, and review conv
 ## Publish to UAT
 
 Read [PublishToUat.md](./PublishToUat.md) for the steps to publish a build to the UAT environment. UAT and production are separate environments, so do not use these steps to publish to production.
+
+## Testing
+
+Read [testing/README.md](./testing/README.md) for how the Tingen Web Service is tested. It covers running the unit tests, the other test sources, and the manual Open Incident tests in Avatar UAT.
 
 ## Diagrams and flowcharts
 
