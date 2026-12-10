@@ -22,7 +22,7 @@
 
 <h4 align="center">
 
-  [Manual](docs/man/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
+  [Manual](docs/man/README.md)&nbsp;&bull;&nbsp;[Development](docs/devman/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
   
 </h4>
 
@@ -97,7 +97,7 @@ Copyright &copy; 2026 [A Pretty Cool Program](https://github.com/APrettyCoolProg
 
 <h6 align="center">
 
- [FAQ](docs/FAQ.md)&nbsp;&bull;&nbsp;[Development](docs/dev/README.md)&nbsp;&bull;&nbsp;[Support](docs/SUPPORT.md)&nbsp;&bull;&nbsp;[Notices](docs/NOTICES.md)&nbsp;&bull;&nbsp;[Security](docs/SECURITY.md)&nbsp;&bull;&nbsp;
+ [FAQ](docs/FAQ.md)&nbsp;&bull;&nbsp;[Development](docs/devman/README.md)&nbsp;&bull;&nbsp;[Support](docs/SUPPORT.md)&nbsp;&bull;&nbsp;[Notices](docs/NOTICES.md)&nbsp;&bull;&nbsp;[Security](docs/SECURITY.md)&nbsp;&bull;&nbsp;
   
 </h6>
   

@@ -14,8 +14,11 @@
 
 `ADDED` Unit test project (MSTest)  
 `ADDED` Test run logging to `AppData/TestLogs`  
+`ADDED` Development manual testing documentation (`docs/devman/testing`)  
 `CHANGED` Web service version to 26.12.0.0  
-`CHANGED` Repository documentation: agent guidance, protected projects rule, README testing section
+`CHANGED` Development manual moved to `docs/devman`, with class reference pages  
+`CHANGED` End-user manual rewritten for `docs/man`  
+`CHANGED` Repository documentation: agent guidance, protected projects rule
 
 ## R26.9 - 2026-08-31
 
