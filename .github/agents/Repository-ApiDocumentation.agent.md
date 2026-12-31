@@ -7,6 +7,8 @@
 
 # Repository API Documentation Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Maintain the API reference for the Tingen Web Service. It exists in two forms, and the Markdown is the only source of truth:
 
 1. **Markdown** in `docs/api/md/`. Written and edited by hand (or by this agent) from the C# source.

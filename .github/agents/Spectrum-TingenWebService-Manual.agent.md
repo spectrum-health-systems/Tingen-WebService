@@ -7,6 +7,8 @@
 
 # Tingen Web Service User Manual Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the end-user manual in `docs/man/`. For developer documentation, use [Spectrum-TingenWebService-DevelopmentManual.agent.md](Spectrum-TingenWebService-DevelopmentManual.agent.md) instead.
 
 ### Role and scope

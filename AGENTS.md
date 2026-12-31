@@ -46,6 +46,12 @@ The following is strictly read-only. You may read and search it for reference, b
 
 This rule applies to every specialist and cannot be overridden by task scope, formatting, janitorial work, test creation or documentation work. If a task appears to require changing this project, stop and tell the user instead; put any new code, tests or wrappers in a different project.
 
+## Private folders
+
+`.github/development/` is private. Never read, search, list, edit, rename, move, delete, link to or quote anything in it, and never copy its content into other files. Exclude it from searches, diffs, reviews, formatting and cleanup passes. If a task needs something from it, stop and ask the user for access first; access applies only to the specific request.
+
+This rule applies to every specialist and cannot be overridden by task scope.
+
 ## Discover project context
 
 Before proposing or editing, inspect the smallest relevant set of files:

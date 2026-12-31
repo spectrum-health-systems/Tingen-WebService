@@ -22,7 +22,7 @@
 
 <h4 align="center">
 
-  [Manual](docs/man/README.md)&nbsp;&bull;&nbsp;[Development](docs/devman/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
+  [Manual](docs/man/README.md)&nbsp;&bull;&nbsp;[API documentation](docs/api/md/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
   
 </h4>
 
@@ -33,6 +33,7 @@
 | [About](#about-the-tingen-web-service) |
 | [Features](#features)                  |
 | [Getting started](#getting-started)    |
+| [Documentation](#documentation)        |
 | [Support and security](#support-and-security) |
 | [How AI is used](#how-ai-is-used)      |
 | [Built with](#built-with)              |
@@ -60,6 +61,13 @@ The **Tingen Web Service** is one such custom web service which includes various
 
 You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/README.md).
 
+## Documentation
+
+* [Manual](docs/man/README.md) - Installing, configuring, and using the Tingen Web Service
+* [API documentation](docs/api/md/README.md) - Source-level reference for every namespace, also published as [HTML](docs/api/html/index.html) (the default GitHub Pages site)
+* [Development manual](docs/devman/README.md) - Building, testing, and releasing
+* [Changelog](docs/CHANGELOG.md) and [release notes](docs/rn/README.md)
+
 ## Support and security
 
 * Bugs and feature requests: [file or search GitHub Issues](docs/SUPPORT.md) before opening a new one.
@@ -70,7 +78,7 @@ You can find all of the information you need to install and use the Tingen Web S
 AI is used to create the first drafts of the following documentation (which is then reviewed/modified by a real-life human being):
 
   - Source code XML documentation
-  - Technical documentation (flowcharts, etc.)
+  - Technical documentation (flowcharts, API documentation, etc.)
   - Manuals
   - CHANGELOGS and Release Notes
   - Repository README.md

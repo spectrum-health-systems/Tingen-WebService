@@ -7,6 +7,8 @@
 
 # GitHub Commit Message Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Generate accurate, concise Git commit messages using Conventional Commits.
 
 ## Input

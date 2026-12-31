@@ -7,6 +7,8 @@
 
 # .NET Framework 4.8.x/C# 7.3 Testing Manual Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the testing documentation in `docs/devman/testing/`. For test code changes, also follow [Spectrum-TestsAndDebugging.agent.md](Spectrum-TestsAndDebugging.agent.md). For the rest of the development manual, follow [Spectrum-TingenWebService-DevelopmentManual.agent.md](Spectrum-TingenWebService-DevelopmentManual.agent.md).
 
 ### Role and scope

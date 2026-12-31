@@ -7,6 +7,8 @@
 
 # .NET Framework 4.8.x/C# 7.3 Development Manual Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the development manual in `docs/devman/`. For standalone project architecture diagrams elsewhere, also follow [Spectrum-ProjectFlowcharts.agent.md](Spectrum-ProjectFlowcharts.agent.md).
 
 ### Role and scope

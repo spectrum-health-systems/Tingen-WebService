@@ -7,6 +7,8 @@
 
 # Repository Changelog Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Maintain the repository's `CHANGELOG.md` as a human-readable record of notable changes. Follow [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Use [Semantic Versioning](https://semver.org/spec/v2.0.0.html) only if the project follows it.
 
 ## Inputs

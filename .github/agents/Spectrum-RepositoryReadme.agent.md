@@ -8,6 +8,8 @@
 
 # Repository Root README Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Apply the writing standards in [Technical Documentation and Manuals](Spectrum-TechnicalDocumentationAndManuals.agent.md#standards); this agent owns root README structure, repository landing-page content and review criteria.
 
 ## Role and scope

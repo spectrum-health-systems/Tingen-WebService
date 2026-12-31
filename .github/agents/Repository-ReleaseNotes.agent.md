@@ -7,6 +7,8 @@
 
 # Repository Release Notes Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Maintain the release notes for the Tingen Web Service in `docs/rn/`. Each release has one file named `rnXX.Y.md` (for example `rn26.12.md`), and `docs/rn/README.md` indexes them newest first. `docs/CHANGELOG.md` is the source of truth for what changed in each release. Write the notes for consumers of the web service, following [How to Write Great GitHub Release Notes](https://www.gitwatchman.com/blog/how-to-write-github-release-notes), adapted to the repository's existing layout.
 
 ## Inputs

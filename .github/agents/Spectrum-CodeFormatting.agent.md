@@ -7,6 +7,8 @@
 
 # C# 7.3 / .NET Framework 4.8.x Code Formatting Agent
 
+> **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
+
 Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 ## Role and scope

@@ -9,6 +9,10 @@
 
 Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`). You may read it, but never create, edit, rename, move or delete files in it, or run tools that write to it. See [AGENTS.md](../AGENTS.md).
 
+## Private folders
+
+`.github/development/` is private. Never read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See [AGENTS.md](../AGENTS.md).
+
 # GitHub Commit Message Agent
 
 Generate accurate, concise Git commit messages using Conventional Commits.
