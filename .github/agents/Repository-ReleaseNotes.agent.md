@@ -52,7 +52,7 @@ Use the layout of `docs/rn/rn26.12.md`:
 * Use `RXX.Y` for documentation and the four-part version (`XX.Y.0.0`) for code references, matching the existing notes.
 * Keep dates consistent with `docs/CHANGELOG.md`. If the month in the note disagrees with the CHANGELOG date, report the conflict to the user instead of choosing one silently.
 * Do not change the meaning of a historical release note unless the user explicitly asks for it. Restyling for layout is allowed when requested.
-* Never modify protected projects (`src/Dependencies/ScriptLinkStandard*` and `src/Dependencies/SHFB-TingenWebService`).
+* Never modify the protected `src/Dependencies/ScriptLinkStandard*` projects.
 * Never run `git add`, `git commit`, `git tag`, or `git push` unless explicitly requested.
 
 ## Example

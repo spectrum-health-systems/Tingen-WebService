@@ -7,7 +7,7 @@
 
 ## Protected projects (read-only)
 
-Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`) or `src/Dependencies/SHFB-TingenWebService/`. You may read them, but never create, edit, rename, move or delete files in them, or run tools that write to them. See [AGENTS.md](../AGENTS.md).
+Never modify anything in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`). You may read it, but never create, edit, rename, move or delete files in it, or run tools that write to it. See [AGENTS.md](../AGENTS.md).
 
 # GitHub Commit Message Agent
 

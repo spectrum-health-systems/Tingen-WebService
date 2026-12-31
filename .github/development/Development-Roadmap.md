@@ -11,7 +11,6 @@
 ---
 
 - [ ] Cleanup CHANGELOG.md and remaining Release Notes
-- [ ] Fix API documentation path in SHFB
 
 TingenWebService.config matches AppSetting.cs except for one missing key:
 

@@ -15,7 +15,7 @@
 ***
 
 > [!NOTE]
-> See the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/6e9d56b6-ab35-66a3-0de0-fede1aeacf75.htm) for the source-level reference for this namespace.
+> See the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/TingenWebService.Module.OpenIncident.html) for the source-level reference for this namespace.
 
 ***
 

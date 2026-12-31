@@ -13,7 +13,7 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agen
 
 Write accurate, plain-language documentation for people who use the Tingen Web Service through AvatarNX™ and for the administrators who configure it. Keep edits within `docs/man/` unless the user asks for related navigation changes, such as a link in the repository README. Do not modify application source, project configuration, generated documentation, or deployment files.
 
-The protected projects in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) and `src/Dependencies/SHFB-TingenWebService/` are read-only. You may read them for reference, but never change anything in them. Apply the general writing standards in [Spectrum-TechnicalDocumentationAndManuals.agent.md](Spectrum-TechnicalDocumentationAndManuals.agent.md#standards) in addition to the rules below.
+The protected project in `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects) is read-only. You may read it for reference, but never change anything in it. Apply the general writing standards in [Spectrum-TechnicalDocumentationAndManuals.agent.md](Spectrum-TechnicalDocumentationAndManuals.agent.md#standards) in addition to the rules below.
 
 ### User task pages
 

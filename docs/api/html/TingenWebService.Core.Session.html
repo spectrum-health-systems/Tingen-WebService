@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Core.Session · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li class="current"><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicecoresession">TingenWebService.Core.Session</h1>
+<p>The state for a single <code>RunScript</code> request. The sources are in <code>src/Core/Session/</code>; <code>Sess</code>, <code>Tracer</code>, and <code>ModuleSetting</code> are all defined in <code>Sess.cs</code>.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#sess">Sess</a></td><td>internal</td><td>The session object passed through the whole request.</td></tr>
+<tr><td><a href="#tracer">Tracer</a></td><td>internal</td><td>Trace limit and trace folder.</td></tr>
+<tr><td><a href="#modulesetting">ModuleSetting</a></td><td>public</td><td>Per-module settings.</td></tr>
+<tr><td><a href="#sessutility">SessUtility</a></td><td>internal</td><td>Session start-up helper.</td></tr>
+</tbody>
+</table>
+<h2 id="sess">Sess</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Session/Sess.cs">Source</a></p>
+<p><code>internal class Sess</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>RuntimeSetting RuntimeSetting</code></td><td>The <a href="TingenWebService.Core.html#runtimesetting">runtime settings</a>.</td></tr>
+<tr><td><code>FrameworkSetting FrameworkSetting</code></td><td>The <a href="TingenWebService.Core.Framework.html#frameworksetting">framework paths</a>.</td></tr>
+<tr><td><code>AppSetting AppSetting</code></td><td>The <a href="TingenWebService.Core.html#appsetting">application settings</a>.</td></tr>
+<tr><td><code>ModuleSetting ModuleSetting</code></td><td>The module settings for the session.</td></tr>
+<tr><td><code>string SentScriptParameter</code></td><td>The script parameter from Avatar. Written to the session log.</td></tr>
+<tr><td><code>AvatarOptionObject OptionObject</code></td><td>The <a href="TingenWebService.Core.Avatar.html#avataroptionobject">option objects</a>.</td></tr>
+<tr><td><code>Tracer Trc</code></td><td>The session's <a href="#tracer">tracer</a>.</td></tr>
+<tr><td><code>string SessionFolder</code></td><td>Where session data is stored: <code>{SessionRoot}\{OptionUserId}\{CurrentDate}\{CurrentTime}</code>.</td></tr>
+<tr><td><code>string RunningLog</code></td><td>Messages collected during the request.</td></tr>
+<tr><td><code>string RunningDetail</code></td><td>Detailed messages collected during the request.</td></tr>
+<tr><td><code>static Sess StartSession(OptionObject2015 sentOptionObject, string sentScriptParameter, RuntimeSetting runtimeSetting, FrameworkSetting frameworkSetting)</code></td><td>Loads <code>{ConfigRoot}\TingenWebService.config</code>, builds the session folder and tracer, and returns a new session with empty running logs.</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">var sess = Sess.StartSession(sentOptionObject, sentScriptParameter, runtimeSetting, frameworkSetting);
+
+sess.RunningLog += &quot;Something worth logging.\n&quot;;</code></pre>
+<h2 id="tracer">Tracer</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Session/Sess.cs">Source</a></p>
+<p><code>internal class Tracer</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>int Lmt</code></td><td>The trace level limit. Levels above it are not written.</td></tr>
+<tr><td><code>string Fld</code></td><td>The folder where trace logs are written.</td></tr>
+<tr><td><code>static Tracer Build(int traceLimit, string sessionFolder)</code></td><td>Creates a tracer.</td></tr>
+</tbody>
+</table>
+<h2 id="modulesetting">ModuleSetting</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Session/Sess.cs">Source</a></p>
+<p><code>public class ModuleSetting</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OpenIncidentSetting OpenIncidentConfig</code></td><td>The <a href="TingenWebService.Module.OpenIncident.html#openincidentsetting">OpenIncident module</a> configuration.</td></tr>
+</tbody>
+</table>
+<h2 id="sessutility">SessUtility</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Session/SessUtility.cs">Source</a></p>
+<p><code>internal class SessUtility</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void InitializeNewSession(RuntimeSetting runtimeSetting, FrameworkSetting frameworkSetting)</code></td><td>Called by <code>StartApp</code> before the session starts. The body currently has no active code.</td></tr>
+</tbody>
+</table>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Session.md">docs/api/md/TingenWebService.Core.Session.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

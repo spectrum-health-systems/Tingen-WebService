@@ -15,7 +15,7 @@
 ***
 
 > [!NOTE]
-> See the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/26b0dd8a-5bfb-fd93-8332-1f0df6d36657.htm) for the source-level reference for this namespace.
+> See the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/index.html) for the source-level reference for this namespace.
 
 ***
 

@@ -26,7 +26,6 @@ Link to `docs/devman/README.md` and the Development manual index from the testin
 The following are read-only. You may read and search them for reference, but never create, modify, rename, move, or delete anything inside them, and never run formatters, cleanup, package restore or upgrade, code generators, or documentation builds that write to them:
 
 * `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`)
-* `src/Dependencies/SHFB-TingenWebService/`
 
 If a test change appears to belong in a protected project, stop and tell the user. Put new tests in `src/TingenWebService.Tests/`.
 

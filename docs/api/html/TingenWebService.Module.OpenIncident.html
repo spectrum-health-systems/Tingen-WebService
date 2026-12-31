@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Module.OpenIncident · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li class="current"><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicemoduleopenincident">TingenWebService.Module.OpenIncident</h1>
+<p>The OpenIncident module. It is reached when Avatar sends a script parameter whose form ID translates to <code>OpenIncident</code>.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#openincidentevent">OpenIncidentEvent</a></td><td>public</td><td>Placeholder for module events.</td></tr>
+<tr><td><a href="#openincidentrequest">OpenIncidentRequest</a></td><td>internal</td><td>Handles an OpenIncident request.</td></tr>
+<tr><td><a href="#openincidentsetting">OpenIncidentSetting</a></td><td>public</td><td>Module configuration.</td></tr>
+</tbody>
+</table>
+<h2 id="openincidentevent">OpenIncidentEvent</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Module/OpenIncident/OpenIncidentEvent.cs">Source</a></p>
+<p><code>public class OpenIncidentEvent</code></p>
+<p>Represents the OpenIncident module events. It currently has no members.</p>
+<h2 id="openincidentrequest">OpenIncidentRequest</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Module/OpenIncident/OpenIncidentRequest.cs">Source</a></p>
+<p><code>internal class OpenIncidentRequest</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void Parse(Sess sess)</code></td><td>Loads <code>{ConfigRoot}\OpenIncident.config</code>, checks the module mode, and skips processing for users on the bypass list.</td></tr>
+</tbody>
+</table>
+<p><code>Parse</code> currently only does the following:</p>
+<ol>
+<li>Loads the configuration with <a href="#openincidentsetting"><code>OpenIncidentSetting.Load</code></a>.</li>
+<li>Checks whether <code>Mode</code> is <code>enabled</code> (case-insensitive). The result only writes a trace entry; it does not stop processing.</li>
+<li>If the Avatar user is on <code>BypassList</code> (case-insensitive), appends a note to <code>sess.RunningLog</code> and returns.</li>
+</ol>
+<p>No further module logic is implemented yet. The private helpers <code>ModuleEnabled</code>, <code>BypassUser</code>, and <code>GetBypassList</code> support these steps; a missing bypass list is treated as empty.</p>
+<pre><code class="language-csharp">OpenIncidentRequest.Parse(sess);</code></pre>
+<h2 id="openincidentsetting">OpenIncidentSetting</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Module/OpenIncident/OpenIncidentSetting.cs">Source</a></p>
+<p><code>public class OpenIncidentSetting</code></p>
+<p>Stored as JSON in <code>{ConfigRoot}\OpenIncident.config</code>. If the file is missing, it is created with the defaults below. Fields without a default are left unset (<code>null</code>) in the generated file.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th><th>Default</th></tr></thead>
+<tbody>
+<tr><td><code>string Mode</code></td><td><code>enabled</code> or <code>disabled</code>.</td><td>unset</td></tr>
+<tr><td><code>bool UseLocalTranslations</code></td><td>Whether local translations are used.</td><td><code>true</code></td></tr>
+<tr><td><code>List&lt;string&gt; BypassList</code></td><td>Avatar user names (for example <code>JSMITH</code>) that bypass the module, so the Open Incident form behaves normally.</td><td>unset</td></tr>
+<tr><td><code>List&lt;string&gt; AuthorizedUserRoles</code></td><td>Avatar user roles (for example <code>NXOPNURSE</code>) whose members can view incidents even if they are not the author.</td><td>unset</td></tr>
+<tr><td><code>string BriefIncidentDescriptionFieldId</code></td><td>Field ID for the Brief Incident Description. Purpose marked <em>TBD</em> in the source.</td><td><code>&quot;2&quot;</code></td></tr>
+<tr><td><code>string ProgramOfIncidentFieldId</code></td><td>Field ID for the Program of Incident. Purpose marked <em>TBD</em>.</td><td><code>&quot;20&quot;</code></td></tr>
+<tr><td><code>string PersonCompletingIncidentFormFieldId</code></td><td>Field ID for the Person Completing the Incident Form. Purpose marked <em>TBD</em>.</td><td><code>&quot;32&quot;</code></td></tr>
+<tr><td><code>string NotMemberOfAuthorizedUserRoleMsg</code></td><td>Message shown when the user is not in an authorized role.</td><td><code>You are not authorized to view this incident.</code></td></tr>
+<tr><td><code>int NotMemberOfAuthorizedUserRoleErrCode</code></td><td>Error code for the same case.</td><td><code>1</code></td></tr>
+<tr><td><code>string NotOriginalAuthorOpenMsg</code></td><td>Message shown when a non-author opens an incident.</td><td><code>Since you are not the original author of this incident, you will only be able to view it and will not be able to submit modifications.</code></td></tr>
+<tr><td><code>int NotOriginalAuthorOpenErrCode</code></td><td>Error code for the same case.</td><td><code>3</code></td></tr>
+<tr><td><code>string NotOriginalAuthorSubmitMsg</code></td><td>Message shown when a non-author tries to submit.</td><td><code>Since you are not the original author of this incident, you cannot submit modifications to this incident.</code></td></tr>
+<tr><td><code>int NotOriginalAuthorSubmitErrCode</code></td><td>Error code for the same case.</td><td><code>1</code></td></tr>
+<tr><td><code>string InvalidProgramOfIncidentMsg</code></td><td>Message shown when the program of incident is invalid.</td><td><code>The Program of Incident specified is not valid. Please correct it before submitting the incident.</code></td></tr>
+<tr><td><code>int InvalidProgramOfIncidentErrCode</code></td><td>Error code for the same case.</td><td><code>1</code></td></tr>
+<tr><td><code>string UnknownUserDescriptionMsg</code></td><td>Message shown when the user is missing from the translation table.</td><td><code>Your username was not found in the translation table. Please contact the IT Service Desk and give them this code: WSVC4274</code></td></tr>
+<tr><td><code>int UnknownUserDescriptionErrCode</code></td><td>Error code for the same case.</td><td><code>1</code></td></tr>
+<tr><td><code>static OpenIncidentSetting Load(string configPath, Tracer trc)</code></td><td>Internal. Creates the default file if missing, then imports it with <a href="TingenWebService.Du.html#dujson"><code>DuJson.ImportFile</code></a>.</td><td></td></tr>
+</tbody>
+</table>
+<p>Because <code>Mode</code> has no default, a newly generated config has <code>&quot;Mode&quot;: null</code>, which <code>OpenIncidentRequest</code> treats as not enabled.</p>
+<pre><code class="language-csharp">var configPath = Path.Combine(sess.FrameworkSetting.ConfigRoot, &quot;OpenIncident.config&quot;);
+var setting = OpenIncidentSetting.Load(configPath, sess.Trc);</code></pre>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Module.OpenIncident.md">docs/api/md/TingenWebService.Module.OpenIncident.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

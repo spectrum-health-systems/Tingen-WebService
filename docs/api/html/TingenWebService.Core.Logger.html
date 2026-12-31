@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Core.Logger · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li class="current"><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicecorelogger">TingenWebService.Core.Logger</h1>
+<p>Everything that writes a log. All log files are plain files under the framework folders; there is no logging framework.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#logcomponents">LogComponents</a></td><td>internal (static)</td><td>Helpers used while building log content.</td></tr>
+<tr><td><a href="#logevent">LogEvent</a></td><td>internal (static)</td><td>One method per kind of log.</td></tr>
+<tr><td><a href="#logutility">LogUtility</a></td><td>internal</td><td>Low-level file writers and system log recreation.</td></tr>
+</tbody>
+</table>
+<h2 id="logcomponents">LogComponents</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Logger/LogComponent.cs">Source</a></p>
+<p><code>internal static class LogComponents</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string GetCallerInfo([CallerFilePath] string className = &quot;&quot;, [CallerMemberName] string methodName = &quot;&quot;, [CallerLineNumber] int lineNumber = 0)</code></td><td>Returns <code>{class}-{method}-{line}</code> for the calling code. Leave the arguments empty so the compiler fills them in.</td></tr>
+<tr><td><code>static string FormatXml(string rawXml)</code></td><td>Returns the XML wrapped in a Markdown <code>xml</code> code block.</td></tr>
+</tbody>
+</table>
+<h2 id="logevent">LogEvent</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Logger/LogEvent.cs">Source</a></p>
+<p><code>internal static class LogEvent</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void Daily(string sysLogRoot, string todayDate, string startTime, string versionBuild, string runningLog, string duration)</code></td><td>Writes <code>{sysLogRoot}\{todayDate}.daily</code> from the <code>Redprint.DailyLog</code> template.</td></tr>
+<tr><td><code>static void Error(string sysLogRoot, string blueprintRoot, string sessStartDateTime, string errCode, string errMsg)</code></td><td>Writes <code>{sessStartDateTime}-[{errCode}].error</code> using the <code>ErrorLogTxt.blueprint</code> file in <code>blueprintRoot</code>.</td></tr>
+<tr><td><code>static void Primeval(string logName, string logContent = &quot;&quot;)</code></td><td>Writes a <code>.primeval</code> log before the framework folders exist. Sleeps 5 ms first so file names stay unique. The folder is hard-coded to <code>C:\Tingen_Data\Development\PrimevalLog</code>. Must not call other loggers.</td></tr>
+<tr><td><code>static void Session(Sess sess)</code></td><td>Writes the session logs: <code>{OptionUserId}.session</code> (text) and <code>{OptionUserId}.session.md</code>, each controlled by its <code>AppSetting</code> flag and built from the <code>SessLogTxt</code> and <code>SessLogMd</code> blueprints. Logs <code>ERR1210</code> (through <code>Error</code>) if the session duration starts with <code>00:00:{SessionTimeout}</code>. Reads the blueprint files from <code>BlueprintRoot</code>, so they must exist. The source currently sets <code>RunningDetail</code> to placeholder text (<code>Blah blah blah</code>, marked <em>TESTING</em>) before writing.</td></tr>
+<tr><td><code>static void SystemLog(string logFolder, string logName, string logContent)</code></td><td>Writes a system log file with <code>WriteLocal</code>.</td></tr>
+<tr><td><code>static void Trace(int traceLevel, int levelLimit, string sessionFolder, [CallerFilePath] string classPath = &quot;&quot;, [CallerMemberName] string methodName = &quot;&quot;, [CallerLineNumber] int lineNumber = 0)</code></td><td>Writes an empty <code>{ssfffffff}-{class}-{method}-{line}.trace</code> file in <code>sessionFolder</code> only when <code>levelLimit != 0</code> and <code>traceLevel &lt;= levelLimit</code>. Sleeps <code>levelLimit</code> ms when it writes.</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">// Trace level 1 is written when TraceLimit is 1 or higher; with TraceLimit 0 nothing is written.
+LogEvent.Trace(1, sess.Trc.Lmt, sess.Trc.Fld);
+
+LogEvent.Session(sess);</code></pre>
+<h2 id="logutility">LogUtility</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Logger/LogUtility.cs">Source</a></p>
+<p><code>internal class LogUtility</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string GetClassName(string classPath)</code></td><td>Returns the file name of a source path without <code>.cs</code>, for example <code>AvatarOptionObject</code>.</td></tr>
+<tr><td><code>static void WriteLocal(string fileFolder, string fileName, string fileContent = null)</code></td><td>Writes a file, overwriting any existing one. Creates the folder if needed.</td></tr>
+<tr><td><code>static void AppendLocal(string fileFolder, string fileName, string fileContent)</code></td><td>Appends to a file, creating it and the folder if needed.</td></tr>
+<tr><td><code>static void RecreateSystemLogs(FrameworkSetting frameworkSetting, RuntimeSetting runtimeSetting)</code></td><td>Rewrites <code>Runtime.details</code> and <code>Framework.settings</code> in <code>SysLogRoot</code>. Called by the daily validation.</td></tr>
+</tbody>
+</table>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Logger.md">docs/api/md/TingenWebService.Core.Logger.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

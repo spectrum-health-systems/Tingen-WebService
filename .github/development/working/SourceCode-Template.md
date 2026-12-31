@@ -15,7 +15,7 @@
 ***
 
 > [!NOTE]
-> Please see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/5ca65801-ed0c-b574-2c2f-dce3f1c5d426.htm) for more information on the `TingenWebService.asmx.cs` source code.
+> Please see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/TingenWebService.html) for more information on the `TingenWebService.asmx.cs` source code.
 
 *** 
 

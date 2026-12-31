@@ -1,9 +1,6 @@
 <Solution>
   <Folder Name="/Dependencies/">
     <Project Path="Dependencies/ScriptLinkStandard/ScriptLinkStandard/ScriptLinkStandard.csproj" />
-    <Project Path="Dependencies/SHFB-TingenWebService/SHFB-TingenWebService.shfbproj" Type="7cf6df6d-3b04-46f8-a40b-537d21bca0b4" Id="e7cdb67c-dd88-41ba-a222-4934fccafd05">
-      <Build Solution="Debug|*" Project="false" />
-    </Project>
   </Folder>
   <Project Path="TingenWebService.csproj" Id="40cd0800-3c3d-4aac-b2ed-85e35f1eaf31" />
   <Project Path="TingenWebService.Tests/TingenWebService.Tests.csproj" />

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Du · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li class="current"><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicedu">TingenWebService.Du</h1>
+<p>General-purpose utilities. The <code>Du</code> classes are <code>public</code> with <code>static</code> methods and do not log.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#dudirectory">DuDirectory</a></td><td>public</td><td>Directory operations.</td></tr>
+<tr><td><a href="#dufile">DuFile</a></td><td>public</td><td>File operations.</td></tr>
+<tr><td><a href="#dujson">DuJson</a></td><td>public</td><td>JSON import and export.</td></tr>
+</tbody>
+</table>
+<h2 id="dudirectory">DuDirectory</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Du/DuDirectory.cs">Source</a></p>
+<p><code>public class DuDirectory</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void ForceExist(string dir)</code></td><td>Creates <code>dir</code> if it does not exist. Does nothing if it does.</td></tr>
+</tbody>
+</table>
+<p>The source has a TODO to verify that a sub-directory of a missing directory creates both.</p>
+<pre><code class="language-csharp">DuDirectory.ForceExist(@&quot;C:\directory\name&quot;);</code></pre>
+<h2 id="dufile">DuFile</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Du/DuFile.cs">Source</a></p>
+<p><code>public class DuFile</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void DeadDrop(string filePath, string fileContent = &quot;&quot;)</code></td><td>Writes <code>fileContent</code> to <code>filePath</code>, overwriting any existing file.</td></tr>
+<tr><td><code>static void DeadDropAppend(string filePath, string fileContent = &quot;&quot;)</code></td><td>Appends <code>fileContent</code> to <code>filePath</code>, creating the file if needed.</td></tr>
+</tbody>
+</table>
+<p>The containing folder must already exist; use <a href="#dudirectory"><code>DuDirectory.ForceExist</code></a> first.</p>
+<pre><code class="language-csharp">DuFile.DeadDrop(@&quot;C:\Path\to\file.txt&quot;, &quot;Hello, World!&quot;);
+DuFile.DeadDropAppend(@&quot;C:\Path\to\file.txt&quot;, &quot;More text.&quot;);</code></pre>
+<h2 id="dujson">DuJson</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Du/DuJson.cs">Source</a></p>
+<p><code>public class DuJson</code></p>
+<p>Uses <code>System.Text.Json</code>.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static void ExportFile&lt;JsonObject&gt;(JsonObject jsonObject, string filePath, bool prettyJson = true)</code></td><td>Serializes the object and writes it to <code>filePath</code>. Indented unless <code>prettyJson</code> is <code>false</code>.</td></tr>
+<tr><td><code>static JsonObject ImportFile&lt;JsonObject&gt;(string filePath)</code></td><td>Reads <code>filePath</code> and deserializes it to <code>JsonObject</code>.</td></tr>
+</tbody>
+</table>
+<p>The type parameter is named <code>JsonObject</code>; it is not a specific type. Public properties are serialized; public fields are not (default <code>System.Text.Json</code> behavior).</p>
+<pre><code class="language-csharp">DuJson.ExportFile(appSetting, @&quot;C:\Path\to\file.json&quot;);
+
+var imported = DuJson.ImportFile&lt;AppSetting&gt;(@&quot;C:\Path\to\file.json&quot;);</code></pre>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Du.md">docs/api/md/TingenWebService.Du.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

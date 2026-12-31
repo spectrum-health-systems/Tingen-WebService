@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li class="current"><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservice">TingenWebService</h1>
+<p>The root namespace. It contains the ASMX web service that Avatar calls, and a project information class.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#tingenwebservice-class">TingenWebService</a></td><td>public</td><td>The web service class exposing <code>GetVersion</code> and <code>RunScript</code>.</td></tr>
+<tr><td><a href="#projectinfo">ProjectInfo</a></td><td>public</td><td>Informational only; has no members.</td></tr>
+</tbody>
+</table>
+<h2 id="tingenwebservice-class">TingenWebService (class)</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.asmx.cs">Source</a></p>
+<p><code>public class TingenWebService : WebService</code></p>
+<p>The ASMX web service called by Avatar. This is the only entry point into the application.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>[WebMethod] public string GetVersion()</code></td><td>Returns <code>VERSION {version}</code>, for example <code>VERSION 27.1.0.0</code>.</td></tr>
+<tr><td><code>[WebMethod] public OptionObject2015 RunScript(OptionObject2015 sentOptObj, string sentScriptParam)</code></td><td>Runs a script request. Returns the option object Avatar should continue with.</td></tr>
+<tr><td><code>internal void StartApp(OptionObject2015 sentOptionObject, string sentScriptParameter)</code></td><td>Starts the application for a request. Called by <code>RunScript</code>.</td></tr>
+</tbody>
+</table>
+<h3 id="runscript">RunScript</h3>
+<ol>
+<li>If the option object or the script parameter was not sent, it returns <code>sentOptObj.ToReturnOptionObject(0, &quot;&quot;)</code> and does nothing else.</li>
+<li>Otherwise it calls <code>StartApp</code>, writes a trace entry (level 9), and calls <a href="TingenWebService.Core.Avatar.html#avatarscriptparameter"><code>AvatarScriptParameter.Parse</code></a>.</li>
+<li>It logs the session with <a href="TingenWebService.Core.Logger.html#logevent"><code>LogEvent.Session</code></a> and returns the session's worker option object with <code>ToReturnOptionObject(0, &quot;&quot;)</code>.</li>
+</ol>
+<h3 id="startapp">StartApp</h3>
+<p>Runs, in order:</p>
+<ol>
+<li><a href="TingenWebService.Core.html#runtimesetting"><code>RuntimeSetting.Load</code></a></li>
+<li><a href="TingenWebService.Core.Framework.html#frameworksetting"><code>FrameworkSetting.Load</code></a></li>
+<li><a href="TingenWebService.Core.Framework.html#frameworkutility"><code>FrameworkUtility.DailyValidation</code></a></li>
+<li><a href="TingenWebService.Core.Session.html#sessutility"><code>SessUtility.InitializeNewSession</code></a></li>
+<li><a href="TingenWebService.Core.Session.html#sess"><code>Sess.StartSession</code></a></li>
+</ol>
+<pre><code class="language-csharp">// Called by Avatar through the ASMX endpoint, not directly from code.
+var service = new TingenWebService();
+
+string version = service.GetVersion(); // &quot;VERSION 27.1.0.0&quot;</code></pre>
+<h2 id="projectinfo">ProjectInfo</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/ProjectInfo.cs">Source</a></p>
+<p><code>public class ProjectInfo</code></p>
+<p>Provides information about the Tingen Web Service project. It is used only for informational purposes and contains no executable code.</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.md">docs/api/md/TingenWebService.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

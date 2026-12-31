@@ -99,13 +99,7 @@ Update this line to reflect the new release version (e.g., `R26.7`):
 
 Modify the `BuildNumber` value to reflect the currnet MMYYDD (e.g., `260702`)
 
-### 5. Update Sandcastle profile
-
-Click  **Project Properties** in the Sandcastle project, then choose **Help File".
-
-Modify the "Help file version" to reflect the new release version (e.g., `R26.7`).
-
-### 6. Update repository files
+### 5. Update repository files
 
 > [!IMPORTANT]
 > The following documentation is considered to be "living documentation", and therefore does not display the current release version. These files do not need to be updated:
@@ -125,7 +119,7 @@ This is what the line looks like, and should be changed to:
 > [!NOTE]
 >This *should* update all the necessary files, but it is a good idea to do a quick search through the repository to make sure that all instances of the previous release version have been updated.
 
-### 7. Setup CHANGELOG.md and release-notes
+### 6. Setup CHANGELOG.md and release-notes
 
 Add new entries to the `CHANGELOG.md`, and create a new release notes file (e.g., `R26.7-release-notes.md`) in the `release-notes` folder.
 

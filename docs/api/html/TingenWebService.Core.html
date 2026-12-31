@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Core · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li class="current"><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicecore">TingenWebService.Core</h1>
+<p>Application-wide settings. <code>AppSetting</code> is read from a config file; <code>RuntimeSetting</code> is built from the assembly and <code>Settings.settings</code> each request.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#appsetting">AppSetting</a></td><td>internal</td><td>User-editable settings loaded from <code>TingenWebService.config</code>.</td></tr>
+<tr><td><a href="#runtimesetting">RuntimeSetting</a></td><td>internal</td><td>Values determined when a request starts.</td></tr>
+</tbody>
+</table>
+<h2 id="appsetting">AppSetting</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/AppSetting.cs">Source</a></p>
+<p><code>internal class AppSetting</code></p>
+<p>Settings loaded from <code>{ConfigRoot}\TingenWebService.config</code> (JSON). If the file is missing, it is created with the defaults below, then imported.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th><th>Default</th></tr></thead>
+<tbody>
+<tr><td><code>string Mode</code></td><td>Operating mode: <code>enabled</code>, <code>disabled</code>, or <code>passthrough</code>.</td><td><code>enabled</code></td></tr>
+<tr><td><code>int TraceLimit</code></td><td>Highest trace level written. <code>0</code> disables tracing.</td><td><code>0</code></td></tr>
+<tr><td><code>int LogDelay</code></td><td>Milliseconds to wait between log events so each gets a unique timestamp. The source documents <code>10</code>, but the generated config uses <code>0</code>.</td><td><code>0</code></td></tr>
+<tr><td><code>int SessionLogDetailLevel</code></td><td>Amount of detail in session logs.</td><td><code>0</code></td></tr>
+<tr><td><code>bool SessionLogTextFormat</code></td><td>Write the <code>.session</code> text log.</td><td><code>true</code></td></tr>
+<tr><td><code>bool SessionLogMarkdownFormat</code></td><td>Write the <code>.session.md</code> log.</td><td><code>true</code></td></tr>
+<tr><td><code>string SessionTimeout</code></td><td>Two-digit seconds value (for example <code>&quot;05&quot;</code>), matched against the seconds portion of the session duration. A match is logged as <code>ERR1210</code>.</td><td><code>&quot;05&quot;</code></td></tr>
+<tr><td><code>bool ErrorLogTextFormat</code></td><td>Write the error log as text.</td><td><code>true</code></td></tr>
+<tr><td><code>bool ErrorLogMarkdownFormat</code></td><td>Write the error log as Markdown.</td><td><code>false</code></td></tr>
+<tr><td><code>bool ErrorLogHtmlFormat</code></td><td>Write the error log as HTML.</td><td><code>false</code></td></tr>
+<tr><td><code>string FromEmailAddress</code></td><td>Sender address for notifications.</td><td><code>unassigned</code></td></tr>
+<tr><td><code>string FromEmailPassword</code></td><td>Sender password. Stored in plain text in the config file, so protect that file.</td><td><code>unassigned</code></td></tr>
+<tr><td><code>List&lt;string&gt; ToEmailAddress</code></td><td>Recipient addresses.</td><td><code>[&quot;unassigned&quot;]</code></td></tr>
+<tr><td><code>string EmailFormat</code></td><td>Format of the email messages.</td><td><code>html</code></td></tr>
+<tr><td><code>string NtstWsvcUserName</code></td><td>User name for NTST web services.</td><td><code>unassigned</code></td></tr>
+<tr><td><code>string NtstWsvcPassword</code></td><td>Password for NTST web services.</td><td><code>unassigned</code></td></tr>
+</tbody>
+</table>
+<table>
+<thead><tr><th>Method</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static AppSetting Load(string configPath)</code></td><td>Builds a default config file if <code>configPath</code> does not exist, then returns it deserialized with <a href="TingenWebService.Du.html#dujson"><code>DuJson.ImportFile</code></a>.</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">var configPath = Path.Combine(frameworkSetting.ConfigRoot, &quot;TingenWebService.config&quot;);
+var appSetting = AppSetting.Load(configPath);</code></pre>
+<h2 id="runtimesetting">RuntimeSetting</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/RuntimeSetting.cs">Source</a></p>
+<p><code>internal class RuntimeSetting</code></p>
+<p>Values captured when the request starts.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>string CurrentDate</code></td><td>Start date, <code>yyMMdd</code>.</td></tr>
+<tr><td><code>string CurrentTime</code></td><td>Start time, <code>HHmmss</code>.</td></tr>
+<tr><td><code>string CurrentMs</code></td><td>Start milliseconds, <code>fffffff</code>.</td></tr>
+<tr><td><code>string VersionBuild</code></td><td><code>{appVersion} (b{Build})</code>, where <code>Build</code> comes from <code>Settings.Default.Build</code>.</td></tr>
+<tr><td><code>string AvatarSystem</code></td><td>The Avatar system (for example <code>UAT</code>), from <code>Settings.Default.AvatarSystem</code>.</td></tr>
+<tr><td><code>string DataRoot</code></td><td>The host data root (<code>HostDataRoot</code>, for example <code>C:\Tingen_Data</code>).</td></tr>
+<tr><td><code>static RuntimeSetting Load(string appVersion)</code></td><td>Calls <code>Build</code>. On failure it writes a Primeval log (<code>ERR1000-FailedToLoadRuntimeSettings</code>) and rethrows.</td></tr>
+<tr><td><code>static RuntimeSetting Build(string appVersion)</code></td><td>Creates the settings from the current time and <code>Settings.Default</code>.</td></tr>
+</tbody>
+</table>
+<p><strong>Exceptions:</strong> <code>Load</code> rethrows whatever <code>Build</code> throws.</p>
+<pre><code class="language-csharp">var runtimeSetting = RuntimeSetting.Load(&quot;27.1.0.0&quot;);
+// runtimeSetting.VersionBuild == &quot;27.1.0.0 (b261231)&quot;</code></pre>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.md">docs/api/md/TingenWebService.Core.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

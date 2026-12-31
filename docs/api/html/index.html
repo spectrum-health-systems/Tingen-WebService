@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li class="current"><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/README.md">Development manual</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingen-web-service-api-documentation">Tingen Web Service API documentation</h1>
+<p>This is the API reference for the Tingen Web Service (<strong>R27.1</strong>, version <code>27.1.0.0</code>). It documents every type in the <code>TingenWebService</code> project, grouped by namespace.</p>
+<p>Only a handful of types are <code>public</code>. Most of the service is <code>internal</code>, so those types are documented as a source-level reference for contributors, not as a supported public surface. Each type is marked <strong>public</strong> or <strong>internal</strong>.</p>
+<p>The Markdown pages in <code>docs/api/md/</code> are the source of truth. The HTML pages in <code>docs/api/html/</code> are generated from them with <code>node .github/scripts/Build-ApiHtml.js</code>, so never edit the HTML by hand.</p>
+<p>Last checked against: R27.1 (<code>27.1.0.0</code>), <code>development</code> branch.</p>
+<h2 id="namespaces">Namespaces</h2>
+<table>
+<thead><tr><th>Namespace</th><th>What it covers</th></tr></thead>
+<tbody>
+<tr><td><a href="TingenWebService.html">TingenWebService</a></td><td>The <code>RunScript</code> and <code>GetVersion</code> web methods, the Avatar entry point.</td></tr>
+<tr><td><a href="TingenWebService.Core.html">TingenWebService.Core</a></td><td>Application and runtime settings.</td></tr>
+<tr><td><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></td><td>Handling of the option object and script parameter sent by Avatar.</td></tr>
+<tr><td><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></td><td>Data folder layout and daily validation.</td></tr>
+<tr><td><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></td><td>Session, trace, error, daily, and system logs.</td></tr>
+<tr><td><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></td><td>The per-request session, tracer, and module settings.</td></tr>
+<tr><td><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></td><td>Blueprints, catalogs, translations, and system messages.</td></tr>
+<tr><td><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></td><td>Form translation and duration helpers.</td></tr>
+<tr><td><a href="TingenWebService.Du.html">TingenWebService.Du</a></td><td>Directory, file, and JSON utilities.</td></tr>
+<tr><td><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></td><td>The OpenIncident module.</td></tr>
+</tbody>
+</table>
+<h2 id="request-flow">Request flow</h2>
+<ol>
+<li>Avatar calls <code>RunScript</code> with an <code>OptionObject2015</code> and a script parameter.</li>
+<li><code>StartApp</code> loads the runtime and framework settings, runs the daily validation, and starts a session.</li>
+<li>The session loads <code>TingenWebService.config</code> and builds the session folder.</li>
+<li><code>AvatarScriptParameter.Parse</code> translates the form ID and dispatches to a module (currently only OpenIncident).</li>
+<li>The session is logged and the worker option object is returned to Avatar.</li>
+</ol>
+<p>See the <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/src/README.md">development manual</a> for diagrams and per-file notes.</p>
+<h2 id="conventions">Conventions</h2>
+<ul>
+<li>Member tables list the signature and what the member does. Behavior is described from the source; <code>TODO</code> and unfinished code are called out.</li>
+<li>Paths such as <code>{dataRoot}</code> are placeholders resolved at run time from the host settings.</li>
+<li>Every type page links to its source file.</li>
+</ul>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/README.md">docs/api/md/README.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

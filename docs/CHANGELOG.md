@@ -14,9 +14,19 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 > Please see the [release notes](./rn/rn27.1.md) for more details.
 
+### Added
+
+- API documentation in Markdown (`docs/api/md`) and HTML (`docs/api/html`), with the HTML generated from the Markdown
+- GitHub Pages landing page (`docs/index.html`) that opens the HTML API documentation
+
 ### Changed
 
 - Web service version to 27.1.0.0
+
+### Removed
+
+- Sandcastle Help File Builder project (`SHFB-TingenWebService`)
+- Sandcastle-generated API documentation (`docs/api`), replaced by the new API documentation
 
 ## [R26.12] - 2026-12-09
 

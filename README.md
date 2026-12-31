@@ -82,7 +82,6 @@ AI is also used to create unit tests.
 * [.NET Framework 4.8](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net48)
 * [MSTest](https://github.com/microsoft/testfx) - Unit testing framework
 * [ScriptLink Standard](https://rcskids.github.io/ScriptLinkStandard/) - A class library for creating SOAP web services [AvatarNX™](https://www.ntst.com/Solutions-and-Services/Offerings/myAvatar)
-* [Sandcastle Help File Builder](https://github.com/EWSoftware/SHFB)  - Documentation generation
 
 ## Related projects
 

@@ -46,7 +46,6 @@ flowchart TD
 
             tests["TingenWebService.Tests<br/>MSTest"]
             scriptLink["Dependencies/ScriptLinkStandard<br/>ScriptLinkStandard class library"]
-            shfb["Dependencies/SHFB-TingenWebService<br/>Sandcastle documentation project"]
         end
 
         docs["docs<br/>manuals / development docs / diagrams"]
@@ -66,7 +65,6 @@ flowchart TD
 
     web -->|"ProjectReference"| scriptLink
     tests -->|"ProjectReference"| web
-    solution -.->|"listed; Debug solution build disabled"| shfb
 
     click endpoint "./TingenWebService.cs.md" "View TingenWebService class diagram"
     click runtimeSettings "./Core/RuntimeSetting.cs.md" "View RuntimeSetting.cs diagram"

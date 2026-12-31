@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Core.Avatar · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li class="current"><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicecoreavatar">TingenWebService.Core.Avatar</h1>
+<p>Handles the two inputs Avatar sends to <code>RunScript</code>: the option object and the script parameter. The sources are in <code>src/Core/AvatarData/</code>.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#avataroptionobject">AvatarOptionObject</a></td><td>internal</td><td>Holds the sent, worker, and completed option objects.</td></tr>
+<tr><td><a href="#avatarscriptparameter">AvatarScriptParameter</a></td><td>internal</td><td>Validates and dispatches the script parameter.</td></tr>
+</tbody>
+</table>
+<h2 id="avataroptionobject">AvatarOptionObject</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/AvatarData/AvatarOptionObject.cs">Source</a></p>
+<p><code>internal class AvatarOptionObject</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>OptionObject2015 SentOptionObject</code></td><td>The option object exactly as Avatar sent it.</td></tr>
+<tr><td><code>OptionObject2015 WorkerOptionObject</code></td><td>A clone of the sent object. This is the one modified and returned to Avatar.</td></tr>
+<tr><td><code>OptionObject2015 CompleteOptionObject</code></td><td>Not populated yet (<code>null</code>).</td></tr>
+<tr><td><code>static AvatarOptionObject Build(OptionObject2015 sentOptionObject)</code></td><td>Creates the wrapper, cloning the sent object into <code>WorkerOptionObject</code>.</td></tr>
+<tr><td><code>static bool WasSent(OptionObject2015 sentOptionObject)</code></td><td><code>true</code> if an object was sent. Otherwise writes a Primeval log (<code>ERROR-MissingScriptParameter</code>) and returns <code>false</code>.</td></tr>
+<tr><td><code>static void ExportOptionObject(OptionObject2015 sentOptionObject, string exportPath, Tracer trc)</code></td><td>Writes <code>OptionObject/{yyyyMMdd_HHmmss}.html</code> and <code>.json</code> under <code>exportPath</code>. The source is marked <em>TODO: test</em>. It does not create the <code>OptionObject</code> sub-folder, so the call fails if that folder is missing.</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">if (AvatarOptionObject.WasSent(sentOptionObject))
+{
+	var avatarOptionObject = AvatarOptionObject.Build(sentOptionObject);
+}</code></pre>
+<h2 id="avatarscriptparameter">AvatarScriptParameter</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/AvatarData/AvatarScriptParameter.cs">Source</a></p>
+<p><code>internal class AvatarScriptParameter</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>string SentScriptParameter</code></td><td>The script parameter as sent.</td></tr>
+<tr><td><code>static bool WasSent(string sentScriptParameter)</code></td><td><code>false</code> for a null, empty, or whitespace value. In that case it logs <code>ERR1020_MissingScriptParameter</code>.</td></tr>
+<tr><td><code>static void Parse(Sess sess)</code></td><td>If the parameter starts with <code>_</code>, it is a form request: the form ID (<code>OptionId</code> of the sent option object, not the script parameter) is translated with <a href="TingenWebService.Core.Utility.html#avatarform"><code>AvatarForm.GetTranslatedName</code></a> and passed to <code>SpecificFormRequest</code>. In both cases it first appends a <code>PARSE REQUEST</code> entry to <code>sess.RunningLog</code>, and for form requests a <code>TRANSLATE FORM</code> entry too. Anything else is a stand-alone request, which is <strong>not implemented yet</strong>.</td></tr>
+<tr><td><code>static void SpecificFormRequest(string formName, Sess sess)</code></td><td>Dispatches by form name. <code>OpenIncident</code> calls <a href="TingenWebService.Module.OpenIncident.html#openincidentrequest"><code>OpenIncidentRequest.Parse</code></a>. Other names do nothing (TODO in the source).</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">// Script parameter starts with &quot;_&quot; and OptionId is &quot;INCIDENT1&quot;, which translates to &quot;OpenIncident&quot;.
+AvatarScriptParameter.Parse(sess);</code></pre>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Avatar.md">docs/api/md/TingenWebService.Core.Avatar.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>

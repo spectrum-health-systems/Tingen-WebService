@@ -31,6 +31,7 @@ Read this master file first, then the relevant specialist before acting. Special
 | Cleanup, technical debt and behavior-preserving modernization | [Spectrum-DotnetJanitor.agent.md](.github/agents/Spectrum-DotnetJanitor.agent.md) |
 | Create, review or update the repository-root CHANGELOG.md | [Repository-Changelog.md](.github/agents/Repository-Changelog.md) |
 | Create, review or update the release notes in `docs/rn/` | [Repository-ReleaseNotes.agent.md](.github/agents/Repository-ReleaseNotes.agent.md) |
+| Create, review or update the API documentation in `docs/api/` (Markdown first, then generated HTML) | [Repository-ApiDocumentation.agent.md](.github/agents/Repository-ApiDocumentation.agent.md) |
 | Generate Git commit messages from staged changes or a description | [GitHub-CommitMessage.md](.github/agents/GitHub-CommitMessage.md) |
 
 For significant implementation work: plan → code → test → document as needed. Formatting is a separate pass when needed; janitorial work is not an automatic part of every task. Review-only requests never authorize edits. For pasted code edits, return the entire supplied file or the exact supplied selection, preserving its boundaries; if no edits are necessary, say so rather than repeating unchanged code. If a linked file cannot be read, disclose that limitation and work within the clearly authorized scope or request the file.
@@ -39,12 +40,11 @@ The root README specialist owns only the repository-root `README.md`; use the Te
 
 ## Protected projects (read-only)
 
-The following are strictly read-only. You may read and search them for reference, but never create, modify, rename, move or delete anything inside them, and never run formatters, cleanup, package restore/upgrade, code generators or documentation builds that write to them:
+The following is strictly read-only. You may read and search it for reference, but never create, modify, rename, move or delete anything inside it, and never run formatters, cleanup, package restore/upgrade, code generators or documentation builds that write to it:
 
 - `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`)
-- `src/Dependencies/SHFB-TingenWebService/`
 
-This rule applies to every specialist and cannot be overridden by task scope, formatting, janitorial work, test creation or documentation work. If a task appears to require changing these projects, stop and tell the user instead; put any new code, tests or wrappers in a different project.
+This rule applies to every specialist and cannot be overridden by task scope, formatting, janitorial work, test creation or documentation work. If a task appears to require changing this project, stop and tell the user instead; put any new code, tests or wrappers in a different project.
 
 ## Discover project context
 

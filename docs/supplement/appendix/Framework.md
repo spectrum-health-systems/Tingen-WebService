@@ -67,7 +67,7 @@ The structure of the `Tingen_Data\` folder is as follows:
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Session\ | Session data |
 
 > [!TIP]
-> For additional details about the `Tingen_Data\` folder, see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/d2e2e77f-4c48-0ffb-63f1-6c1b60c112c6.htm).
+> For additional details about the `Tingen_Data\` folder, see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/TingenWebService.Core.Framework.html).
 
 ## Tingen_www\
 
@@ -99,7 +99,7 @@ The structure of the `Tingen_www\` folder is as follows:
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─ Web References\ | TBD |
 
 > [!TIP]
-> For additional details about the `Tingen_www\` folder, see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/63930f63-1fd5-3280-5289-230a969d0433.htm).
+> For additional details about the `Tingen_www\` folder, see the [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/index.html).
 
 <br/>
 

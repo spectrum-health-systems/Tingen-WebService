@@ -26,7 +26,7 @@ Maintain one class page for every first-party class compiled into `src/TingenWeb
 
 ### Project and platform context
 
-* The protected projects are read-only: `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`) and `src/Dependencies/SHFB-TingenWebService/`. You may read them for reference, but never create, edit, move, or delete files in them, or run tools that write to them.
+* The protected project is read-only: `src/Dependencies/ScriptLinkStandard/` (all `ScriptLinkStandard*` projects, including `ScriptLinkStandard.Tests`). You may read it for reference, but never create, edit, move, or delete files in it, or run tools that write to it.
 * The service is a classic (non-SDK-style) .NET Framework project: `src/TingenWebService.csproj` targets `TargetFrameworkVersion` `v4.8`, uses `src/packages.config` for NuGet packages, and is hosted as an ASMX SOAP service (`src/TingenWebService.asmx`) configured by `src/Web.config`. Debugging uses IIS Express, as set in the project file.
 * Document C# 7.3 and .NET Framework 4.8 only. Do not present C# 8+ features (nullable reference annotations, records, switch expressions, using declarations, file-scoped namespaces, global usings) or ASP.NET Core, minimal APIs, `dotnet run`, or the generic host as supported. The project file does not set `LangVersion`, so confirm the compiler default before documenting a language feature.
 * Verify framework, language version, solution/project structure, tools, configuration, and hosting from the repository before documenting them. Distinguish current behavior and tested procedures from proposals, examples, and future plans. Label illustrative release numbers, paths, and settings clearly.

@@ -12,7 +12,7 @@
 
 * [Release notes](rn/README.md)
 * [Manual](man/README.md)
-* [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/Welcome.htm)
+* [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/index.html)
 * [Development resources](dev/README.md)
 
 ## Repository

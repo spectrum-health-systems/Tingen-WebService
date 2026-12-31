@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TingenWebService.Core.Trove · Tingen Web Service API</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service API</a>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
+<li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
+<li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
+<li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
+<li class="current"><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
+<li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
+<li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
+</ul>
+</nav>
+<main>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> · <a href="index.html">API documentation</a></p>
+<p align="center"><img src="assets/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
+<h1 id="tingenwebservicecoretrove">TingenWebService.Core.Trove</h1>
+<p>Built-in content: log and blueprint templates, preset lists, translations, and system messages.</p>
+<table>
+<thead><tr><th>Type</th><th>Access</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><a href="#blueprint">Blueprint</a></td><td>internal (static)</td><td>Templates for log files, exported to disk.</td></tr>
+<tr><td><a href="#catalog">Catalog</a></td><td>internal (static)</td><td>Preset lists of folders and file names.</td></tr>
+<tr><td><a href="#errormessage">ErrorMessage</a></td><td>internal</td><td>Generic error message text.</td></tr>
+<tr><td><a href="#redprint">Redprint</a></td><td>internal (static)</td><td>Templates for system log content.</td></tr>
+<tr><td><a href="#runninglog">RunningLog</a></td><td>public</td><td>Running log entry text.</td></tr>
+<tr><td><a href="#sysmsg">SysMsg</a></td><td>internal</td><td>Numbered system messages.</td></tr>
+<tr><td><a href="#translation">Translation</a></td><td>internal</td><td>Translation tables, such as form ID to form name.</td></tr>
+</tbody>
+</table>
+<h2 id="blueprint">Blueprint</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/Blueprint.cs">Source</a></p>
+<p><code>internal static class Blueprint</code></p>
+<p>Templates use <code>~TOKEN~</code> placeholders that <code>LogEvent</code> replaces when it writes a log.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string ErrorLogTxt()</code></td><td>The error log template (text).</td></tr>
+<tr><td><code>static string SessLogTxt()</code></td><td>The session log template (text).</td></tr>
+<tr><td><code>static string SessLogMd()</code></td><td>The session log template (Markdown).</td></tr>
+<tr><td><code>static void ExportBlueprints(string blueprintRoot)</code></td><td>Writes the blueprint files to <code>blueprintRoot</code> with <a href="TingenWebService.Du.html#dufile"><code>DuFile.DeadDrop</code></a>, skipping files that already exist. Only <code>SessLogTxt</code> and <code>SessLogMd</code> have an export entry; <code>ErrorLogTxt</code> is listed in the catalog but is not exported by this method. <a href="TingenWebService.Core.Logger.html#logevent"><code>LogEvent.Error</code></a> reads <code>ErrorLogTxt.blueprint</code>, so that file must be supplied by hand.</td></tr>
+</tbody>
+</table>
+<p>Because existing blueprint files are never overwritten, edit a template on disk to customize it. Delete the file to get the default back.</p>
+<h2 id="catalog">Catalog</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/Catalog.cs">Source</a></p>
+<p><code>internal static class Catalog</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string[] RequiredFolders(FrameworkSetting frameworkSetting)</code></td><td>The eight framework folders: <code>AvatarGeneratedDataRoot</code>, <code>ConfigRoot</code>, <code>ExportRoot</code>, <code>ImportRoot</code>, <code>SysLogRoot</code>, <code>BlueprintRoot</code>, <code>SessionRoot</code>, <code>TranslationRoot</code>.</td></tr>
+<tr><td><code>static List&lt;string&gt; PreSystemLogFileNames()</code></td><td><code>Runtime</code>, <code>Framework</code>.</td></tr>
+<tr><td><code>static List&lt;string&gt; PostSystemLogFileNames()</code></td><td><code>Configuration</code>, <code>OpenIncident</code>.</td></tr>
+<tr><td><code>static List&lt;string&gt; BlueprintNames()</code></td><td><code>ErrorLogTxt</code>, <code>SessLogTxt</code>, <code>SessLogMd</code>.</td></tr>
+<tr><td><code>static List&lt;string&gt; TranslationNames()</code></td><td><code>FormIdToName</code>.</td></tr>
+<tr><td><code>static string TranslationFilesExported()</code></td><td>The message <code>[Translation files built]</code> followed by a new line.</td></tr>
+</tbody>
+</table>
+<h2 id="errormessage">ErrorMessage</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/ErrorMessage.cs">Source</a></p>
+<p><code>internal class ErrorMessage</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string ERR1000(string errorMessage)</code></td><td>Returns <code>Error message: {errorMessage}</code>.</td></tr>
+</tbody>
+</table>
+<h2 id="redprint">Redprint</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/Redprint.cs">Source</a></p>
+<p><code>internal static class Redprint</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string DailyLog()</code></td><td>The daily log template.</td></tr>
+<tr><td><code>static string RuntimeDetails(RuntimeSetting runtimeSetting)</code></td><td>The content of <code>Runtime.details</code>.</td></tr>
+<tr><td><code>static string FrameworkSettings(FrameworkSetting frameworkSetting)</code></td><td>The content of <code>Framework.settings</code>.</td></tr>
+<tr><td><code>static string BlueprintsExported()</code></td><td>The message for exported blueprints.</td></tr>
+</tbody>
+</table>
+<h2 id="runninglog">RunningLog</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/RunningLog.cs">Source</a></p>
+<p><code>public class RunningLog</code></p>
+<p>The class is public, but both of its methods are <code>internal</code>.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string ParseRequest(string request)</code></td><td>Returns a Markdown entry: <code>**PARSE REQUEST**</code> followed by the request.</td></tr>
+<tr><td><code>static string TranslateFormId(string formId, string formName)</code></td><td>Returns a Markdown entry: <code>**TRANSLATE FORM**</code> followed by <code>Form ID: `{formId}` =&gt; Form Name: `{formName}`</code>.</td></tr>
+</tbody>
+</table>
+<pre><code class="language-csharp">sess.RunningLog += RunningLog.TranslateFormId(&quot;INCIDENT1&quot;, &quot;OpenIncident&quot;);</code></pre>
+<h2 id="sysmsg">SysMsg</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/SysMsg.cs">Source</a></p>
+<p><code>internal class SysMsg</code></p>
+<p>Messages are grouped by number: <code>0xxx</code> miscellaneous, <code>1xxx</code> web service, <code>2xxx</code> modules, <code>9xxx</code> critical. Methods that return <code>string[]</code> return <code>{ code, message }</code>.</p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>static string PretraceStartMessage(string sentScriptParam)</code></td><td><code>RunScript called with script parameter: {sentScriptParam}.</code></td></tr>
+<tr><td><code>static string[] ERR1120(string errorMessage)</code></td><td>Failed to load framework configuration.</td></tr>
+<tr><td><code>static string[] ERR1130()</code></td><td>Missing Tingen Web Service configuration file.</td></tr>
+<tr><td><code>static string[] ERR1140(string path, string errorMessage)</code></td><td>Framework verification failed: a path could not be created.</td></tr>
+<tr><td><code>static string[] ERR1210(string avatarUser, string sessionDurationMilliseconds)</code></td><td>The user's session exceeded the timeout setting.</td></tr>
+<tr><td><code>static string Error7516(string path, string errorMessage)</code></td><td>Maintenance failure message (marked <em>TODO ??</em> in the source).</td></tr>
+</tbody>
+</table>
+<h2 id="translation">Translation</h2>
+<p><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Trove/Translation.cs">Source</a></p>
+<p><code>internal class Translation</code></p>
+<table>
+<thead><tr><th>Member</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>Translation.FormId</code> (nested class)</td><td>Has a public <code>ToFormName</code> dictionary. The default maps <code>INCIDENT1</code> to <code>OpenIncident</code>.</td></tr>
+<tr><td><code>static void ExportTranslations(string translationRoot)</code></td><td>Writes each translation as <code>{name}.translation</code> JSON with <a href="TingenWebService.Du.html#dujson"><code>DuJson.ExportFile</code></a>.</td></tr>
+</tbody>
+</table>
+<p><strong>Known gap:</strong> the exported file is a plain <code>{ &quot;INCIDENT1&quot;: &quot;OpenIncident&quot; }</code> object, but <a href="TingenWebService.Core.Utility.html#avatarform"><code>AvatarForm.GetTranslatedName</code></a> reads it back into <code>Translation.FormId</code>, whose <code>ToFormName</code> is a field. <code>System.Text.Json</code> does not populate fields by default, so editing the file may have no effect and the built-in default applies. This was found by reading the source and has not been confirmed at run time.</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Trove.md">docs/api/md/TingenWebService.Core.Trove.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+</main>
+</div>
+</body>
+</html>
