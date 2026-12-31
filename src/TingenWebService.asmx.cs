@@ -25,7 +25,7 @@ namespace TingenWebService
         /// <br/>
         /// This is set in <c>Properties.AssemblyInfo.cs</c>.
         /// </remarks>
-        /// <value>The assembly version in <c>major.minor.build.revision</c> format, e.g., "26.12.0.0".</value>
+        /// <value>The assembly version in <c>major.minor.build.revision</c> format, e.g., "27.1.0.0".</value>
         private static string _appVersion { get; set; } = Assembly.GetExecutingAssembly().GetName().Version.ToString();
 
         /// <summary>Initializes a Tingen Web Service session instance.</summary>

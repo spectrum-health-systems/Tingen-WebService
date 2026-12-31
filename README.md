@@ -11,7 +11,7 @@
 
   <h3>A custom web service for Netsmart's AvatarNX™ EHR platform</h3>
 
-  ![RELEASE](https://img.shields.io/badge/release-26.12-teal)&nbsp;
+  ![RELEASE](https://img.shields.io/badge/release-27.1-teal)&nbsp;
   ![STAGE](https://img.shields.io/badge/DEVELOPMENT-orange)&nbsp; <!-- Alpha = Red, Beta = Yellow, Stable = Green, Development = Orange -->
   ![LICENSE](https://img.shields.io/badge/license-apache-blue)&nbsp;
   ![Platform](https://img.shields.io/badge/platform-windows-lightgrey)&nbsp;

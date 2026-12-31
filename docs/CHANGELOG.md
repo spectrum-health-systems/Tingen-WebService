@@ -10,6 +10,14 @@
 
 All notable changes to the Tingen Web Service are documented in this file. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [R27.1] - 2026-12-31
+
+> Please see the [release notes](./rn/rn27.1.md) for more details.
+
+### Changed
+
+- Web service version to 27.1.0.0
+
 ## [R26.12] - 2026-12-09
 
 > Please see the [release notes](./rn/rn26.12.md) for more details.
@@ -77,7 +85,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R26.5] - 2026-07-24
 
-> There are no release notes for R26.5.
+> Please see the [release notes](./rn/rn26.5.md) for more details.
 
 ### Changed
 
@@ -87,7 +95,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R26.4] - 2026-07-24
 
-> There are no release notes for R26.4.
+> Please see the [release notes](./rn/rn26.4.md) for more details.
 
 ### Changed
 
@@ -97,7 +105,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R26.3] - 2026-07-24
 
-> There are no release notes for R26.3.
+> Please see the [release notes](./rn/rn26.3.md) for more details.
 
 ### Changed
 
@@ -107,7 +115,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R26.2] - 2026-07-24
 
-> There are no release notes for R26.2.
+> Please see the [release notes](./rn/rn26.2.md) for more details.
 
 ### Changed
 
@@ -117,7 +125,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R26.1] - 2026-07-24
 
-> There are no release notes for R26.1.
+> Please see the [release notes](./rn/rn26.1.md) for more details.
 
 ### Changed
 
@@ -138,7 +146,7 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 
 ## [R25.12] - 2025-12-14
 
-> There are no release notes for R25.12.
+> Please see the [release notes](./rn/rn25.12.md) for more details.
 
 This release was a year-end wrap up without any changes.
 
