@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ Testing
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ Testing
 
 <div align="center">
 
-  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>Testing</h1>
 
@@ -34,4 +34,4 @@ Read [OpenIncidentAvatarTests.md](./OpenIncidentAvatarTests.md) to test the Open
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ Testing
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ Testing

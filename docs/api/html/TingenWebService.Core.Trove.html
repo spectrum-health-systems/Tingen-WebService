@@ -10,17 +10,18 @@
 <div class="layout">
 <nav>
 <a class="brand" href="index.html">Tingen Web Service API</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a href="../../man/html/index.html">Manual</a> &middot; <a href="../../devman/html/index.html">Development manual</a> &middot; <a class="current" href="index.html">API documentation</a></div>
 <ul>
 <li><a href="index.html">Overview</a></li>
-<li><a href="TingenWebService.html">TingenWebService</a></li>
-<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
 <li><a href="TingenWebService.Core.Avatar.html">TingenWebService.Core.Avatar</a></li>
 <li><a href="TingenWebService.Core.Framework.html">TingenWebService.Core.Framework</a></li>
 <li><a href="TingenWebService.Core.Logger.html">TingenWebService.Core.Logger</a></li>
+<li><a href="TingenWebService.Core.html">TingenWebService.Core</a></li>
 <li><a href="TingenWebService.Core.Session.html">TingenWebService.Core.Session</a></li>
 <li class="current"><a href="TingenWebService.Core.Trove.html">TingenWebService.Core.Trove</a></li>
 <li><a href="TingenWebService.Core.Utility.html">TingenWebService.Core.Utility</a></li>
 <li><a href="TingenWebService.Du.html">TingenWebService.Du</a></li>
+<li><a href="TingenWebService.html">TingenWebService</a></li>
 <li><a href="TingenWebService.Module.OpenIncident.html">TingenWebService.Module.OpenIncident</a></li>
 </ul>
 </nav>
@@ -128,7 +129,7 @@
 </tbody>
 </table>
 <p><strong>Known gap:</strong> the exported file is a plain <code>{ &quot;INCIDENT1&quot;: &quot;OpenIncident&quot; }</code> object, but <a href="TingenWebService.Core.Utility.html#avatarform"><code>AvatarForm.GetTranslatedName</code></a> reads it back into <code>Translation.FormId</code>, whose <code>ToFormName</code> is a field. <code>System.Text.Json</code> does not populate fields by default, so editing the file may have no effect and the built-in default applies. This was found by reading the source and has not been confirmed at run time.</p>
-<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Trove.md">docs/api/md/TingenWebService.Core.Trove.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-ApiHtml.js</code>.</footer>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/api/md/TingenWebService.Core.Trove.md">docs/api/md/TingenWebService.Core.Trove.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js api</code>.</footer>
 </main>
 </div>
 </body>

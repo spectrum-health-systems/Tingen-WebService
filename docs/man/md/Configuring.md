@@ -1,14 +1,14 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ Configuring the service
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ Configuring the service
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>Configuring the service</h1>
 
 </div>
 
-This page is for administrators. It explains where the service keeps its settings, what each configuration file controls, and how to edit a file safely. The steps for building and publishing the service are in the [development manual](../devman/PublishToUat.md).
+This page is for administrators. It explains where the service keeps its settings, what each configuration file controls, and how to edit a file safely. The steps for building and publishing the service are in the [development manual](../../devman/md/PublishToUat.md).
 
 | CONTENTS |
 |:---------|
@@ -47,7 +47,7 @@ For example, the test (UAT) system keeps its settings in `WebService\UAT\Config`
 If a file is missing, the service creates it with default values the next time it needs it. You can then edit the file.
 
 > [!WARNING]
-> The service does not rewrite a file that already exists. If a new version of the service adds a setting, the setting won't appear in your file until you add it yourself. Check the [development manual](../devman/src/README.md) class pages for the full list of settings.
+> The service does not rewrite a file that already exists. If a new version of the service adds a setting, the setting won't appear in your file until you add it yourself. Check the [development manual](../../devman/md/src/README.md) class pages for the full list of settings.
 
 ## Changing a setting
 
@@ -79,4 +79,4 @@ The service keeps the following folders inside each Avatar system's folder. You 
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ Configuring the service
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ Configuring the service

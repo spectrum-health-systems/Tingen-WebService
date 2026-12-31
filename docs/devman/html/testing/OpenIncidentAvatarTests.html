@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Incident Avatar tests · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="../index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../../index.html">Home</a> &middot; <a href="../../../man/html/index.html">Manual</a> &middot; <a class="current" href="../index.html">Development manual</a> &middot; <a href="../../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="../index.html">Overview</a></li>
+<li><a href="../Guidelines.html">Development guidelines</a></li>
+<li><a href="../PublishToUat.html">Publish to UAT</a></li>
+<li><a href="../Requirements.html">Development requirements</a></li>
+<li><a href="../Stages.html">Development stages</a></li>
+<li><details><summary><span><a href="../src/index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="../src/ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="../src/TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="../src/Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="../src/Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="../src/Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="../src/Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="../src/Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="../src/Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="../src/Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="../src/Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="../src/Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="../src/Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="../src/Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="../src/Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="../src/Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="../src/Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="../src/Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="../src/Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="../src/Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="../src/Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="../src/Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="../src/Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="../src/Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="../src/Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="../src/Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="../src/Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="../src/Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="../src/Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="../src/Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="../src/Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="../src/Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="../src/Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details open><summary><span><a href="index.html">Testing</a></span></summary>
+<ul>
+<li class="current"><a href="OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="OtherTests.html">Other tests</a></li>
+<li><a href="UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Development manual</a> ❬ <a href="index.html">Testing</a> ❬ Open Incident Avatar tests</p>
+<h1 id="open-incident-avatar-tests">Open Incident Avatar tests</h1>
+<p>These manual tests check the Open Incident module through Avatar in a UAT environment. Unit tests cannot cover this module because it depends on Avatar requests and the <code>OpenIncident.config</code> file.</p>
+<blockquote class="alert alert-important">
+<p class="alert-title">Important</p>
+<p>Run these tests only in UAT. Do not run them in production.</p>
+</blockquote>
+<h2 id="what-the-code-does-today">What the code does today</h2>
+<p>Read this section before you run the tests. The legacy checklist describes behavior that the current code does not perform.</p>
+<table>
+<thead><tr><th>Behavior</th><th>Status</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>The form request is routed to the module when the script parameter starts with <code>_</code> and the name is <code>OpenIncident</code>.</td><td>Implemented</td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/AvatarData/AvatarScriptParameter.cs">AvatarScriptParameter.cs</a> <code>SpecificFormRequest</code></td></tr>
+<tr><td><code>OpenIncidentRequest.Parse</code> loads <code>OpenIncident.config</code> from the config root.</td><td>Implemented</td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Module/OpenIncident/OpenIncidentRequest.cs">OpenIncidentRequest.cs</a> <code>Parse</code></td></tr>
+<tr><td>If the config file is missing, <code>OpenIncidentSetting.Load</code> writes one with default values.</td><td>Implemented</td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Module/OpenIncident/OpenIncidentSetting.cs">OpenIncidentSetting.cs</a> <code>Load</code> and <code>Build</code></td></tr>
+<tr><td>A user on <code>BypassList</code> skips the module. A line is added to the running log, and processing stops. The match ignores case.</td><td>Implemented</td><td><code>BypassUser</code> in <code>OpenIncidentRequest.cs</code></td></tr>
+<tr><td><code>Mode</code> is read and traced, but it does not stop the module. <code>enabled</code> and <code>disabled</code> behave the same in code.</td><td>Implemented (see note)</td><td><code>ModuleEnabled</code> in <code>OpenIncidentRequest.cs</code></td></tr>
+<tr><td>Author checks (<code>NotOriginalAuthorOpenMsg</code>, <code>NotOriginalAuthorSubmitMsg</code>), role checks (<code>AuthorizedUserRoles</code>, <code>NotMemberOfAuthorizedUserRoleMsg</code>), and program checks (<code>InvalidProgramOfIncidentMsg</code>)</td><td><strong>Not implemented.</strong> The settings are defined, but no code reads them.</td><td>Only <code>OpenIncidentSetting.cs</code> and the generated XML doc reference them.</td></tr>
+<tr><td>Unknown user description message (<code>UnknownUserDescriptionMsg</code>)</td><td><strong>Not implemented.</strong> Same as above.</td><td>Same as above</td></tr>
+</tbody>
+</table>
+<blockquote class="alert alert-warning">
+<p class="alert-title">Warning</p>
+<p>The legacy Open Incident checklist in <code>docs/dev/testing/_Testing-open-incident-form.md</code> expects the Mode setting and author checks to change what users see. The current code does not do this. Treat those checklist items as <strong>not yet testable</strong> until the behavior is built. Do not mark them as passed.</p>
+</blockquote>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>The <code>Mode</code> value is only traced. Set it to <code>enabled</code> or <code>disabled</code> as the configuration calls for, but do not expect the form to change because of it.</p>
+</blockquote>
+<h2 id="prerequisites">Prerequisites</h2>
+<table>
+<thead><tr><th>Item</th><th>Details</th><th>Verified</th></tr></thead>
+<tbody>
+<tr><td>UAT Avatar environment</td><td>Access to Avatar UAT with ScriptLink and the Tingen Web Service deployed</td><td>Assumed. Confirm before the test.</td></tr>
+<tr><td>Two Avatar users</td><td><code>TESTWSVCA</code> (role <code>SuperUsers</code>) and <code>TESTWSVCB</code> (role <code>NXOPNURSE</code>)</td><td>From legacy checklist. Not verified in source.</td></tr>
+<tr><td>Translation table entry</td><td>Add each test user to <code>USERID_UserDescription_Active.translation</code></td><td>From legacy checklist. The source reads <code>UseLocalTranslations</code> in <code>OpenIncidentSetting</code>. Confirm the table location before the test.</td></tr>
+<tr><td>Config file</td><td><code>Tingen_Data\WebService\UAT\Config\OpenIncident.config</code></td><td>Yes, <code>Load</code> reads it from <code>ConfigRoot</code></td></tr>
+<tr><td>Web service test form</td><td>The Avatar form that sends the <code>_OpenIncident</code> script parameter</td><td>From legacy checklist. See <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/testing/_Testing-avatar-web-service-testing-form.md">_Testing-avatar-web-service-testing-form.md</a>.</td></tr>
+</tbody>
+</table>
+<h2 id="configuration-reference">Configuration reference</h2>
+<p>The default values written by <code>Build</code> are:</p>
+<table>
+<thead><tr><th>Field</th><th>Default</th></tr></thead>
+<tbody>
+<tr><td><code>UseLocalTranslations</code></td><td><code>true</code></td></tr>
+<tr><td><code>BriefIncidentDescriptionFieldId</code></td><td><code>2</code></td></tr>
+<tr><td><code>ProgramOfIncidentFieldId</code></td><td><code>20</code></td></tr>
+<tr><td><code>PersonCompletingIncidentFormFieldId</code></td><td><code>32</code></td></tr>
+<tr><td><code>BypassList</code></td><td>Not set by default. Add Avatar usernames here.</td></tr>
+<tr><td><code>Mode</code></td><td>Not set by default. Set it to <code>enabled</code> or <code>disabled</code>.</td></tr>
+</tbody>
+</table>
+<h2 id="test-cases">Test cases</h2>
+<p>Each case says what to do and what result to expect. The <strong>Expected</strong> column is based on the code, unless the status says otherwise.</p>
+<h3 id="1-config-file-is-created-when-missing">1. Config file is created when missing</h3>
+<ol>
+<li>Make sure no Open Incident request is running. The config file is read on each request.</li>
+<li>Rename or delete <code>Tingen_Data\WebService\UAT\Config\OpenIncident.config</code>.</li>
+<li>Open an Open Incident form in Avatar with the web service test form.</li>
+<li><strong>Expected:</strong> The file is recreated with the default values above. The request does not fail.</li>
+</ol>
+<h3 id="2-bypass-list-skips-the-module">2. Bypass list skips the module</h3>
+<ol>
+<li>Set <code>BypassList</code> to include <code>TESTWSVCB</code>, then save the file.</li>
+<li>Sign in as <code>TESTWSVCB</code> and open an Open Incident form.</li>
+<li><strong>Expected:</strong> The running log contains <code>Bypass user TESTWSVCB detected. OpenIncident module will not be processed.</code> <code>Parse</code> returns without running any more module code.</li>
+<li>Remove <code>TESTWSVCB</code> from the list and repeat.</li>
+<li><strong>Expected:</strong> The bypass line does not appear.</li>
+</ol>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>Where the running log is written for a request is not verified in source. Check the session folder under <code>Tingen_Data\WebService\UAT\Session\</code> for the line.</p>
+</blockquote>
+<h3 id="3-case-insensitive-bypass-match">3. Case-insensitive bypass match</h3>
+<ol>
+<li>Set <code>BypassList</code> to <code>testwsvcb</code> (lowercase).</li>
+<li>Sign in as <code>TESTWSVCB</code> and open an Open Incident form.</li>
+<li><strong>Expected:</strong> The bypass line appears, as in test 2.</li>
+</ol>
+<h3 id="4-mode-has-no-effect-on-the-request">4. Mode has no effect on the request</h3>
+<ol>
+<li>Set <code>Mode</code> to <code>disabled</code>, then open an Open Incident form as <code>TESTWSVCA</code>.</li>
+<li>Set <code>Mode</code> to <code>enabled</code>, then open the same form.</li>
+<li><strong>Expected:</strong> Both requests process the same way. Only the trace log differs.</li>
+</ol>
+<h3 id="5-author-role-and-program-checks">5. Author, role, and program checks</h3>
+<p>Do not run these until the behavior is implemented. The messages are defined in <code>OpenIncident.config</code>, but no code reads them yet.</p>
+<table>
+<thead><tr><th>Scenario</th><th>Expected once implemented</th></tr></thead>
+<tbody>
+<tr><td>A non-author opens an incident created by another user</td><td>Information message: <code>NotOriginalAuthorOpenMsg</code></td></tr>
+<tr><td>A non-author submits an incident</td><td>Hard stop: <code>NotOriginalAuthorSubmitMsg</code></td></tr>
+<tr><td>A user without an authorized role opens an incident</td><td><code>NotMemberOfAuthorizedUserRoleMsg</code></td></tr>
+<tr><td>Program of Incident is invalid</td><td><code>InvalidProgramOfIncidentMsg</code></td></tr>
+<tr><td>User description not in the translation table</td><td><code>UnknownUserDescriptionMsg</code></td></tr>
+</tbody>
+</table>
+<h2 id="record-the-results">Record the results</h2>
+<p>For each case, record the date, the tester, the Avatar user, the <code>OpenIncident.config</code> values, and the outcome (pass, fail, or not testable). Keep the session folder paths for any failed case.</p>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Development manual</a> ❬ <a href="index.html">Testing</a> ❬ Open Incident Avatar tests</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/testing/OpenIncidentAvatarTests.md">docs/devman/md/testing/OpenIncidentAvatarTests.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LogEvent.cs · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="../../../assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="../../../index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../../../../index.html">Home</a> &middot; <a href="../../../../../man/html/index.html">Manual</a> &middot; <a class="current" href="../../../index.html">Development manual</a> &middot; <a href="../../../../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="../../../index.html">Overview</a></li>
+<li><a href="../../../Guidelines.html">Development guidelines</a></li>
+<li><a href="../../../PublishToUat.html">Publish to UAT</a></li>
+<li><a href="../../../Requirements.html">Development requirements</a></li>
+<li><a href="../../../Stages.html">Development stages</a></li>
+<li><details open><summary><span><a href="../../index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="../../ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="../../TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details open><summary>Core</summary>
+<ul>
+<li><a href="../AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="../RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="../Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="../Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="../Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="../Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details open><summary>Logger</summary>
+<ul>
+<li><a href="LogComponents.cs.html">LogComponents.cs</a></li>
+<li class="current"><a href="LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="../Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="../Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="../Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="../Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="../Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="../Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="../Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="../Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="../Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="../Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="../Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="../Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="../Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="../Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="../../Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="../../Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="../../Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="../../Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="../../Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="../../Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="../../Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary><span><a href="../../../testing/index.html">Testing</a></span></summary>
+<ul>
+<li><a href="../../../testing/OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="../../../testing/OtherTests.html">Other tests</a></li>
+<li><a href="../../../testing/UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../../index.html">Diagrams and flowcharts</a> ❬ LogEvent.cs</p>
+<h1 id="logeventcs">LogEvent.cs</h1>
+<p>This diagram shows the structure of the <code>LogEvent</code> class in <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Core/Logger/LogEvent.cs">LogEvent.cs</a>. The class exposes one method for each kind of log the web service writes.</p>
+<pre class="mermaid">classDiagram
+    class LogEvent {
+        +Daily(string, string, string, string, string, string)$ void
+        +Error(string, string, string, string, string)$ void
+        +Primeval(string, string)$ void
+        +Session(Sess)$ void
+        +SystemLog(string, string, string)$ void
+        +Trace(int, int, string, string, string, int)$ void
+    }
+
+    class LogUtility {
+        +WriteLocal(string, string, string)$ void
+    }
+
+    class Sess {
+        +RuntimeSetting RuntimeSetting
+        +FrameworkSetting FrameworkSetting
+        +AppSetting AppSetting
+        +Tracer Trc
+        +string SessionFolder
+        +string RunningDetail
+    }
+
+    class Redprint {
+        +DailyLog()$ string
+    }
+
+    class SysMsg {
+        +ERR1210(string, string)$ string[]
+    }
+
+    class DuDirectory {
+        +ForceExist(string)$ void
+    }
+
+    LogEvent ..&gt; LogUtility : writes every log file
+    LogEvent ..&gt; Sess : Session() reads session details
+    LogEvent ..&gt; Redprint : Daily() builds log text
+    LogEvent ..&gt; SysMsg : Session() builds timeout error
+    LogEvent ..&gt; DuDirectory : creates log folders</pre>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>Every method writes through <code>LogUtility.WriteLocal()</code>, except <code>Trace()</code>, which writes an empty file whose name encodes the caller's class, method, and line number.</li>
+<li><code>Trace()</code> only writes when <code>levelLimit</code> is not <code>0</code> and <code>traceLevel</code> is less than or equal to <code>levelLimit</code>. It then calls <code>Thread.Sleep(levelLimit)</code>, so a higher trace limit slows the request.</li>
+<li><code>Primeval()</code> writes to the hard-coded path <code>C:\Tingen_Data\Development\PrimevalLog</code>, not to the configured data root. It sleeps for 5 ms first, so that file names stay unique.</li>
+<li><code>Session()</code> contains a placeholder line, <code>sess.RunningDetail = &quot;Blah blah blah...&quot; // TESTING</code>. This overwrites the running detail on every session, so it should be removed before release.</li>
+<li><code>Session()</code> compares the session duration against <code>SessionTimeout</code> by string prefix (<code>StartsWith(&quot;00:00:...&quot;)</code>). This is fragile, and it only works for timeouts of 0 minutes.</li>
+<li><code>Session()</code> writes the <code>.session</code> text log when <code>SessionLogTextFormat</code> is set, and the <code>.session.md</code> Markdown log when <code>SessionLogMarkdownFormat</code> is set.</li>
+</ul>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../../index.html">Diagrams and flowcharts</a> ❬ LogEvent.cs</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/src/Core/Logger/LogEvent.cs.md">docs/devman/md/src/Core/Logger/LogEvent.cs.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({ startOnLoad: true, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+</script>
+</body>
+</html>

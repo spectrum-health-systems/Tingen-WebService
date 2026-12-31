@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ About
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ About
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>About the Tingen Web Service</h1>
 
@@ -62,4 +62,4 @@ You don't open the Tingen Web Service yourself. AvatarNX™ sends it requests in
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ About
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ About

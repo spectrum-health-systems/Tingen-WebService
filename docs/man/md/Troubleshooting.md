@@ -1,14 +1,14 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ Troubleshooting and logs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ Troubleshooting and logs
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>Troubleshooting and logs</h1>
 
 </div>
 
-This page explains how to check the service, where its logs are kept, and what the most common messages mean. If you can't solve a problem with this page, follow the steps in [Support](../SUPPORT.md) and include the log entries described below.
+This page explains how to check the service, where its logs are kept, and what the most common messages mean. If you can't solve a problem with this page, follow the steps in [Support](../../SUPPORT.md) and include the log entries described below.
 
 | CONTENTS |
 |:---------|
@@ -73,4 +73,4 @@ These folders are inside the Avatar system folder described in [Configuring the 
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ Troubleshooting and logs
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ Troubleshooting and logs

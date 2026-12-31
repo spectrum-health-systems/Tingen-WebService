@@ -1,4 +1,4 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Other tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Other tests
 
 # Other tests
 
@@ -22,7 +22,7 @@ These tests are not part of the Tingen Web Service test run. They are not in the
 
 ## Manual post-release checklists
 
-The manual checklists live in [docs/dev/testing/](../../dev/testing/README.md). They are run by hand in UAT after a release. They are not automated.
+The manual checklists live in [docs/dev/testing/](../../../dev/testing/README.md). They are run by hand in UAT after a release. They are not automated.
 
 | Checklist | Status and use |
 |-----------|----------------|
@@ -38,4 +38,4 @@ The manual checklists live in [docs/dev/testing/](../../dev/testing/README.md). 
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Other tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Other tests

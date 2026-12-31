@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenIncident · Tingen Web Service Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service Manual</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a class="current" href="index.html">Manual</a> &middot; <a href="../../devman/html/index.html">Development manual</a> &middot; <a href="../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="About.html">About the Tingen Web Service</a></li>
+<li><a href="Configuring.html">Configuring the service</a></li>
+<li class="current"><a href="OpenIncident.html">OpenIncident</a></li>
+<li><a href="Troubleshooting.html">Troubleshooting and logs</a></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ OpenIncident</p>
+<div align="center">
+  <img src="assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>OpenIncident</h1>
+</div>
+<table>
+<thead><tr><th>CONTENTS</th></tr></thead>
+<tbody>
+<tr><td><a href="#what-openincident-is">What OpenIncident is</a></td></tr>
+<tr><td><a href="#what-it-does-today">What it does today</a></td></tr>
+<tr><td><a href="#the-settings-file">The settings file</a></td></tr>
+<tr><td><a href="#using-the-bypass-list">Using the bypass list</a></td></tr>
+<tr><td><a href="#turning-the-feature-off">Turning the feature off</a></td></tr>
+</tbody>
+</table>
+<hr>
+<h2 id="what-openincident-is">What OpenIncident is</h2>
+<p>OpenIncident is a feature for AvatarNX™ incident forms. When an incident form is opened, AvatarNX™ asks the Tingen Web Service to handle the request, and the OpenIncident feature decides what to do with it.</p>
+<blockquote class="alert alert-warning">
+<p class="alert-title">Warning</p>
+<p>OpenIncident is still in development. The feature is not complete, and this page describes only what the current version does.</p>
+</blockquote>
+<h2 id="what-it-does-today">What it does today</h2>
+<p>In the current version, OpenIncident does one thing:</p>
+<ul>
+<li>If the user who opened the form is on the <a href="#using-the-bypass-list">bypass list</a>, OpenIncident stops and does no further work for that request. The service adds a line to the session's log to say so.</li>
+</ul>
+<p>For every other user, OpenIncident records that it received the request and does nothing else.</p>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>The settings file also holds an authorized roles list, field IDs, and messages for incident checks. The current version doesn't use them when it handles a request, so changing them has no effect on AvatarNX™ today.</p>
+</blockquote>
+<h2 id="the-settings-file">The settings file</h2>
+<p>OpenIncident reads its settings from <code>OpenIncident.config</code> in the <code>Config</code> folder for your Avatar system. See <a href="Configuring.html#where-the-settings-are-kept">Configuring the service</a> for the location.</p>
+<p>The settings that the current version uses are shown below. Other settings in the file are described in the <a href="../../devman/html/src/Module/OpenIncident/OpenIncidentSetting.cs.html">development manual</a>.</p>
+<table>
+<thead><tr><th>Setting</th><th>Use today</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td><code>Mode</code></td><td>Logged only</td><td>Should be <code>enabled</code>. See <a href="#turning-the-feature-off">Turning the feature off</a>.</td></tr>
+<tr><td><code>BypassList</code></td><td>Yes</td><td>A list of user IDs that OpenIncident skips.</td></tr>
+</tbody>
+</table>
+<p>The following example shows the two settings in use. The user IDs are examples only.</p>
+<pre><code class="language-json">{
+  &quot;Mode&quot;: &quot;enabled&quot;,
+  &quot;BypassList&quot;: [
+    &quot;EXAMPLE.USER1&quot;,
+    &quot;EXAMPLE.USER2&quot;
+  ]
+}</code></pre>
+<blockquote class="alert alert-tip">
+<p class="alert-title">Tip</p>
+<p>Set <code>Mode</code> to <code>enabled</code> in the file, as shown above. The current version only logs this value, so it does not change how requests are handled.</p>
+</blockquote>
+<h2 id="using-the-bypass-list">Using the bypass list</h2>
+<p>Use the bypass list for users who should not go through OpenIncident, such as testers or staff who manage the system.</p>
+<ul>
+<li>Add each user ID to <code>BypassList</code>, in quotation marks, separated by commas.</li>
+<li>User IDs are not case-sensitive, so <code>jsmith</code> and <code>JSmith</code> match the same entry.</li>
+<li>Remove a user ID from the list to stop bypassing that user. The change applies to the next request.</li>
+</ul>
+<blockquote class="alert alert-important">
+<p class="alert-title">Important</p>
+<p>Use real user IDs only in the configuration file on the server. Don't copy them into emails, tickets, or documents.</p>
+</blockquote>
+<h2 id="turning-the-feature-off">Turning the feature off</h2>
+<blockquote class="alert alert-caution">
+<p class="alert-title">Caution</p>
+<p>In the current version, changing <code>Mode</code> does <strong>not</strong> turn OpenIncident off. The service records the value but still processes requests. To stop OpenIncident from handling a user's requests, add that user to the bypass list instead.</p>
+</blockquote>
+<br/>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ OpenIncident</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/man/md/OpenIncident.md">docs/man/md/OpenIncident.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js man</code>.</footer>
+</main>
+</div>
+</body>
+</html>

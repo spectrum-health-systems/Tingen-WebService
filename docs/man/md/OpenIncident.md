@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ OpenIncident
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ OpenIncident
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>OpenIncident</h1>
 
@@ -40,7 +40,7 @@ For every other user, OpenIncident records that it received the request and does
 
 OpenIncident reads its settings from `OpenIncident.config` in the `Config` folder for your Avatar system. See [Configuring the service](Configuring.md#where-the-settings-are-kept) for the location.
 
-The settings that the current version uses are shown below. Other settings in the file are described in the [development manual](../devman/src/Module/OpenIncident/OpenIncidentSetting.cs.md).
+The settings that the current version uses are shown below. Other settings in the file are described in the [development manual](../../devman/md/src/Module/OpenIncident/OpenIncidentSetting.cs.md).
 
 | Setting | Use today | What it does |
 |:--------|:----------|:-------------|
@@ -82,4 +82,4 @@ Use the bypass list for users who should not go through OpenIncident, such as te
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [User manual](README.md) ❬ OpenIncident
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [User manual](README.md) ❬ OpenIncident

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting and logs · Tingen Web Service Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service Manual</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a class="current" href="index.html">Manual</a> &middot; <a href="../../devman/html/index.html">Development manual</a> &middot; <a href="../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="About.html">About the Tingen Web Service</a></li>
+<li><a href="Configuring.html">Configuring the service</a></li>
+<li><a href="OpenIncident.html">OpenIncident</a></li>
+<li class="current"><a href="Troubleshooting.html">Troubleshooting and logs</a></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ Troubleshooting and logs</p>
+<div align="center">
+  <img src="assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>Troubleshooting and logs</h1>
+</div>
+<p>This page explains how to check the service, where its logs are kept, and what the most common messages mean. If you can't solve a problem with this page, follow the steps in <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/SUPPORT.md">Support</a> and include the log entries described below.</p>
+<table>
+<thead><tr><th>CONTENTS</th></tr></thead>
+<tbody>
+<tr><td><a href="#checking-the-version">Checking the version</a></td></tr>
+<tr><td><a href="#daily-checks">Daily checks</a></td></tr>
+<tr><td><a href="#where-the-logs-are">Where the logs are</a></td></tr>
+<tr><td><a href="#common-messages">Common messages</a></td></tr>
+<tr><td><a href="#common-problems">Common problems</a></td></tr>
+</tbody>
+</table>
+<hr>
+<h2 id="checking-the-version">Checking the version</h2>
+<p>To find out which version of the service is installed, ask your administrator to call the service's <code>GetVersion</code> method. The service replies with the text <code>VERSION</code>, followed by the version number of the installed build.</p>
+<blockquote class="alert alert-tip">
+<p class="alert-title">Tip</p>
+<p>Include the version number when you report a problem. Different versions behave differently.</p>
+</blockquote>
+<h2 id="daily-checks">Daily checks</h2>
+<p>The first time the service handles a request each day, it checks its own folders and files. It makes sure that:</p>
+<ul>
+<li>the folders listed in <a href="Configuring.html#folders-the-service-uses">Configuring the service</a> exist, and creates any that are missing</li>
+<li>the system logs are in place</li>
+<li>the blueprint and translation files are in place</li>
+</ul>
+<p>The result is written to a daily log file named with the date, for example <code>20261210.daily</code>, in the <code>SysLog</code> folder. Each day has one file, and the check doesn't run again that day.</p>
+<blockquote class="alert alert-warning">
+<p class="alert-title">Warning</p>
+<p>The daily log can say that the framework is <code>OK</code> even when a folder could not be created. If a folder fails, the service records an <code>ERR1000-FrameworkValidationFailed</code> entry in the same log and keeps going. Always look for error entries, not only the overall status.</p>
+</blockquote>
+<h2 id="where-the-logs-are">Where the logs are</h2>
+<table>
+<thead><tr><th>Log</th><th>Location</th><th>What it records</th></tr></thead>
+<tbody>
+<tr><td>Session logs</td><td><code>Session\&lt;user ID&gt;\&lt;date&gt;\&lt;time&gt;</code> in the Avatar system folder</td><td>Each request: the user, the work done, and any notes the service added.</td></tr>
+<tr><td>Daily log</td><td><code>SysLog\&lt;date&gt;.daily</code></td><td>The daily check result, the build, and how long the check took.</td></tr>
+<tr><td>System and error logs</td><td><code>SysLog</code></td><td>Errors and system events.</td></tr>
+</tbody>
+</table>
+<p>These folders are inside the Avatar system folder described in <a href="Configuring.html#where-the-settings-are-kept">Configuring the service</a>.</p>
+<h2 id="common-messages">Common messages</h2>
+<table>
+<thead><tr><th>Message</th><th>What it means</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td><code>ERR1000-FailedToLoadFrameworkSettings</code></td><td>The service could not read its folder settings.</td><td>Check that the data folder exists and that the service account can read it. Then contact your developer.</td></tr>
+<tr><td><code>ERR1000-FrameworkValidationFailed</code></td><td>A folder could not be created during the daily check.</td><td>Check the permissions on the data folder. The check runs again on the next day, or your developer can delete that day's <code>.daily</code> file to run it sooner.</td></tr>
+<tr><td><code>ERR1020_MissingScriptParameter</code></td><td>A request arrived without the code that says what it is for.</td><td>This usually means AvatarNX™ is calling the service incorrectly. Contact your developer.</td></tr>
+<tr><td><code>Bypass user &lt;user ID&gt; detected</code></td><td>A user on the bypass list made a request, and OpenIncident was skipped.</td><td>This is expected for users on the list. See <a href="OpenIncident.html#using-the-bypass-list">OpenIncident</a>.</td></tr>
+</tbody>
+</table>
+<h2 id="common-problems">Common problems</h2>
+<table>
+<thead><tr><th>Problem</th><th>Likely cause</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>A request does nothing.</td><td>The request isn't for a feature the service has.</td><td>Check the <a href="About.html#what-it-does">features table</a>. Requests for unknown features are ignored.</td></tr>
+<tr><td>OpenIncident doesn't react to a change in <code>Mode</code>.</td><td>The current version doesn't use <code>Mode</code> to turn the feature off.</td><td>Use the bypass list instead. See <a href="OpenIncident.html#turning-the-feature-off">Turning the feature off</a>.</td></tr>
+<tr><td>A bypassed user is still handled by OpenIncident.</td><td>The user ID doesn't match the list, or the file isn't valid JSON.</td><td>Check the spelling of the user ID, the commas, and the quotation marks. Then check the session log for a <code>Bypass user</code> line.</td></tr>
+<tr><td>Changes to a configuration file have no effect.</td><td>The file has a syntax error, so the service can't read it.</td><td>Check the file for missing commas or quotation marks. Compare it with the backup you kept before editing. Then check the daily log for an error.</td></tr>
+<tr><td>A setting you expected is missing from a file.</td><td>The file was created by an earlier version.</td><td>Add the setting yourself. See <a href="Configuring.html#the-configuration-files">Configuring the service</a>.</td></tr>
+</tbody>
+</table>
+<br/>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ Troubleshooting and logs</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/man/md/Troubleshooting.md">docs/man/md/Troubleshooting.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js man</code>.</footer>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publish to UAT · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a href="../../man/html/index.html">Manual</a> &middot; <a class="current" href="index.html">Development manual</a> &middot; <a href="../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="Guidelines.html">Development guidelines</a></li>
+<li class="current"><a href="PublishToUat.html">Publish to UAT</a></li>
+<li><a href="Requirements.html">Development requirements</a></li>
+<li><a href="Stages.html">Development stages</a></li>
+<li><details><summary><span><a href="src/index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="src/ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="src/TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="src/Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="src/Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="src/Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="src/Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="src/Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="src/Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="src/Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="src/Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="src/Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="src/Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="src/Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="src/Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="src/Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="src/Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="src/Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="src/Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="src/Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="src/Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="src/Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="src/Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="src/Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="src/Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="src/Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="src/Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="src/Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="src/Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="src/Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="src/Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="src/Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="src/Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary><span><a href="testing/index.html">Testing</a></span></summary>
+<ul>
+<li><a href="testing/OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="testing/OtherTests.html">Other tests</a></li>
+<li><a href="testing/UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="index.html">Development manual</a> ❬ Publish to UAT</p>
+<div align="center">
+  <img src="assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>Publish to UAT</h1>
+</div>
+<hr>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p><strong><em>The Tingen Web Service should only be published to your UAT environment</strong></em>. This ensures that your production environment remains stable and unaffected by development changes.</p>
+<p>For details on how to publish to your production environment, please refer to the <span class="todo" title="This link is not available yet.">Production Deployment Guide</span>.</p>
+</blockquote>
+<hr>
+<table>
+<thead><tr><th>CONTENTS</th></tr></thead>
+<tbody>
+<tr><td><a href="#creating-a-publish-profile">Creating a publish profile</a></td></tr>
+<tr><td><a href="#publishing-to-your-uat-environment">Publishing to your UAT Environment</a></td></tr>
+<tr><td><a href="#configuring-the-uat-instance">Configuring the UAT instance</a></td></tr>
+<tr><td>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;<a href="#configuring-the-tingen-web-service">Configuring the Tingen Web Service</a></td></tr>
+<tr><td>&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;<a href="#configuring-modules">Configuring Modules</a></td></tr>
+<tr><td><a href="#examples-of-pubxml-files">Examples of pubxml files</a></td></tr>
+</tbody>
+</table>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>Depending on what documentation you are reading, you will see the terms <em>deploying</em> and <em>publishing</em> used when refering to the process of &quot;installing&quot; the Tingen Web Service.</p>
+<p><strong>Deploying</strong> means to &quot;install&quot; the Community Release of the Tingen Web Service to your LIVE environment. <strong>Publishing</strong> means to &quot;install&quot; the Tingen Web Service to a UAT environment for development purposes using the Visual Studio publish feature.</p>
+</blockquote>
+<p>Publishing a development version of the Tingen Web Service is fairly simple:</p>
+<ol>
+<li>Publish the development version to your <strong><em>UAT environment</strong></em></li>
+<li>Make any necessary configuration changes</li>
+</ol>
+<h2 id="creating-a-publish-profile">Creating a publish profile</h2>
+<blockquote class="alert alert-important">
+<p class="alert-title">Important</p>
+<p>Before you publish, make sure all resources in <code>AppData/</code> have the following settings:</p>
+<ul>
+<li><strong>Build Action</strong> = <code>Content</code></li>
+<li><strong>Copy to Output Directory</strong> = <code>Copy if newer</code></li>
+</ul>
+</blockquote>
+<p>To ceate a publish profile:</p>
+<ol>
+<li><strong>Right click</strong> on the Tingen Web Service project in Visual Studio and select <strong>Publish</strong></li>
+<li>In the <strong>Publish - Target</strong> popup, choose <strong>Folder</strong> and click <strong>Next</strong></li>
+<li>In the <strong>Publish - Folder</strong> popup, choose a location to publish the release (e.g., <code>X:\WebService\UAT</code>) and click <strong>Finish</strong></li>
+<li>Click <strong>Close</strong> to close the Publish popup</li>
+</ol>
+<p>You should now have a new publish profile called <strong>FolderProfile.pubxml</strong>.</p>
+<ol>
+<li>Click <strong>More actions</strong></li>
+<li>Click <strong>Rename</strong></li>
+<li>In the <strong>New Profile Name</strong> field, enter <strong>PublishToUAT</strong> and click <strong>OK</strong></li>
+</ol>
+<p>You should now have the following files in the <code>src/Properties/PublishProfiles</code> folder:</p>
+<details>
+  <summary>[Click here for an example of the <code>PublishToUAT.pubxml</code> file]</summary>
+<pre><code class="language-xml">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+&lt;!-- https://go.microsoft.com/fwlink/?LinkID=208121. --&gt;
+&lt;Project&gt;
+  &lt;PropertyGroup&gt;
+    &lt;DeleteExistingFiles&gt;true&lt;/DeleteExistingFiles&gt;
+    &lt;ExcludeApp_Data&gt;false&lt;/ExcludeApp_Data&gt;
+    &lt;LaunchSiteAfterPublish&gt;true&lt;/LaunchSiteAfterPublish&gt;
+    &lt;LastUsedBuildConfiguration&gt;Release&lt;/LastUsedBuildConfiguration&gt;
+    &lt;LastUsedPlatform&gt;Any CPU&lt;/LastUsedPlatform&gt;
+    &lt;PublishProvider&gt;FileSystem&lt;/PublishProvider&gt;
+    &lt;PublishUrl&gt;XWebService\UAT&lt;/PublishUrl&gt;
+    &lt;WebPublishMethod&gt;FileSystem&lt;/WebPublishMethod&gt;
+    &lt;_TargetId&gt;Folder&lt;/_TargetId&gt;
+    &lt;SiteUrlToLaunchAfterPublish /&gt;
+  &lt;/PropertyGroup&gt;
+&lt;/Project&gt;</code></pre>
+</details>
+<details>
+  <summary>[Click here for an example of the <code>PublishToUAT.pubxml.user</code> file]</summary>
+<pre><code class="language-xml">&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+&lt;!-- https://go.microsoft.com/fwlink/?LinkID=208121. --&gt;
+&lt;Project&gt;
+  &lt;PropertyGroup&gt;
+    &lt;_PublishTargetUrl&gt;X:\WebService\UAT&lt;/_PublishTargetUrl&gt;
+    &lt;History&gt;&lt;/History&gt;
+    &lt;LastFailureDetails /&gt;
+  &lt;/PropertyGroup&gt;
+  &lt;ItemGroup&gt;
+    &lt;File Include=&quot;AppData/Blueprint/critical-error.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/Blueprint/error.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/Blueprint/session-log.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/OptObjErrorMessage/tngnwsvc-test-complete.ooem&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/OptObjErrorMessage/unknown-parameter.ooem&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/TranslationTable/form_id-form_name.trans&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/TngnWsvc.xml&quot;&gt;
+      &lt;publishTime&gt;06/17/2026 09:13:00&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Core.Admin.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Core.Avatar.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Core.Logger.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Core.TngnWsvc.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Manual.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/Mode.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;AppData/XmlDocumentation/_old/template.xml&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/Blueprint/critical-error.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/Blueprint/error.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/Blueprint/session-log.blueprint&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/OptObjErrorMessage/tngnwsvc-test-complete.ooem&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/OptObjErrorMessage/unknown-parameter.ooem&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/AppData/TranslationTable/form_id-form_name.trans&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:01&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Microsoft.Bcl.AsyncInterfaces.dll&quot;&gt;
+      &lt;publishTime&gt;08/19/2025 18:12:50&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll&quot;&gt;
+      &lt;publishTime&gt;03/05/2023 17:41:40&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Newtonsoft.Json.dll&quot;&gt;
+      &lt;publishTime&gt;09/16/2025 04:04:22&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Outpost31.dll&quot;&gt;
+      &lt;publishTime&gt;12/01/2025 11:00:13&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Outpost31.dll.config&quot;&gt;
+      &lt;publishTime&gt;11/13/2025 10:17:25&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Outpost31.pdb&quot;&gt;
+      &lt;publishTime&gt;12/01/2025 11:00:13&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/Outpost31.XmlSerializers.dll&quot;&gt;
+      &lt;publishTime&gt;12/01/2025 11:00:14&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csc.exe&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:32&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csc.exe.config&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:32&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csc.rsp&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:10&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csi.exe&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:42&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csi.exe.config&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:42&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/csi.rsp&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:14&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.Build.Tasks.CodeAnalysis.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:33:12&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CodeAnalysis.CSharp.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:36:00&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CodeAnalysis.CSharp.Scripting.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:34&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CodeAnalysis.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:33:04&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CodeAnalysis.Scripting.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:33:26&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CodeAnalysis.VisualBasic.dll&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:34:50&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.CSharp.Core.targets&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:10&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.DiaSymReader.Native.amd64.dll&quot;&gt;
+      &lt;publishTime&gt;10/04/2021 20:47:54&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.DiaSymReader.Native.x86.dll&quot;&gt;
+      &lt;publishTime&gt;10/04/2021 20:49:46&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.Managed.Core.CurrentVersions.targets&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:33:08&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.Managed.Core.targets&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:10&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/Microsoft.VisualBasic.Core.targets&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:10&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Buffers.dll&quot;&gt;
+      &lt;publishTime&gt;02/19/2020 05:05:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Collections.Immutable.dll&quot;&gt;
+      &lt;publishTime&gt;10/19/2020 14:37:44&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Memory.dll&quot;&gt;
+      &lt;publishTime&gt;02/19/2020 05:05:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Numerics.Vectors.dll&quot;&gt;
+      &lt;publishTime&gt;05/15/2018 09:29:44&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Reflection.Metadata.dll&quot;&gt;
+      &lt;publishTime&gt;10/19/2020 14:45:32&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Runtime.CompilerServices.Unsafe.dll&quot;&gt;
+      &lt;publishTime&gt;10/19/2020 14:46:30&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Text.Encoding.CodePages.dll&quot;&gt;
+      &lt;publishTime&gt;11/29/2018 10:39:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/System.Threading.Tasks.Extensions.dll&quot;&gt;
+      &lt;publishTime&gt;02/19/2020 05:05:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/vbc.exe&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:34:58&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/vbc.exe.config&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:34:56&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/vbc.rsp&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:21:12&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/VBCSCompiler.exe&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:42&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/roslyn/VBCSCompiler.exe.config&quot;&gt;
+      &lt;publishTime&gt;02/15/2022 00:38:42&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/ScriptLinkStandard.dll&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/ScriptLinkStandard.pdb&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:18&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Buffers.dll&quot;&gt;
+      &lt;publishTime&gt;03/19/2025 16:55:38&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.IO.Pipelines.dll&quot;&gt;
+      &lt;publishTime&gt;08/19/2025 18:20:46&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Memory.dll&quot;&gt;
+      &lt;publishTime&gt;04/03/2025 19:00:54&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Numerics.Vectors.dll&quot;&gt;
+      &lt;publishTime&gt;03/19/2025 16:55:42&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Runtime.CompilerServices.Unsafe.dll&quot;&gt;
+      &lt;publishTime&gt;04/03/2025 19:00:52&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Text.Encodings.Web.dll&quot;&gt;
+      &lt;publishTime&gt;08/19/2025 18:19:40&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Text.Json.dll&quot;&gt;
+      &lt;publishTime&gt;08/19/2025 18:21:52&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.Threading.Tasks.Extensions.dll&quot;&gt;
+      &lt;publishTime&gt;04/03/2025 19:00:52&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/System.ValueTuple.dll&quot;&gt;
+      &lt;publishTime&gt;05/15/2025 10:46:09&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/tingen-web-service.xml&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:21&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/TingenWebService.dll&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:21&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/TingenWebService.pdb&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:21&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;bin/TingenWebService.XmlSerializers.dll&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:22&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;TingenWebService.asmx&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:02&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;Web References/NtstWsvcQueryUat/Reference.map&quot;&gt;
+      &lt;publishTime&gt;05/13/2026 09:30:02&lt;/publishTime&gt;
+    &lt;/File&gt;
+    &lt;File Include=&quot;Web.config&quot;&gt;
+      &lt;publishTime&gt;06/18/2026 10:19:23&lt;/publishTime&gt;
+    &lt;/File&gt;
+  &lt;/ItemGroup&gt;
+&lt;/Project&gt;</code></pre>
+</details>
+<h2 id="publishing-to-your-uat-environment">Publishing to your UAT Environment</h2>
+<p>Select the <strong>Deploy to UAT</strong> profile, then click the <strong>Publish</strong> button.</p>
+<h3 id="verifying-the-deployment">Verifying the deployment</h3>
+<p>Clicking <strong>Navigate</strong> will open a window to the Tingen Web Service in your UAT environment, which should look like <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/supplement/appendix/Framework.md">the default Tingen_www folder</a>.</p>
+<h2 id="configuring-the-uat-instance">Configuring the UAT instance</h2>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>These instructions are for configuring the Tingen Web Service in your <strong>UAT environment</strong>, and assume that you have deployed the Tingen Web Service to <code>C:\Tingen_www\WebService\UAT\</code>.</p>
+</blockquote>
+<p>After publishing the Tingen Web Service, there are settings that can/should be configured.</p>
+<p>The configuration file for the Tingen Web Service is the <code>Web.config</code> file, which is located in the <code>C:\Tingen_www\WebService\UAT\</code> folder on the host machine.</p>
+<details>
+  <summary>[Click here for an example of the <code>Web.config</code> file]</summary>
+<pre><code class="language-xml"> &lt;applicationSettings&gt;
+    &lt;TingenWebService.Properties.Settings&gt;
+      &lt;setting name=&quot;AvatarSystem&quot; serializeAs=&quot;String&quot;&gt;
+        &lt;value&gt;UAT&lt;/value&gt;
+      &lt;/setting&gt;
+      &lt;setting name=&quot;DataRoot&quot; serializeAs=&quot;String&quot;&gt;
+        &lt;value&gt;C:\Tingen_Data&lt;/value&gt;
+      &lt;/setting&gt;
+      &lt;setting name=&quot;WwwRoot&quot; serializeAs=&quot;String&quot;&gt;
+        &lt;value&gt;C:\Tingen_www&lt;/value&gt;
+      &lt;/setting&gt;
+    &lt;/TingenWebService.Properties.Settings&gt;
+  &lt;/applicationSettings&gt;</code></pre>
+</details>
+<p>These are the settings that can be configured in the <code>C:\Tingen_www\WebService\UAT\Web.config</code> file:</p>
+<table>
+<thead><tr><th>Setting</th><th>Description</th><th>Default Value</th></tr></thead>
+<tbody>
+<tr><td><code>AvatarSystem</code></td><td>The <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/supplement/glossary/SystemSystemCode.md">Avatar system</a></td><td><code>UAT</code></td></tr>
+<tr><td><code>ServerDataPath</code></td><td>The Tingen Web Service <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/supplement/appendix/Framework.md">data folder</a></td><td>ex: <code>C:\Tingen_Data\WebService</code></td></tr>
+<tr><td><code>ServerWwwPath</code></td><td>The Tingen Web Service <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/supplement/appendix/Framework.md">www folder</a></td><td>ex: <code>C:\Tingen_www\WebService</code></td></tr>
+</tbody>
+</table>
+<h3 id="configuring-modules">Configuring Modules</h3>
+<p>TBD</p>
+<br/>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="index.html">Development manual</a> ❬ Publish to UAT</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/PublishToUat.md">docs/devman/md/PublishToUat.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+</body>
+</html>

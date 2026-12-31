@@ -1,4 +1,4 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Open Incident Avatar tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Open Incident Avatar tests
 
 # Open Incident Avatar tests
 
@@ -13,9 +13,9 @@ Read this section before you run the tests. The legacy checklist describes behav
 
 | Behavior | Status | Source |
 |----------|--------|--------|
-| The form request is routed to the module when the script parameter starts with `_` and the name is `OpenIncident`. | Implemented | [AvatarScriptParameter.cs](../../../src/Core/AvatarData/AvatarScriptParameter.cs) `SpecificFormRequest` |
-| `OpenIncidentRequest.Parse` loads `OpenIncident.config` from the config root. | Implemented | [OpenIncidentRequest.cs](../../../src/Module/OpenIncident/OpenIncidentRequest.cs) `Parse` |
-| If the config file is missing, `OpenIncidentSetting.Load` writes one with default values. | Implemented | [OpenIncidentSetting.cs](../../../src/Module/OpenIncident/OpenIncidentSetting.cs) `Load` and `Build` |
+| The form request is routed to the module when the script parameter starts with `_` and the name is `OpenIncident`. | Implemented | [AvatarScriptParameter.cs](../../../../src/Core/AvatarData/AvatarScriptParameter.cs) `SpecificFormRequest` |
+| `OpenIncidentRequest.Parse` loads `OpenIncident.config` from the config root. | Implemented | [OpenIncidentRequest.cs](../../../../src/Module/OpenIncident/OpenIncidentRequest.cs) `Parse` |
+| If the config file is missing, `OpenIncidentSetting.Load` writes one with default values. | Implemented | [OpenIncidentSetting.cs](../../../../src/Module/OpenIncident/OpenIncidentSetting.cs) `Load` and `Build` |
 | A user on `BypassList` skips the module. A line is added to the running log, and processing stops. The match ignores case. | Implemented | `BypassUser` in `OpenIncidentRequest.cs` |
 | `Mode` is read and traced, but it does not stop the module. `enabled` and `disabled` behave the same in code. | Implemented (see note) | `ModuleEnabled` in `OpenIncidentRequest.cs` |
 | Author checks (`NotOriginalAuthorOpenMsg`, `NotOriginalAuthorSubmitMsg`), role checks (`AuthorizedUserRoles`, `NotMemberOfAuthorizedUserRoleMsg`), and program checks (`InvalidProgramOfIncidentMsg`) | **Not implemented.** The settings are defined, but no code reads them. | Only `OpenIncidentSetting.cs` and the generated XML doc reference them. |
@@ -35,7 +35,7 @@ Read this section before you run the tests. The legacy checklist describes behav
 | Two Avatar users | `TESTWSVCA` (role `SuperUsers`) and `TESTWSVCB` (role `NXOPNURSE`) | From legacy checklist. Not verified in source. |
 | Translation table entry | Add each test user to `USERID_UserDescription_Active.translation` | From legacy checklist. The source reads `UseLocalTranslations` in `OpenIncidentSetting`. Confirm the table location before the test. |
 | Config file | `Tingen_Data\WebService\UAT\Config\OpenIncident.config` | Yes, `Load` reads it from `ConfigRoot` |
-| Web service test form | The Avatar form that sends the `_OpenIncident` script parameter | From legacy checklist. See [_Testing-avatar-web-service-testing-form.md](../../dev/testing/_Testing-avatar-web-service-testing-form.md). |
+| Web service test form | The Avatar form that sends the `_OpenIncident` script parameter | From legacy checklist. See [_Testing-avatar-web-service-testing-form.md](../../../dev/testing/_Testing-avatar-web-service-testing-form.md). |
 
 ## Configuration reference
 
@@ -102,4 +102,4 @@ For each case, record the date, the tester, the Avatar user, the `OpenIncident.c
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Open Incident Avatar tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Open Incident Avatar tests

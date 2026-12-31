@@ -3,18 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="refresh" content="0; url=api/html/index.html">
-<link rel="canonical" href="api/html/index.html">
-<title>Tingen Web Service</title>
+<title>Tingen Web Service documentation</title>
 <style>
-body { font: 16px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; text-align: center; margin: 15vh 1rem; }
-a { color: #0969da; }
+:root { --bg: #fff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --card: #f6f8fa; --link: #0969da; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --card: #151b23; --link: #4493f8; } }
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; text-align: center; margin: 8vh 1rem; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.cards { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; max-width: 960px; margin: 32px auto; }
+.card { flex: 1 1 240px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 20px; text-align: left; }
+.card h2 { margin: 0 0 8px; font-size: 20px; }
+.card p { margin: 0; color: var(--muted); }
 </style>
 </head>
 <body>
-<p><img src="api/html/assets/ApiDocumentation-256x173.png" alt="Tingen Web Service" width="256"></p>
+<p><img src="man/html/assets/Tingen-WebService-256x173.png" alt="Tingen Web Service" width="256"></p>
 <h1>Tingen Web Service</h1>
-<p><a href="api/html/index.html">API documentation</a></p>
+<div class="cards">
+<div class="card">
+<h2><a href="man/html/index.html">Manual</a></h2>
+<p>For people who use the Tingen Web Service with AvatarNX, and the administrators who look after it.</p>
+</div>
+<div class="card">
+<h2><a href="api/html/index.html">API documentation</a></h2>
+<p>The source-level reference for every namespace, class, and method.</p>
+</div>
+<div class="card">
+<h2><a href="devman/html/index.html">Development manual</a></h2>
+<p>For developers who build, test, and publish the Tingen Web Service.</p>
+</div>
+</div>
 <p><a href="https://github.com/spectrum-health-systems/Tingen-WebService">Source code on GitHub</a></p>
 </body>
 </html>

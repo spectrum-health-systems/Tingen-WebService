@@ -1,4 +1,4 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Publish to UAT
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](README.md) ❬ Publish to UAT
 
 <div align="center">
 
@@ -337,7 +337,7 @@ Select the **Deploy to UAT** profile, then click the **Publish** button.
 
 ### Verifying the deployment
 
-Clicking **Navigate** will open a window to the Tingen Web Service in your UAT environment, which should look like [the default Tingen_www folder](../glossary/Framework.md).
+Clicking **Navigate** will open a window to the Tingen Web Service in your UAT environment, which should look like [the default Tingen_www folder](../../supplement/appendix/Framework.md).
 
 ## Configuring the UAT instance
 
@@ -373,9 +373,9 @@ These are the settings that can be configured in the `C:\Tingen_www\WebService\U
 
 | Setting | Description | Default Value |
 | ------- | ----------- | ------------- |
-| `AvatarSystem` | The [Avatar system](../glossary/SystemSystemCode.md) | `UAT` |
-| `ServerDataPath` | The Tingen Web Service [data folder](../glossary/Framework) | ex: `C:\Tingen_Data\WebService` |
-| `ServerWwwPath` | The Tingen Web Service [www folder](../glossary/Framework) | ex: `C:\Tingen_www\WebService` |
+| `AvatarSystem` | The [Avatar system](../../supplement/glossary/SystemSystemCode.md) | `UAT` |
+| `ServerDataPath` | The Tingen Web Service [data folder](../../supplement/appendix/Framework.md) | ex: `C:\Tingen_Data\WebService` |
+| `ServerWwwPath` | The Tingen Web Service [www folder](../../supplement/appendix/Framework.md) | ex: `C:\Tingen_www\WebService` |
 
 ### Configuring Modules
 
@@ -385,4 +385,4 @@ TBD
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Publish to UAT
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](README.md) ❬ Publish to UAT

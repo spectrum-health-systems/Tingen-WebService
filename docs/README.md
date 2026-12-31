@@ -11,7 +11,8 @@
 ## Tingen Web Service
 
 * [Release notes](rn/README.md)
-* [Manual](man/README.md)
+* [Manual](man/md/README.md)
+* [Development manual](devman/md/README.md)
 * [API documentation](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/index.html)
 * [Development resources](dev/README.md)
 

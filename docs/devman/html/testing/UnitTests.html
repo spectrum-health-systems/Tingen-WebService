@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit tests · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="../index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../../index.html">Home</a> &middot; <a href="../../../man/html/index.html">Manual</a> &middot; <a class="current" href="../index.html">Development manual</a> &middot; <a href="../../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="../index.html">Overview</a></li>
+<li><a href="../Guidelines.html">Development guidelines</a></li>
+<li><a href="../PublishToUat.html">Publish to UAT</a></li>
+<li><a href="../Requirements.html">Development requirements</a></li>
+<li><a href="../Stages.html">Development stages</a></li>
+<li><details><summary><span><a href="../src/index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="../src/ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="../src/TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="../src/Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="../src/Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="../src/Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="../src/Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="../src/Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="../src/Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="../src/Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="../src/Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="../src/Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="../src/Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="../src/Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="../src/Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="../src/Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="../src/Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="../src/Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="../src/Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="../src/Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="../src/Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="../src/Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="../src/Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="../src/Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="../src/Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="../src/Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="../src/Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="../src/Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="../src/Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="../src/Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="../src/Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="../src/Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="../src/Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details open><summary><span><a href="index.html">Testing</a></span></summary>
+<ul>
+<li><a href="OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="OtherTests.html">Other tests</a></li>
+<li class="current"><a href="UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Development manual</a> ❬ <a href="index.html">Testing</a> ❬ Unit tests</p>
+<h1 id="unit-tests">Unit tests</h1>
+<p>The unit tests live in the <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/TingenWebService.Tests.csproj">TingenWebService.Tests</a> project. They use MSTest and cover the helper classes, the Avatar data objects, and the Du utilities. The tests are not end-to-end tests, so they do not call Avatar or the ScriptLink pipeline.</p>
+<h2 id="test-project">Test project</h2>
+<table>
+<thead><tr><th>Setting</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>Project</td><td><code>src/TingenWebService.Tests/TingenWebService.Tests.csproj</code></td></tr>
+<tr><td>Target framework</td><td><code>net48</code></td></tr>
+<tr><td>Language version</td><td><code>7.3</code></td></tr>
+<tr><td>Test framework</td><td>MSTest 3.8.3 (<code>MSTest.TestFramework</code>, <code>MSTest.TestAdapter</code>)</td></tr>
+<tr><td>Test SDK</td><td><code>Microsoft.NET.Test.Sdk</code> 17.12.0</td></tr>
+<tr><td>Reference</td><td><code>src/TingenWebService.csproj</code></td></tr>
+</tbody>
+</table>
+<p>The test project is in <code>src/TingenWebService.slnx</code>, so it loads with the service solution.</p>
+<blockquote class="alert alert-important">
+<p class="alert-title">Important</p>
+<p>The service is a classic .NET Framework 4.8 project. <code>dotnet build</code> and <code>dotnet test</code> cannot load it. Run the tests with Visual Studio Test Explorer, or with MSBuild and a restore step.</p>
+</blockquote>
+<h2 id="run-the-tests">Run the tests</h2>
+<ol>
+<li>Open <code>src/TingenWebService.slnx</code> in Visual Studio.</li>
+<li>Open <strong>Test Explorer</strong> (<strong>Test</strong> &gt; <strong>Test Explorer</strong>).</li>
+<li>Select <strong>Run All</strong>, or select a test class or test and select <strong>Run</strong>.</li>
+</ol>
+<p>To run from the command line, build the solution with MSBuild and restore packages first. Use the MSBuild that ships with your Visual Studio installation.</p>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>The <code>TestLogs</code> folder is created during the run. Do not add the results to source control. The <code>src/AppData/TestLogs/</code> folder is already listed in <code>.gitignore</code>.</p>
+</blockquote>
+<h2 id="what-to-expect">What to expect</h2>
+<p>A passing run shows every test in Test Explorer with a green check mark. The tests use temporary folders under <code>Path.GetTempPath()</code> and clean them up after each run, so no changes persist on the machine.</p>
+<p>Each run also writes a results log:</p>
+<table>
+<thead><tr><th>Item</th><th>Value</th></tr></thead>
+<tbody>
+<tr><td>Location</td><td><code>src/AppData/TestLogs/YYMMDD-HHMMSS/results.log</code></td></tr>
+<tr><td>Root folder</td><td>Set by the <code>TestLogsRoot</code> assembly metadata in the test project</td></tr>
+<tr><td>One line per test</td><td>Outcome, <code>ClassName.TestName</code>, and duration in milliseconds</td></tr>
+<tr><td>Summary</td><td>Total, Passed, Failed, Other, and Duration</td></tr>
+</tbody>
+</table>
+<p>Logging never fails a run. If the log cannot be written, the tests still report their own results.</p>
+<blockquote class="alert alert-tip">
+<p class="alert-title">Tip</p>
+<p>Open the newest <code>results.log</code> when a test fails in a CI or shared-machine run. It records the outcome and duration for every test in that run.</p>
+</blockquote>
+<h2 id="test-classes">Test classes</h2>
+<p>The table lists each class and what it checks. Test method names are in the source file.</p>
+<table>
+<thead><tr><th>Class</th><th>File</th><th>What it checks</th></tr></thead>
+<tbody>
+<tr><td><code>TingenWebServiceTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/TingenWebServiceTests.cs">TingenWebServiceTests.cs</a></td><td><code>GetVersion</code> returns the <code>VERSION</code> prefix and the assembly version. <code>GetVersion</code> and <code>RunScript</code> are exposed as web methods.</td></tr>
+<tr><td><code>AvatarOptionObjectTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Core/Avatar/AvatarOptionObjectTests.cs">Core/Avatar/AvatarOptionObjectTests.cs</a></td><td><code>WasSent</code> is true when an option object is sent. <code>Build</code> keeps the sent reference, creates a worker copy that matches it, and leaves <code>CompleteOptionObject</code> null.</td></tr>
+<tr><td><code>AvatarScriptParameterTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Core/Avatar/AvatarScriptParameterTests.cs">Core/Avatar/AvatarScriptParameterTests.cs</a></td><td><code>WasSent</code> is true for script parameters such as <code>_OpenIncident</code>, <code>catchoptionobject</code>, and a value with surrounding spaces.</td></tr>
+<tr><td><code>LogUtilityTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Core/Logger/LogUtilityTests.cs">Core/Logger/LogUtilityTests.cs</a></td><td><code>GetClassName</code> handles Windows paths, forward-slash paths, and bare names. <code>WriteLocal</code> creates missing folders and overwrites content. <code>AppendLocal</code> appends to existing content.</td></tr>
+<tr><td><code>RunningLogTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Core/Trove/RunningLogTests.cs">Core/Trove/RunningLogTests.cs</a></td><td><code>ParseRequest</code> writes the header and request. <code>TranslateFormId</code> writes the header, form ID, and form name.</td></tr>
+<tr><td><code>TimeDurationTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Core/Utility/TimeDurationTests.cs">Core/Utility/TimeDurationTests.cs</a></td><td><code>GetDuration</code> returns elapsed time and milliseconds. Equal start and end give zero. An invalid time throws <code>FormatException</code>.</td></tr>
+<tr><td><code>DuDirectoryTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Du/DuDirectoryTests.cs">Du/DuDirectoryTests.cs</a></td><td><code>ForceExist</code> creates a missing directory, including missing parents, and keeps existing files.</td></tr>
+<tr><td><code>DuJsonTests</code></td><td><a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/TingenWebService.Tests/Du/DuJsonTests.cs">Du/DuJsonTests.cs</a></td><td>Export and import round-trip an object. Pretty and single-line output are written as expected. Importing a missing file throws <code>FileNotFoundException</code>.</td></tr>
+</tbody>
+</table>
+<h2 id="coverage-gaps">Coverage gaps</h2>
+<p>These areas have no unit tests. Test them manually or add tests when you change them.</p>
+<table>
+<thead><tr><th>Area</th><th>Why it is not covered</th></tr></thead>
+<tbody>
+<tr><td><code>AvatarOptionObject.WasSent</code> when nothing was sent</td><td>The branch writes to a fixed <code>C:\Tingen_Data\Development\PrimevalLog</code> folder.</td></tr>
+<tr><td><code>RunScript</code> pipeline</td><td>It needs a live Avatar request and ScriptLink data.</td></tr>
+<tr><td><code>OpenIncidentRequest</code>, <code>OpenIncidentSetting</code></td><td>No tests. Use the <a href="OpenIncidentAvatarTests.html">Open Incident Avatar tests</a>.</td></tr>
+<tr><td><code>Catalog</code>, <code>Blueprint</code>, <code>Redprint</code>, <code>Translation</code>, <code>ErrorMessage</code>, <code>SysMsg</code></td><td>No tests.</td></tr>
+<tr><td><code>Sess</code>, <code>SessUtility</code>, <code>Tracer</code>, <code>ModuleSetting</code></td><td>No tests.</td></tr>
+<tr><td><code>AppSetting</code>, <code>RuntimeSetting</code>, <code>FrameworkSetting</code>, <code>FrameworkUtility</code></td><td>No tests.</td></tr>
+<tr><td><code>LogEvent</code>, <code>AvatarForm</code>, <code>DuFile</code></td><td>No tests.</td></tr>
+</tbody>
+</table>
+<h2 id="add-or-change-tests">Add or change tests</h2>
+<ul>
+<li>Put new tests in <code>src/TingenWebService.Tests/</code> and mirror the folder of the class under test.</li>
+<li>Inherit from <code>TestBase</code> so each test is timed and logged.</li>
+<li>Use temporary folders with a <code>TestInitialize</code>/<code>TestCleanup</code> pair, as in <code>LogUtilityTests</code>.</li>
+<li>Do not use C# 8 or later syntax. The project language version is 7.3.</li>
+<li>Update the table above when you add, rename, or remove a test class.</li>
+</ul>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Development manual</a> ❬ <a href="index.html">Testing</a> ❬ Unit tests</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/testing/UnitTests.md">docs/devman/md/testing/UnitTests.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+</body>
+</html>

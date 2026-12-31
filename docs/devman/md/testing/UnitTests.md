@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Unit tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Unit tests
 
 # Unit tests
 
-The unit tests live in the [TingenWebService.Tests](../../../src/TingenWebService.Tests/TingenWebService.Tests.csproj) project. They use MSTest and cover the helper classes, the Avatar data objects, and the Du utilities. The tests are not end-to-end tests, so they do not call Avatar or the ScriptLink pipeline.
+The unit tests live in the [TingenWebService.Tests](../../../../src/TingenWebService.Tests/TingenWebService.Tests.csproj) project. They use MSTest and cover the helper classes, the Avatar data objects, and the Du utilities. The tests are not end-to-end tests, so they do not call Avatar or the ScriptLink pipeline.
 
 ## Test project
 
@@ -55,14 +55,14 @@ The table lists each class and what it checks. Test method names are in the sour
 
 | Class | File | What it checks |
 |-------|------|----------------|
-| `TingenWebServiceTests` | [TingenWebServiceTests.cs](../../../src/TingenWebService.Tests/TingenWebServiceTests.cs) | `GetVersion` returns the `VERSION` prefix and the assembly version. `GetVersion` and `RunScript` are exposed as web methods. |
-| `AvatarOptionObjectTests` | [Core/Avatar/AvatarOptionObjectTests.cs](../../../src/TingenWebService.Tests/Core/Avatar/AvatarOptionObjectTests.cs) | `WasSent` is true when an option object is sent. `Build` keeps the sent reference, creates a worker copy that matches it, and leaves `CompleteOptionObject` null. |
-| `AvatarScriptParameterTests` | [Core/Avatar/AvatarScriptParameterTests.cs](../../../src/TingenWebService.Tests/Core/Avatar/AvatarScriptParameterTests.cs) | `WasSent` is true for script parameters such as `_OpenIncident`, `catchoptionobject`, and a value with surrounding spaces. |
-| `LogUtilityTests` | [Core/Logger/LogUtilityTests.cs](../../../src/TingenWebService.Tests/Core/Logger/LogUtilityTests.cs) | `GetClassName` handles Windows paths, forward-slash paths, and bare names. `WriteLocal` creates missing folders and overwrites content. `AppendLocal` appends to existing content. |
-| `RunningLogTests` | [Core/Trove/RunningLogTests.cs](../../../src/TingenWebService.Tests/Core/Trove/RunningLogTests.cs) | `ParseRequest` writes the header and request. `TranslateFormId` writes the header, form ID, and form name. |
-| `TimeDurationTests` | [Core/Utility/TimeDurationTests.cs](../../../src/TingenWebService.Tests/Core/Utility/TimeDurationTests.cs) | `GetDuration` returns elapsed time and milliseconds. Equal start and end give zero. An invalid time throws `FormatException`. |
-| `DuDirectoryTests` | [Du/DuDirectoryTests.cs](../../../src/TingenWebService.Tests/Du/DuDirectoryTests.cs) | `ForceExist` creates a missing directory, including missing parents, and keeps existing files. |
-| `DuJsonTests` | [Du/DuJsonTests.cs](../../../src/TingenWebService.Tests/Du/DuJsonTests.cs) | Export and import round-trip an object. Pretty and single-line output are written as expected. Importing a missing file throws `FileNotFoundException`. |
+| `TingenWebServiceTests` | [TingenWebServiceTests.cs](../../../../src/TingenWebService.Tests/TingenWebServiceTests.cs) | `GetVersion` returns the `VERSION` prefix and the assembly version. `GetVersion` and `RunScript` are exposed as web methods. |
+| `AvatarOptionObjectTests` | [Core/Avatar/AvatarOptionObjectTests.cs](../../../../src/TingenWebService.Tests/Core/Avatar/AvatarOptionObjectTests.cs) | `WasSent` is true when an option object is sent. `Build` keeps the sent reference, creates a worker copy that matches it, and leaves `CompleteOptionObject` null. |
+| `AvatarScriptParameterTests` | [Core/Avatar/AvatarScriptParameterTests.cs](../../../../src/TingenWebService.Tests/Core/Avatar/AvatarScriptParameterTests.cs) | `WasSent` is true for script parameters such as `_OpenIncident`, `catchoptionobject`, and a value with surrounding spaces. |
+| `LogUtilityTests` | [Core/Logger/LogUtilityTests.cs](../../../../src/TingenWebService.Tests/Core/Logger/LogUtilityTests.cs) | `GetClassName` handles Windows paths, forward-slash paths, and bare names. `WriteLocal` creates missing folders and overwrites content. `AppendLocal` appends to existing content. |
+| `RunningLogTests` | [Core/Trove/RunningLogTests.cs](../../../../src/TingenWebService.Tests/Core/Trove/RunningLogTests.cs) | `ParseRequest` writes the header and request. `TranslateFormId` writes the header, form ID, and form name. |
+| `TimeDurationTests` | [Core/Utility/TimeDurationTests.cs](../../../../src/TingenWebService.Tests/Core/Utility/TimeDurationTests.cs) | `GetDuration` returns elapsed time and milliseconds. Equal start and end give zero. An invalid time throws `FormatException`. |
+| `DuDirectoryTests` | [Du/DuDirectoryTests.cs](../../../../src/TingenWebService.Tests/Du/DuDirectoryTests.cs) | `ForceExist` creates a missing directory, including missing parents, and keeps existing files. |
+| `DuJsonTests` | [Du/DuJsonTests.cs](../../../../src/TingenWebService.Tests/Du/DuJsonTests.cs) | Export and import round-trip an object. Pretty and single-line output are written as expected. Importing a missing file throws `FileNotFoundException`. |
 
 ## Coverage gaps
 
@@ -88,4 +88,4 @@ These areas have no unit tests. Test them manually or add tests when you change 
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Unit tests
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Development manual](../README.md) ❬ [Testing](./README.md) ❬ Unit tests

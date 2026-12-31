@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ ProjectInfo
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ ProjectInfo
 
 # ProjectInfo.cs
 
-`ProjectInfo` is a public, informational placeholder for the Tingen Web Service project. It currently has no fields, properties, or methods, so it provides no executable behavior. See [ProjectInfo.cs](../../../src/ProjectInfo.cs).
+`ProjectInfo` is a public, informational placeholder for the Tingen Web Service project. It currently has no fields, properties, or methods, so it provides no executable behavior. See [ProjectInfo.cs](../../../../src/ProjectInfo.cs).
 
 ```mermaid
 classDiagram
@@ -16,4 +16,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ ProjectInfo
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ ProjectInfo

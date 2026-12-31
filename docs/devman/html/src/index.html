@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagrams and flowcharts · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="../index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../../index.html">Home</a> &middot; <a href="../../../man/html/index.html">Manual</a> &middot; <a class="current" href="../index.html">Development manual</a> &middot; <a href="../../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="../index.html">Overview</a></li>
+<li><a href="../Guidelines.html">Development guidelines</a></li>
+<li><a href="../PublishToUat.html">Publish to UAT</a></li>
+<li><a href="../Requirements.html">Development requirements</a></li>
+<li><a href="../Stages.html">Development stages</a></li>
+<li><details open><summary><span class="current"><a href="index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary><span><a href="../testing/index.html">Testing</a></span></summary>
+<ul>
+<li><a href="../testing/OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="../testing/OtherTests.html">Other tests</a></li>
+<li><a href="../testing/UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ Diagrams and flowcharts</p>
+<div align="center">
+  <img src="../assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>Diagrams and flowcharts</h1>
+</div>
+<br/>
+<h2 id="overview">Overview</h2>
+<p>The map below shows the solution projects, the main application components, and the request path through the ASMX service. Grouping represents project and source boundaries; arrows show solution/project references or runtime flow.</p>
+<pre class="mermaid">flowchart TD
+    avatar[&quot;AvatarNX client&quot;] --&gt;|&quot;SOAP request&quot;| hosting[&quot;IIS / ASP.NET ASMX hosting&quot;]
+
+    subgraph repository[&quot;Tingen Web Service repository&quot;]
+        subgraph solution[&quot;src/TingenWebService.slnx&quot;]
+            subgraph web[&quot;TingenWebService.csproj&lt;br/&gt;ASP.NET ASMX / .NET Framework 4.8&quot;]
+                endpoint[&quot;TingenWebService.asmx&lt;br/&gt;TingenWebService.asmx.cs&quot;]
+
+                subgraph application[&quot;Application components&quot;]
+                    avatarCore[&quot;Core.Avatar&lt;br/&gt;OptionObject and script parameter&quot;]
+                    runtimeSettings[&quot;Core.RuntimeSetting&quot;]
+                    appSettings[&quot;Core.AppSetting&quot;]
+                    framework[&quot;Core.Framework&lt;br/&gt;FrameworkSetting / FrameworkUtility&quot;]
+                    session[&quot;Core.Session&lt;br/&gt;Sess / SessUtility&quot;]
+                    logging[&quot;Core.Logger&lt;br/&gt;LogEvent / LogUtility / LogComponents&quot;]
+                    trove[&quot;Core.Trove&lt;br/&gt;messages / catalogs / templates&quot;]
+                    utility[&quot;Core.Utility&lt;br/&gt;AvatarForm / TimeDuration&quot;]
+                    du[&quot;Du&lt;br/&gt;file / directory / JSON helpers&quot;]
+                    openIncident[&quot;Module.OpenIncident&lt;br/&gt;request / settings / event&quot;]
+                end
+
+                subgraph content[&quot;Project content and configuration&quot;]
+                    webConfig[&quot;Web.config&lt;br/&gt;Web.Debug.config / Web.Release.config&quot;]
+                    appData[&quot;AppData&lt;br/&gt;XML documentation&quot;]
+                    properties[&quot;Properties&lt;br/&gt;assembly metadata / settings&quot;]
+                    packages[&quot;packages.config&lt;br/&gt;NuGet dependencies&quot;]
+                end
+            end
+
+            tests[&quot;TingenWebService.Tests&lt;br/&gt;MSTest&quot;]
+            scriptLink[&quot;Dependencies/ScriptLinkStandard&lt;br/&gt;ScriptLinkStandard class library&quot;]
+        end
+
+        docs[&quot;docs&lt;br/&gt;manuals / development docs / diagrams&quot;]
+    end
+
+    hosting --&gt; endpoint
+    endpoint --&gt; avatarCore
+    endpoint --&gt; runtimeSettings
+    runtimeSettings --&gt; framework
+    framework --&gt; session
+    session --&gt; avatarCore
+    session --&gt; appSettings
+    avatarCore --&gt; openIncident
+    session --&gt; logging
+    openIncident --&gt; logging
+    endpoint --&gt;|&quot;returns completed OptionObject&quot;| avatar
+
+    web --&gt;|&quot;ProjectReference&quot;| scriptLink
+    tests --&gt;|&quot;ProjectReference&quot;| web
+
+    click endpoint &quot;./TingenWebService.cs.md&quot; &quot;View TingenWebService class diagram&quot;
+    click runtimeSettings &quot;./Core/RuntimeSetting.cs.md&quot; &quot;View RuntimeSetting.cs diagram&quot;
+    click appSettings &quot;./Core/AppSetting.cs.md&quot; &quot;View AppSetting.cs diagram&quot;
+    click avatarCore &quot;./Core/Avatar/AvatarScriptParameter.cs.md&quot; &quot;View AvatarScriptParameter.cs diagram&quot;
+    click framework &quot;./Core/Framework/FrameworkSetting.cs.md&quot; &quot;View FrameworkSetting.cs diagram&quot;
+    click session &quot;./Core/Session/Sess.cs.md&quot; &quot;View Sess.cs diagram&quot;
+    click logging &quot;./Core/Logger/LogEvent.cs.md&quot; &quot;View LogEvent.cs diagram&quot;
+    click trove &quot;./Core/Trove/Blueprint.cs.md&quot; &quot;View Blueprint.cs diagram&quot;
+    click utility &quot;./Core/Utility/AvatarForm.cs.md&quot; &quot;View AvatarForm.cs diagram&quot;
+    click openIncident &quot;./Module/OpenIncident/OpenIncidentRequest.cs.md&quot; &quot;View OpenIncidentRequest.cs diagram&quot;</pre>
+<h2 id="tingen-web-service">Tingen Web Service</h2>
+<ul>
+<li><a href="ProjectInfo.cs.html">ProjectInfo.cs</a>: Identifies the Tingen Web Service project; currently a metadata-only placeholder.</li>
+<li><a href="TingenWebService.cs.html">TingenWebService.cs</a>: Control flow for the <code>GetVersion()</code>, <code>RunScript()</code>, and <code>StartApp()</code> methods.</li>
+</ul>
+<h3 id="core">Core</h3>
+<ul>
+<li><a href="Core/AppSetting.cs.html">AppSetting.cs</a>: Structure of the <code>TingenWebService.config</code> settings class.</li>
+<li><a href="Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a>: Structure of the runtime settings class and its dependencies.</li>
+</ul>
+<h4 id="avatar">Avatar</h4>
+<ul>
+<li><a href="Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a>: Structure of the Avatar OptionObject bundle and its helpers.</li>
+<li><a href="Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a>: Structure of the Avatar Script Parameter validation and routing class.</li>
+</ul>
+<h4 id="framework">Framework</h4>
+<ul>
+<li><a href="Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a>: Structure of the framework root path settings class.</li>
+<li><a href="Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a>: Structure of the daily framework validation logic.</li>
+</ul>
+<h4 id="logger">Logger</h4>
+<ul>
+<li><a href="Core/Logger/LogComponents.cs.html">LogComponents.cs</a>: Structure of the log caller-info and XML formatting helpers.</li>
+<li><a href="Core/Logger/LogEvent.cs.html">LogEvent.cs</a>: Structure of the logging methods for each log type.</li>
+<li><a href="Core/Logger/LogUtility.cs.html">LogUtility.cs</a>: Structure of the log file writing and system log helpers.</li>
+</ul>
+<h4 id="session">Session</h4>
+<ul>
+<li><a href="Core/Session/Sess.cs.html">Sess.cs</a>: Structure of the session object and its supporting classes.</li>
+<li><a href="Core/Session/Tracer.cs.html">Tracer.cs</a>: Stores the trace level and output folder for a session.</li>
+<li><a href="Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a>: Holds the module-specific settings associated with a session.</li>
+<li><a href="Core/Session/SessUtility.cs.html">SessUtility.cs</a>: Structure of the session maintenance class (currently empty).</li>
+</ul>
+<h4 id="trove">Trove</h4>
+<ul>
+<li><a href="Core/Trove/Blueprint.cs.html">Blueprint.cs</a>: Structure of the blueprint template builders and exporter.</li>
+<li><a href="Core/Trove/Catalog.cs.html">Catalog.cs</a>: Structure of the folder and file name lists.</li>
+<li><a href="Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a>: Structure of the generic error message builder.</li>
+<li><a href="Core/Trove/FormId.cs.html">FormId.cs</a>: Maps Avatar form IDs to form names for translation export.</li>
+<li><a href="Core/Trove/Redprint.cs.html">Redprint.cs</a>: Structure of the system log text builders.</li>
+<li><a href="Core/Trove/RunningLog.cs.html">RunningLog.cs</a>: Structure of the running log line formatters.</li>
+<li><a href="Core/Trove/SysMsg.cs.html">SysMsg.cs</a>: Structure of the numbered system messages.</li>
+<li><a href="Core/Trove/Translation.cs.html">Translation.cs</a>: Structure of the form ID translation map and exporter.</li>
+</ul>
+<h4 id="utility">Utility</h4>
+<ul>
+<li><a href="Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a>: Structure of the Avatar form ID translation helper.</li>
+<li><a href="Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a>: Structure of the elapsed time calculation helper.</li>
+</ul>
+<h3 id="du">Du</h3>
+<ul>
+<li><a href="Du/DuDirectory.cs.html">DuDirectory.cs</a>: Ensures directories exist before file operations.</li>
+<li><a href="Du/DuFile.cs.html">DuFile.cs</a>: Writes or appends text to files.</li>
+<li><a href="Du/DuJson.cs.html">DuJson.cs</a>: Serializes objects to JSON files and deserializes them from files.</li>
+</ul>
+<h3 id="module">Module</h3>
+<h4 id="openincident">OpenIncident</h4>
+<ul>
+<li><a href="Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a>: Placeholder for the OpenIncident events class (currently empty).</li>
+<li><a href="Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a>: Structure of the OpenIncident request entry point and bypass check.</li>
+<li><a href="Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a>: Structure of the OpenIncident settings class and its config loader.</li>
+</ul>
+<h3 id="properties">Properties</h3>
+<ul>
+<li><a href="Properties/Settings.cs.html">Settings.cs</a>: Exposes generated application settings from <code>Settings.settings</code>.</li>
+</ul>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ Diagrams and flowcharts</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/src/README.md">docs/devman/md/src/README.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({ startOnLoad: true, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+</script>
+</body>
+</html>

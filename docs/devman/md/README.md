@@ -1,14 +1,16 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [Development resources](../dev/README.md) ❬ Development manual
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ Development manual
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>Development manual</h1>
 
 </div>
 
 This manual is for developers who build, test, and publish the Tingen Web Service. Start with the requirements, then read the stages and guidelines before you publish a build.
+
+You can also read this manual as [web pages](https://spectrum-health-systems.github.io/Tingen-WebService/devman/html/index.html) on GitHub Pages.
 
 | CONTENTS |
 |----------|
@@ -18,6 +20,7 @@ This manual is for developers who build, test, and publish the Tingen Web Servic
 | [Publish to UAT](#publish-to-uat) |
 | [Testing](#testing) |
 | [Diagrams and flowcharts](#diagrams-and-flowcharts) |
+| [Documentation](#documentation) |
 
 ***
 
@@ -45,8 +48,12 @@ Read [testing/README.md](./testing/README.md) for how the Tingen Web Service is 
 
 Read [src/README.md](./src/README.md) for the project overview flowchart and the class reference pages. Each class page includes a Mermaid class diagram and an explanation of what the class does.
 
+## Documentation
+
+Read [Guidelines.md](./Guidelines.md#documentation) for how the user manual, this manual, and the API documentation are written in Markdown and built into HTML. Edit the Markdown first, then build the HTML from it.
+
 <br/>
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ [Development resources](../dev/README.md) ❬ Development manual
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ Development manual

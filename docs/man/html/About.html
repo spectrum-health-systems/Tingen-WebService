@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the Tingen Web Service · Tingen Web Service Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service Manual</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a class="current" href="index.html">Manual</a> &middot; <a href="../../devman/html/index.html">Development manual</a> &middot; <a href="../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li class="current"><a href="About.html">About the Tingen Web Service</a></li>
+<li><a href="Configuring.html">Configuring the service</a></li>
+<li><a href="OpenIncident.html">OpenIncident</a></li>
+<li><a href="Troubleshooting.html">Troubleshooting and logs</a></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ About</p>
+<div align="center">
+  <img src="assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>About the Tingen Web Service</h1>
+</div>
+<table>
+<thead><tr><th>CONTENTS</th></tr></thead>
+<tbody>
+<tr><td><a href="#what-it-is">What it is</a></td></tr>
+<tr><td><a href="#what-it-does">What it does</a></td></tr>
+<tr><td><a href="#how-it-fits-into-avatarnx">How it fits into AvatarNX™</a></td></tr>
+<tr><td><a href="#words-used-in-this-manual">Words used in this manual</a></td></tr>
+</tbody>
+</table>
+<hr>
+<h2 id="what-it-is">What it is</h2>
+<p>AvatarNX™ is the Electronic Health Records application from Netsmart that is used in behavioral health. Netsmart lets you extend AvatarNX™ with web services, and the <strong>Tingen Web Service</strong> is one of those extensions. It adds tools and utilities that AvatarNX™ doesn't include in its standard release.</p>
+<p>You don't open the Tingen Web Service yourself. AvatarNX™ sends it requests in the background, and the service replies. Most of the time, you will only notice it when a feature it provides is used.</p>
+<h2 id="what-it-does">What it does</h2>
+<table>
+<thead><tr><th>Feature</th><th>Status</th><th>More information</th></tr></thead>
+<tbody>
+<tr><td>Version check</td><td>Available</td><td><a href="Troubleshooting.html#checking-the-version">Troubleshooting and logs</a></td></tr>
+<tr><td>OpenIncident</td><td>In development</td><td><a href="OpenIncident.html">OpenIncident</a></td></tr>
+<tr><td>Daily checks</td><td>Automatic</td><td><a href="Troubleshooting.html#daily-checks">Troubleshooting and logs</a></td></tr>
+<tr><td>Session logs</td><td>Automatic</td><td><a href="Troubleshooting.html#where-the-logs-are">Troubleshooting and logs</a></td></tr>
+<tr><td>Form name translation</td><td>Automatic</td><td>Uses the translation files for your Avatar system. No action needed.</td></tr>
+<tr><td>Folder and file checks</td><td>Automatic</td><td>Creates missing folders. See <a href="Troubleshooting.html#daily-checks">Daily checks</a>.</td></tr>
+</tbody>
+</table>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>The translation and folder-check rows are support parts of the service. You don't use them directly, and they have no settings to change in this version.</p>
+</blockquote>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>A request from AvatarNX™ that doesn't match a feature in the table above is received and then ignored. Nothing is changed, and nothing is reported back to the user.</p>
+</blockquote>
+<h2 id="how-it-fits-into-avatarnx">How it fits into AvatarNX™</h2>
+<ol>
+<li>AvatarNX™ sends a request to the Tingen Web Service. The request includes information about the user and the screen they are working on, and a short code that says what the request is for.</li>
+<li>The service reads the code and decides whether it has a feature for that request.</li>
+<li>If it does, the service does that work and sends the result back to AvatarNX™.</li>
+<li>If it doesn't, the request is ignored.</li>
+</ol>
+<h2 id="words-used-in-this-manual">Words used in this manual</h2>
+<table>
+<thead><tr><th>Word</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><strong>AvatarNX™</strong></td><td>The Electronic Health Records application that the Tingen Web Service extends.</td></tr>
+<tr><td><strong>Avatar system</strong></td><td>One installation of AvatarNX™, such as a test (UAT) or live system. Each one has its own set of Tingen Web Service files.</td></tr>
+<tr><td><strong>Bypass list</strong></td><td>A list of user IDs that a feature should skip.</td></tr>
+<tr><td><strong>Configuration file</strong></td><td>A text file that stores settings for the service. See <a href="Configuring.html">Configuring the service</a>.</td></tr>
+<tr><td><strong>Log</strong></td><td>A text file that records what the service did, and when. See <a href="Troubleshooting.html">Troubleshooting and logs</a>.</td></tr>
+<tr><td><strong>Session</strong></td><td>One request from AvatarNX™ and the work the service does for it.</td></tr>
+</tbody>
+</table>
+<br/>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="index.html">User manual</a> ❬ About</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/man/md/About.md">docs/man/md/About.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js man</code>.</footer>
+</main>
+</div>
+</body>
+</html>

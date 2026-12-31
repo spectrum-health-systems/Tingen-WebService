@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService
 
 # TingenWebService.cs
 
-This class is the ASMX endpoint for Avatar requests. `GetVersion()` returns the assembly version; `RunScript()` validates the incoming OptionObject and script parameter, builds a session through `StartApp()`, parses the request, logs the session, and returns the completed OptionObject. The implementation is in [TingenWebService.asmx.cs](../../../src/TingenWebService.asmx.cs).
+This class is the ASMX endpoint for Avatar requests. `GetVersion()` returns the assembly version; `RunScript()` validates the incoming OptionObject and script parameter, builds a session through `StartApp()`, parses the request, logs the session, and returns the completed OptionObject. The implementation is in [TingenWebService.asmx.cs](../../../../src/TingenWebService.asmx.cs).
 
 ```mermaid
 flowchart TD
@@ -39,4 +39,4 @@ flowchart TD
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService
+❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](README.md) ❬ TingenWebService

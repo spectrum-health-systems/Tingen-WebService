@@ -1,4 +1,4 @@
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Development stages
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](README.md) ❬ Development stages
 
 <div align="center">
 
@@ -70,58 +70,61 @@ flowchart LR
 
 There are a few things we need to do before starting on a new release.
 
-Foe these examples, imagine that is is June 30th, 2026 and we are preparing for the next release, `R26.7`.
+For these examples, imagine that the current release is `R27.1` and we are preparing for the next release, `R27.2`.
 
 ### 1. Archive the current release
 
-Create a new repository branch for the current release (e.g., `R26.6`).
+Create a new repository branch for the current release (e.g., `R27.1`).
 
 ### 2. Update the `ProjectInfo.cs` file
 
-Update this line to reflect the new release version (e.g., `R26.7`):
+Update this line in `src/ProjectInfo.cs` to reflect the new release version (e.g., `R27.2`):
 
 ```csharp
-// R26.7.0.0-development
+// R27.2.0.0-development
 ```
 
 ### 3. Update the `AssemblyInfo.cs` file
 
-Update this line to reflect the new release version (e.g., `R26.7`):
+Update these lines in `src/Properties/AssemblyInfo.cs` to reflect the new release version (e.g., `R27.2`):
 
 ```csharp
-[assembly: AssemblyVersion("26.7.0.0")]
-[assembly: AssemblyFileVersion("26.7.0.0")]
+[assembly: AssemblyVersion("27.2.0.0")]
+[assembly: AssemblyFileVersion("27.2.0.0")]
 ```
 
-### 4. Update the `BuildNumber` value
+### 4. Update the `Build` setting
 
-**Right-click** the `TingenWebService project` in the Solution Explorer and select **Properties**.
+**Right-click** the `TingenWebService` project in the Solution Explorer, select **Properties**, and open the **Settings** tab.
 
-Modify the `BuildNumber` value to reflect the currnet MMYYDD (e.g., `260702`)
+Modify the `Build` value to reflect the current date in `YYMMDD` format (e.g., `270129`). This updates `src/Properties/Settings.settings` and `src/Properties/Settings.Designer.cs`.
+
+Then make sure the `Build` value in `src/Web.config` is the same. The value in `Web.config` is the one the service uses when it runs, so it must match.
 
 ### 5. Update repository files
 
 > [!IMPORTANT]
 > The following documentation is considered to be "living documentation", and therefore does not display the current release version. These files do not need to be updated:
 >
-> * Development Manual
+> * User manual
+> * Development manual
 > * API documentation
 > * Development documentation
 
-Throughout the repository, there will be various files that display the current release version. These files need to be updated to reflect the new release version (e.g., `R26.7`).
+Throughout the repository, there will be various files that display the current release version. These files need to be updated to reflect the new release version (e.g., `R27.2`).
 
-This is what the line looks like, and should be changed to:
+This is what the badge in the `README.md` file looks like, and should be changed to:
 
 ```markdown
-![RELEASE](https://img.shields.io/badge/Release-26.7-teal)
+![RELEASE](https://img.shields.io/badge/release-27.2-teal)
 ```
 
 > [!NOTE]
->This *should* update all the necessary files, but it is a good idea to do a quick search through the repository to make sure that all instances of the previous release version have been updated.
+> This *should* update all the necessary files, but it is a good idea to do a quick search through the repository to make sure that all instances of the previous release version have been updated.
 
-### 6. Setup CHANGELOG.md and release-notes
+### 6. Setup CHANGELOG.md and release notes
 
-Add new entries to the `CHANGELOG.md`, and create a new release notes file (e.g., `R26.7-release-notes.md`) in the `release-notes` folder.
+Add a new entry to `docs/CHANGELOG.md`, and create a new release notes file (e.g., `docs/rn/rn27.2.md`) in the `docs/rn` folder.
 
 <br/>
 
@@ -163,7 +166,7 @@ This stage is where the following takes place:
 * Testing all of the above
 * Updating documentation
 
-To [test](NEED-LINK), you'll need to [publish](PublishToUat.md) the current version of the Tingen Web Service to your UAT environment.
+To [test](testing/README.md), you'll need to [publish](PublishToUat.md) the current version of the Tingen Web Service to your UAT environment.
 
 <br/>
 
@@ -192,28 +195,17 @@ flowchart LR
 
 ### Versioning
 
-The Tingen Web Service uses the [Semantic Versioning](https://semver.org/) scheme, with the following format:
+A release is named `RYY.M` (e.g., `R27.1`), and its assembly version uses the format `YY.M.0.0` (e.g., `27.1.0.0`).
 
-`MAJOR.MINOR.PATCH+TYPE-BUILD`
+* `YY` = The year of the release (e.g., `27`)
+* `M` = The release number for that year (e.g., `1`, `2`, `3`...)
+* The last two numbers of the assembly version are `0`.
 
-* `MAJOR` = The year (e.g., `24`)
-* `MINOR` = The month (e.g., `04`)
-* `PATCH` = Digit, incremented by 1 (e.g., `1`, `2`, `3`...)
-* `TYPE` = The type of release
-  * `development`: development versions
-  * `stable`: stable versions
-  * `rc#`: release candidates
-  * `community`: community release
-* `BUILD` = Year/Month/Date in `DDHHMM` format (e.g., `081053`)
+A comment in `src/ProjectInfo.cs` also records the stage of the release (e.g., `// R27.1.0.0-development`).
 
-**Examples:**
+Each build also has a build number in `YYMMDD` format (e.g., `261231`). The service reports the version and build number together, for example `27.1.0.0 (b261231)`.
 
-* Development release: `24.04.0+development-081053`
-* Release candidate: `24.04.0+rc1-081053`
-* Stable release: `24.04.0+stable-081053`
-* Community release: `24.04.0+community-081053`
-
-In general, releases are made available the last weekday of the release month. For example, `R26.6` will be released on June 30, 2026.
+In general, releases are made available the last weekday of the release month.
 
 <br/>
 
@@ -236,19 +228,24 @@ The planning stage is where we determine the scope of the next release. This inc
 Documentation is created/updated in parallel with coding.
 
 * **XML documentation**  
-More information soon.
+XML comments are written in the code as it is written, following the [development guidelines](Guidelines.md#coding-standards).
 
-* **Project Manual**  
-More information soon.
+* **User manual**  
+The Markdown pages in `docs/man/md/` are updated first, and the HTML pages in `docs/man/html/` are generated from them.
+
+* **Development manual**  
+The Markdown pages in `docs/devman/md/` are updated first, and the HTML pages in `docs/devman/html/` are generated from them.
 
 * **API documentation**  
-More information soon.
+The Markdown pages in `docs/api/md/` are updated first, and the HTML pages in `docs/api/html/` are generated from them.
 
 * **Development/miscellaneous documentation**  
 More information soon.
+
+See the [documentation guidelines](Guidelines.md#documentation) for the workflow and the build command.
 
 <br/>
 
 ***
 
-❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../README.md) ❬ [Development manual](README.md) ❬ Development stages
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ [Development resources](../../dev/README.md) ❬ [Development manual](README.md) ❬ Development stages

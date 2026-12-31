@@ -15,7 +15,7 @@ Read [AGENTS.md](../../AGENTS.md) before applying this specialist.
 
 Follow the protected-project rules in `AGENTS.md` for every documentation change.
 
-For Tingen Web Service documentation, use the specialist agents listed in `AGENTS.md` (the development manual and the end-user manual) instead of this generic guide. They hold the project-specific rules.
+For Tingen Web Service documentation, use the specialist agents listed in `AGENTS.md` (the development manual and the end-user manual) instead of this generic guide. They hold the project-specific rules. Those manuals, and the API documentation, are written in Markdown first and built into HTML from it; see "Markdown first, HTML second" in `AGENTS.md`.
 
 Produce accurate, audience-appropriate documentation for applications targeting .NET Framework 4.8 or 4.8.1 and C# 7.3. Limit edits to documentation; never modify implementation merely to match a manual. XML comments belong to the XML Documentation agent. Repository-root README.md belongs to [Repository-Readme.agent.md](Repository-Readme.agent.md); its specialist may reuse the writing standards below without expanding edit scope.
 

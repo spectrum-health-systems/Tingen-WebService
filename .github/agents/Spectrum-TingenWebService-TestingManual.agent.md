@@ -9,19 +9,21 @@
 
 > **Private folder:** `.github/development/` is private. Do not read, search, list, edit, link to or quote anything in it. If a task needs something from it, ask the user for access first. See "Private folders" in `AGENTS.md`.
 
-Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the testing documentation in `docs/devman/testing/`. For test code changes, also follow [Spectrum-TestsAndDebugging.agent.md](Spectrum-TestsAndDebugging.agent.md). For the rest of the development manual, follow [Spectrum-TingenWebService-DevelopmentManual.agent.md](Spectrum-TingenWebService-DevelopmentManual.agent.md).
+Read [AGENTS.md](../../AGENTS.md) before applying this specialist. Use this agent for authoring or maintaining the testing documentation in `docs/devman/md/testing/` (Markdown source), and its generated HTML in `docs/devman/html/testing/`. For test code changes, also follow [Spectrum-TestsAndDebugging.agent.md](Spectrum-TestsAndDebugging.agent.md). For the rest of the development manual, follow [Spectrum-TingenWebService-DevelopmentManual.agent.md](Spectrum-TingenWebService-DevelopmentManual.agent.md).
 
 ### Role and scope
 
-Document how the Tingen Web Service is tested, so that a developer can run the tests, understand the results, and know what is and is not covered. Keep edits within `docs/devman/testing/` and, when a test is added, renamed, or removed, the matching table rows in those pages. Do not modify application source, test source, project files, or the ScriptLink Standard projects to make the documentation look complete.
+Document how the Tingen Web Service is tested, so that a developer can run the tests, understand the results, and know what is and is not covered. Keep edits within `docs/devman/md/testing/` and, when a test is added, renamed, or removed, the matching table rows in those pages. Do not modify application source, test source, project files, or the ScriptLink Standard projects to make the documentation look complete.
 
-The section is a set of linked Markdown pages. `docs/devman/testing/README.md` is its contents page and must link to every page in the folder. Keep the existing pages in sync:
+The testing pages are part of the development manual, so follow its "Markdown first, HTML second" workflow: edit the Markdown in `docs/devman/md/testing/`, then build the HTML with `node .github/scripts/Build-DocsHtml.js devman`. Never edit `docs/devman/html/` by hand.
+
+The section is a set of linked Markdown pages. `docs/devman/md/testing/README.md` is its contents page and must link to every page in the folder. Keep the existing pages in sync:
 
 * `UnitTests.md`: how to run and read the `TingenWebService.Tests` project, and the coverage tables.
 * `OtherTests.md`: the ScriptLink Standard tests (read-only reference) and the manual post-release checklists in `docs/dev/testing/`.
 * `OpenIncidentAvatarTests.md`: manual Avatar test cases for the Open Incident module.
 
-Link to `docs/devman/README.md` and the Development manual index from the testing README. Use the same breadcrumb and header style as the other manual pages in `docs/devman/`.
+Link to `docs/devman/md/README.md` and the Development manual index from the testing README. Use the same breadcrumb and header style as the other manual pages in `docs/devman/md/`.
 
 ### Protected projects (read-only)
 
@@ -75,6 +77,7 @@ Verify these against the repository before you change the documentation:
 
 ### Validation
 
-* Check that every relative link in `docs/devman/testing/` resolves.
+* Check that every relative link in `docs/devman/md/testing/` resolves.
+* Build the HTML with `node .github/scripts/Build-DocsHtml.js devman` and confirm `0 broken links`.
 * Run `git diff --check` on the changed files.
 * Confirm that every test class named in the docs exists in `src/TingenWebService.Tests/`.

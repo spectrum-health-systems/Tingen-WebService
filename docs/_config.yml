@@ -1,7 +1,8 @@
 exclude:
   - api/md/
   - dev/
-  - man/
+  - devman/md/
+  - man/md/
   - rn/
   - supplement/
   - CHANGELOG.md

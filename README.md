@@ -22,7 +22,7 @@
 
 <h4 align="center">
 
-  [Manual](docs/man/README.md)&nbsp;&bull;&nbsp;[API documentation](docs/api/md/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
+   [Manual](docs/man/md/README.md)&nbsp;&bull;&nbsp;[Changelog](docs/CHANGELOG.md)&nbsp;&bull;&nbsp;[Roadmap](docs/ROADMAP.md)&nbsp;&bull;&nbsp;[Known issues](docs/KNOWN-ISSUES.md)
   
 </h4>
 
@@ -59,13 +59,13 @@ The **Tingen Web Service** is one such custom web service which includes various
 
 ## Getting started
 
-You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/README.md).
+You can find all of the information you need to install and use the Tingen Web Service in the Tingen Web Service [manual](docs/man/md/README.md).
 
 ## Documentation
 
-* [Manual](docs/man/README.md) - Installing, configuring, and using the Tingen Web Service
-* [API documentation](docs/api/md/README.md) - Source-level reference for every namespace, also published as [HTML](docs/api/html/index.html) (the default GitHub Pages site)
-* [Development manual](docs/devman/README.md) - Building, testing, and releasing
+* [Manual](docs/man/md/README.md) - Installing, configuring, and using the Tingen Web Service, also published as [HTML](https://spectrum-health-systems.github.io/Tingen-WebService/man/html/index.html)
+* [API documentation](docs/api/md/README.md) - Source-level reference for every namespace, also published as [HTML](https://spectrum-health-systems.github.io/Tingen-WebService/api/html/index.html)
+* [Development manual](docs/devman/md/README.md) - Building, testing, and releasing, also published as [HTML](https://spectrum-health-systems.github.io/Tingen-WebService/devman/html/index.html)
 * [Changelog](docs/CHANGELOG.md) and [release notes](docs/rn/README.md)
 
 ## Support and security
@@ -104,7 +104,7 @@ Copyright &copy; 2026 [A Pretty Cool Program](https://github.com/APrettyCoolProg
 
 <h6 align="center">
 
- [FAQ](docs/FAQ.md)&nbsp;&bull;&nbsp;[Development](docs/devman/README.md)&nbsp;&bull;&nbsp;[Support](docs/SUPPORT.md)&nbsp;&bull;&nbsp;[Notices](docs/NOTICES.md)&nbsp;&bull;&nbsp;[Security](docs/SECURITY.md)&nbsp;&bull;&nbsp;
+ [FAQ](docs/FAQ.md)&nbsp;&bull;&nbsp;[Development](docs/devman/md/README.md)&nbsp;&bull;&nbsp;[API documentation](docs/api/md/README.md)&nbsp;&bull;&nbsp;[Support](docs/SUPPORT.md)&nbsp;&bull;&nbsp;[Notices](docs/NOTICES.md)&nbsp;&bull;&nbsp;[Security](docs/SECURITY.md)&nbsp;&bull;&nbsp;
   
 </h6>
   

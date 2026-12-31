@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuDirectory.cs · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="../../index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../../../index.html">Home</a> &middot; <a href="../../../../man/html/index.html">Manual</a> &middot; <a class="current" href="../../index.html">Development manual</a> &middot; <a href="../../../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="../../index.html">Overview</a></li>
+<li><a href="../../Guidelines.html">Development guidelines</a></li>
+<li><a href="../../PublishToUat.html">Publish to UAT</a></li>
+<li><a href="../../Requirements.html">Development requirements</a></li>
+<li><a href="../../Stages.html">Development stages</a></li>
+<li><details open><summary><span><a href="../index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="../ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="../TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="../Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="../Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="../Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="../Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="../Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="../Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="../Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="../Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="../Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="../Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="../Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="../Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="../Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="../Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="../Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="../Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="../Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="../Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="../Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="../Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="../Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="../Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="../Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details open><summary>Du</summary>
+<ul>
+<li class="current"><a href="DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="../Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="../Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="../Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="../Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary><span><a href="../../testing/index.html">Testing</a></span></summary>
+<ul>
+<li><a href="../../testing/OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="../../testing/OtherTests.html">Other tests</a></li>
+<li><a href="../../testing/UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Diagrams and flowcharts</a> ❬ DuDirectory</p>
+<h1 id="dudirectorycs">DuDirectory.cs</h1>
+<p><code>DuDirectory</code> provides a single helper for ensuring a directory exists. <code>ForceExist()</code> checks with <code>Directory.Exists()</code> and calls <code>Directory.CreateDirectory()</code> only when needed. See <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/src/Du/DuDirectory.cs">DuDirectory.cs</a>.</p>
+<pre class="mermaid">classDiagram
+    class DuDirectory {
+        +ForceExist(string dir)$ void
+    }
+
+    class Directory {
+        +Exists(string path)$ bool
+        +CreateDirectory(string path)$ DirectoryInfo
+    }
+
+    DuDirectory ..&gt; Directory : checks and creates directories</pre>
+<h2 id="notes">Notes</h2>
+<ul>
+<li>The helper delegates directory creation to <code>System.IO.Directory</code>.</li>
+</ul>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="../index.html">Diagrams and flowcharts</a> ❬ DuDirectory</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/src/Du/DuDirectory.cs.md">docs/devman/md/src/Du/DuDirectory.cs.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({ startOnLoad: true, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+</script>
+</body>
+</html>

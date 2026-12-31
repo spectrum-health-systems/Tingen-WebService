@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ User manual
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ User manual
 
 <div align="center">
 
-  <img src="../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <img src="../../../.github/logo/Tingen-WebService-256x173.png" alt="Tingen Web Service">
 
   <h1>User manual</h1>
 
@@ -10,7 +10,9 @@
 
 This manual is for people who use the Tingen Web Service with AvatarNX™, and for the administrators who look after it. It explains what the service does, how to check that it is running, and how to find out what went wrong when something isn't working.
 
-For building, publishing, and code details, see the [development manual](../devman/README.md).
+For building, publishing, and code details, see the [development manual](../../devman/md/README.md).
+
+You can also read this manual as [web pages](https://spectrum-health-systems.github.io/Tingen-WebService/man/html/index.html) on GitHub Pages.
 
 > [!WARNING]
 > The Tingen Web Service is a development release, and it is not intended for use in production environments.
@@ -44,4 +46,4 @@ Read [Troubleshooting.md](Troubleshooting.md) to check the service version, find
 
 ***
 
-❰ [Tingen Web Service](../../README.md) ❬ [Documentation](../README.md) ❬ User manual
+❰ [Tingen Web Service](../../../README.md) ❬ [Documentation](../../README.md) ❬ User manual

@@ -22,17 +22,21 @@ Read this master file first, then the relevant specialist before acting. Special
 | Write tests, diagnose failures, debug | [Spectrum-TestsAndDebugging.agent.md](.github/agents/Spectrum-TestsAndDebugging.agent.md) |
 | Whitespace, formatting and style-only work | [Spectrum-CodeFormatting.agent.md](.github/agents/Spectrum-CodeFormatting.agent.md) |
 | Add or update C# XML comments | [Spectrum-XmlDocumentation.agent.md](.github/agents/Spectrum-XmlDocumentation.agent.md) |
-| Create, review or update the development manual in `docs/devman/` | [Spectrum-TingenWebService-DevelopmentManual.agent.md](.github/agents/Spectrum-TingenWebService-DevelopmentManual.agent.md) |
-| Create, review or update the end-user manual in `docs/man/` | [Spectrum-TingenWebService-Manual.agent.md](.github/agents/Spectrum-TingenWebService-Manual.agent.md) |
-| Create, review or update the testing documentation in `docs/devman/testing/` | [Spectrum-TingenWebService-TestingManual.agent.md](.github/agents/Spectrum-TingenWebService-TestingManual.agent.md) |
+| Create, review or update the development manual in `docs/devman/md/` (Markdown first, then generated HTML in `docs/devman/html/`) | [Spectrum-TingenWebService-DevelopmentManual.agent.md](.github/agents/Spectrum-TingenWebService-DevelopmentManual.agent.md) |
+| Create, review or update the end-user manual in `docs/man/md/` (Markdown first, then generated HTML in `docs/man/html/`) | [Spectrum-TingenWebService-Manual.agent.md](.github/agents/Spectrum-TingenWebService-Manual.agent.md) |
+| Create, review or update the testing documentation in `docs/devman/md/testing/` | [Spectrum-TingenWebService-TestingManual.agent.md](.github/agents/Spectrum-TingenWebService-TestingManual.agent.md) |
 | Technical guides, manuals, non-root READMEs, operational docs | [Spectrum-TechnicalDocumentationAndManuals.agent.md](.github/agents/Spectrum-TechnicalDocumentationAndManuals.agent.md) |
 | Create, review or update the repository-root README.md | [Repository-Readme.agent.md](.github/agents/Repository-Readme.agent.md) |
 | Project structure and runtime diagrams | [Spectrum-ProjectFlowcharts.agent.md](.github/agents/Spectrum-ProjectFlowcharts.agent.md) |
 | Cleanup, technical debt and behavior-preserving modernization | [Spectrum-DotnetJanitor.agent.md](.github/agents/Spectrum-DotnetJanitor.agent.md) |
 | Create, review or update the repository-root CHANGELOG.md | [Repository-Changelog.md](.github/agents/Repository-Changelog.md) |
 | Create, review or update the release notes in `docs/rn/` | [Repository-ReleaseNotes.agent.md](.github/agents/Repository-ReleaseNotes.agent.md) |
-| Create, review or update the API documentation in `docs/api/` (Markdown first, then generated HTML) | [Repository-ApiDocumentation.agent.md](.github/agents/Repository-ApiDocumentation.agent.md) |
+| Create, review or update the API documentation in `docs/api/md/` (Markdown first, then generated HTML in `docs/api/html/`) | [Repository-ApiDocumentation.agent.md](.github/agents/Repository-ApiDocumentation.agent.md) |
 | Generate Git commit messages from staged changes or a description | [GitHub-CommitMessage.md](.github/agents/GitHub-CommitMessage.md) |
+
+### Markdown first, HTML second
+
+The user manual (`docs/man`), development manual (`docs/devman`), and API documentation (`docs/api`) are each published as Markdown and as HTML. The Markdown in `md/` is the single source of truth; the HTML in `html/` is generated from it and is never edited by hand. When updating any of them, edit the Markdown first, then build the HTML from it with `node .github/scripts/Build-DocsHtml.js [man|devman|api]` (no argument builds all three) and confirm `0 broken links`. Commit the Markdown and the regenerated HTML together. `docs/index.html` is the GitHub Pages landing page that links to all three; it changes only when a documentation set is added or removed.
 
 For significant implementation work: plan → code → test → document as needed. Formatting is a separate pass when needed; janitorial work is not an automatic part of every task. Review-only requests never authorize edits. For pasted code edits, return the entire supplied file or the exact supplied selection, preserving its boundaries; if no edits are necessary, say so rather than repeating unchanged code. If a linked file cannot be read, disclose that limitation and work within the clearly authorized scope or request the file.
 

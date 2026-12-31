@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuJson
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuJson
 
 # DuJson.cs
 
-`DuJson` provides file-based JSON serialization helpers. `ExportFile<T>()` serializes an object with `System.Text.Json` and writes it to disk, optionally formatting the output; `ImportFile<T>()` reads a file and deserializes its contents. See [DuJson.cs](../../../../src/Du/DuJson.cs).
+`DuJson` provides file-based JSON serialization helpers. `ExportFile<T>()` serializes an object with `System.Text.Json` and writes it to disk, optionally formatting the output; `ImportFile<T>()` reads a file and deserializes its contents. See [DuJson.cs](../../../../../src/Du/DuJson.cs).
 
 ```mermaid
 classDiagram
@@ -32,4 +32,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuJson
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuJson

@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ Settings
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ Settings
 
 # Settings.cs
 
-`Settings` exposes the project's application-scoped settings through the generated `ApplicationSettingsBase` wrapper. Visual Studio generates this class from [Settings.settings](../../../../src/Properties/Settings.settings); callers read the shared instance through `Default`. The generated implementation is [Settings.Designer.cs](../../../../src/Properties/Settings.Designer.cs).
+`Settings` exposes the project's application-scoped settings through the generated `ApplicationSettingsBase` wrapper. Visual Studio generates this class from [Settings.settings](../../../../../src/Properties/Settings.settings); callers read the shared instance through `Default`. The generated implementation is [Settings.Designer.cs](../../../../../src/Properties/Settings.Designer.cs).
 
 ```mermaid
 classDiagram
@@ -28,4 +28,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ Settings
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ Settings

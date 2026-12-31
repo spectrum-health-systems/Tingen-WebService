@@ -1,4 +1,4 @@
-[Tingen Web Service](../../../README.md) · [Development manual](../../devman/README.md)
+[Tingen Web Service](../../../README.md) · [Development manual](../../devman/md/README.md)
 
 <p align="center"><img src="../../../.github/logo/ApiDocumentation-256x173.png" alt="Tingen Web Service API documentation" width="256"></p>
 
@@ -8,7 +8,7 @@ This is the API reference for the Tingen Web Service (**R27.1**, version `27.1.0
 
 Only a handful of types are `public`. Most of the service is `internal`, so those types are documented as a source-level reference for contributors, not as a supported public surface. Each type is marked **public** or **internal**.
 
-The Markdown pages in `docs/api/md/` are the source of truth. The HTML pages in `docs/api/html/` are generated from them with `node .github/scripts/Build-ApiHtml.js`, so never edit the HTML by hand.
+The Markdown pages in `docs/api/md/` are the source of truth. The HTML pages in `docs/api/html/` are generated from them with `node .github/scripts/Build-DocsHtml.js api`, so never edit the HTML by hand.
 
 Last checked against: R27.1 (`27.1.0.0`), `development` branch.
 
@@ -35,7 +35,7 @@ Last checked against: R27.1 (`27.1.0.0`), `development` branch.
 4. `AvatarScriptParameter.Parse` translates the form ID and dispatches to a module (currently only OpenIncident).
 5. The session is logged and the worker option object is returned to Avatar.
 
-See the [development manual](../../devman/src/README.md) for diagrams and per-file notes.
+See the [development manual](../../devman/md/src/README.md) for diagrams and per-file notes.
 
 ## Conventions
 

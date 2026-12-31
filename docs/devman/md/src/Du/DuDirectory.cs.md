@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuDirectory
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuDirectory
 
 # DuDirectory.cs
 
-`DuDirectory` provides a single helper for ensuring a directory exists. `ForceExist()` checks with `Directory.Exists()` and calls `Directory.CreateDirectory()` only when needed. See [DuDirectory.cs](../../../../src/Du/DuDirectory.cs).
+`DuDirectory` provides a single helper for ensuring a directory exists. `ForceExist()` checks with `Directory.Exists()` and calls `Directory.CreateDirectory()` only when needed. See [DuDirectory.cs](../../../../../src/Du/DuDirectory.cs).
 
 ```mermaid
 classDiagram
@@ -24,4 +24,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../README.md) ❬ [Documentation](../../../README.md) ❬ [Development resources](../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuDirectory
+❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../README.md) ❬ DuDirectory

@@ -1,8 +1,8 @@
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
 
 # Translation.cs
 
-`Translation` exports the form ID mappings as JSON translation files. Its nested [FormId](./FormId.cs.md) class initializes the mapping, and `ExportTranslations()` chooses the corresponding catalog name and writes the mapping with `DuJson`. Both classes are declared in [Translation.cs](../../../../../src/Core/Trove/Translation.cs).
+`Translation` exports the form ID mappings as JSON translation files. Its nested [FormId](./FormId.cs.md) class initializes the mapping, and `ExportTranslations()` chooses the corresponding catalog name and writes the mapping with `DuJson`. Both classes are declared in [Translation.cs](../../../../../../src/Core/Trove/Translation.cs).
 
 ```mermaid
 classDiagram
@@ -32,4 +32,4 @@ classDiagram
 
 ***
 
-❰ [Tingen Web Service](../../../../../README.md) ❬ [Documentation](../../../../README.md) ❬ [Development resources](../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs
+❰ [Tingen Web Service](../../../../../../README.md) ❬ [Documentation](../../../../../README.md) ❬ [Development resources](../../../../../dev/README.md) ❬ [Diagrams and flowcharts](../../README.md) ❬ Translation.cs

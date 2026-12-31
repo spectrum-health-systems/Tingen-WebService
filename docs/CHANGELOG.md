@@ -17,11 +17,14 @@ All notable changes to the Tingen Web Service are documented in this file. The f
 ### Added
 
 - API documentation in Markdown (`docs/api/md`) and HTML (`docs/api/html`), with the HTML generated from the Markdown
-- GitHub Pages landing page (`docs/index.html`) that opens the HTML API documentation
+- HTML versions of the user manual (`docs/man/html`) and development manual (`docs/devman/html`), generated from the Markdown
+- GitHub Pages landing page (`docs/index.html`) that links to the user manual, the API documentation, and the development manual
 
 ### Changed
 
 - Web service version to 27.1.0.0
+- User manual and development manual Markdown moved to `docs/man/md` and `docs/devman/md`
+- Development manual release steps, versioning, and documentation guidelines updated
 
 ### Removed
 

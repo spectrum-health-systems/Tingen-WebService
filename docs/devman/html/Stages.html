@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Development stages · Tingen Web Service Development Manual</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="layout">
+<nav>
+<a class="brand" href="index.html">Tingen Web Service Development Manual</a>
+<div class="sites"><a href="../../index.html">Home</a> &middot; <a href="../../man/html/index.html">Manual</a> &middot; <a class="current" href="index.html">Development manual</a> &middot; <a href="../../api/html/index.html">API documentation</a></div>
+<ul>
+<li><a href="index.html">Overview</a></li>
+<li><a href="Guidelines.html">Development guidelines</a></li>
+<li><a href="PublishToUat.html">Publish to UAT</a></li>
+<li><a href="Requirements.html">Development requirements</a></li>
+<li class="current"><a href="Stages.html">Development stages</a></li>
+<li><details><summary><span><a href="src/index.html">Diagrams and flowcharts</a></span></summary>
+<ul>
+<li><a href="src/ProjectInfo.cs.html">ProjectInfo.cs</a></li>
+<li><a href="src/TingenWebService.cs.html">TingenWebService.cs</a></li>
+<li><details><summary>Core</summary>
+<ul>
+<li><a href="src/Core/AppSetting.cs.html">AppSetting.cs</a></li>
+<li><a href="src/Core/RuntimeSetting.cs.html">RuntimeSetting.cs</a></li>
+<li><details><summary>Avatar</summary>
+<ul>
+<li><a href="src/Core/Avatar/AvatarOptionObject.cs.html">AvatarOptionObject.cs</a></li>
+<li><a href="src/Core/Avatar/AvatarScriptParameter.cs.html">AvatarScriptParameter.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Framework</summary>
+<ul>
+<li><a href="src/Core/Framework/FrameworkSetting.cs.html">FrameworkSetting.cs</a></li>
+<li><a href="src/Core/Framework/FrameworkUtility.cs.html">FrameworkUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Logger</summary>
+<ul>
+<li><a href="src/Core/Logger/LogComponents.cs.html">LogComponents.cs</a></li>
+<li><a href="src/Core/Logger/LogEvent.cs.html">LogEvent.cs</a></li>
+<li><a href="src/Core/Logger/LogUtility.cs.html">LogUtility.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Session</summary>
+<ul>
+<li><a href="src/Core/Session/ModuleSetting.cs.html">ModuleSetting.cs</a></li>
+<li><a href="src/Core/Session/Sess.cs.html">Sess.cs</a></li>
+<li><a href="src/Core/Session/SessUtility.cs.html">SessUtility.cs</a></li>
+<li><a href="src/Core/Session/Tracer.cs.html">Tracer.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Trove</summary>
+<ul>
+<li><a href="src/Core/Trove/Blueprint.cs.html">Blueprint.cs</a></li>
+<li><a href="src/Core/Trove/Catalog.cs.html">Catalog.cs</a></li>
+<li><a href="src/Core/Trove/ErrorMessage.cs.html">ErrorMessage.cs</a></li>
+<li><a href="src/Core/Trove/FormId.cs.html">FormId.cs</a></li>
+<li><a href="src/Core/Trove/Redprint.cs.html">Redprint.cs</a></li>
+<li><a href="src/Core/Trove/RunningLog.cs.html">RunningLog.cs</a></li>
+<li><a href="src/Core/Trove/SysMsg.cs.html">SysMsg.cs</a></li>
+<li><a href="src/Core/Trove/Translation.cs.html">Translation.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Utility</summary>
+<ul>
+<li><a href="src/Core/Utility/AvatarForm.cs.html">AvatarForm.cs</a></li>
+<li><a href="src/Core/Utility/TimeDuration.cs.html">TimeDuration.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Du</summary>
+<ul>
+<li><a href="src/Du/DuDirectory.cs.html">DuDirectory.cs</a></li>
+<li><a href="src/Du/DuFile.cs.html">DuFile.cs</a></li>
+<li><a href="src/Du/DuJson.cs.html">DuJson.cs</a></li>
+</ul>
+</details></li>
+<li><details><summary>Module</summary>
+<ul>
+<li><details><summary>OpenIncident</summary>
+<ul>
+<li><a href="src/Module/OpenIncident/OpenIncidentEvent.cs.html">OpenIncidentEvent.cs</a></li>
+<li><a href="src/Module/OpenIncident/OpenIncidentRequest.cs.html">OpenIncidentRequest.cs</a></li>
+<li><a href="src/Module/OpenIncident/OpenIncidentSetting.cs.html">OpenIncidentSetting.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary>Properties</summary>
+<ul>
+<li><a href="src/Properties/Settings.cs.html">Settings.cs</a></li>
+</ul>
+</details></li>
+</ul>
+</details></li>
+<li><details><summary><span><a href="testing/index.html">Testing</a></span></summary>
+<ul>
+<li><a href="testing/OpenIncidentAvatarTests.html">Open Incident Avatar tests</a></li>
+<li><a href="testing/OtherTests.html">Other tests</a></li>
+<li><a href="testing/UnitTests.html">Unit tests</a></li>
+</ul>
+</details></li>
+</ul>
+</nav>
+<main>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="index.html">Development manual</a> ❬ Development stages</p>
+<div align="center">
+  <img src="assets/Tingen-WebService-256x173.png" alt="Tingen Web Service">
+  <h1>Development stages</h1>
+</div>
+<table>
+<thead><tr><th>CONTENTS</th></tr></thead>
+<tbody>
+<tr><td><a href="#preparation">Preparation</a></td></tr>
+<tr><td><a href="#codingtesting">Coding/Testing</a></td></tr>
+<tr><td><a href="#release">Release</a></td></tr>
+<tr><td><a href="#planning">Planning</a></td></tr>
+<tr><td><a href="#a-word-about-documentation">A word about documentation</a></td></tr>
+</tbody>
+</table>
+<hr>
+<div align="center">
+<p>A Nice Looking Chart</p>
+<pre class="mermaid">flowchart LR
+    %% Components
+    R25.1@{shape: rounded, label: &quot;R25.1&quot;}
+    R25.3@{shape: rounded, label: &quot;R25.3&quot;}
+
+    %% Subgraphs
+    subgraph DevelopmentStages [&quot;R25.2&quot;]
+        direction LR
+        %% Components
+        Preparation@{shape: rounded, label: &quot;Preparation&quot;}
+        Release@{shape: rounded, label: &quot;Release&quot;}
+        Planning@{shape: rounded, label: &quot;Planning&quot;}
+        %% Layout
+        Preparation:::R3_ --&gt; CodeTestingStages:::E1_
+        CodeTestingStages:::E1_ --Testing\nSuccessful --&gt; Release:::P3_
+        CodeTestingStages:::E1_ --&gt; Planning:::R3_
+        subgraph CodeTestingStages [&quot; &quot;]
+            direction LR
+            %% Components
+            Coding@{shape: rounded, label: &quot;Coding&quot;}
+            Testing@{shape: rounded, label: &quot;Testing&quot;}
+            %% Layout
+            Testing:::G7_ --&gt; Coding:::U7_
+            Coding:::U7_ --&gt; Testing:::G7_
+        end
+
+    end
+
+    %% Layout
+    R25.1:::B0_ --&gt; DevelopmentStages --&gt; R25.3:::B0_
+    %% Styles
+    classDef Hidden display: none;
+    classDef B0_ stroke:#FFFFFF,stroke-width:3px,fill:#000000,color:#FFFFFF
+    classDef E1_ stroke:#fdf2e9,stroke-width:2px,fill:#f8c471,color:#784212  
+    classDef G7_ stroke:#145a32,stroke-width:3px,fill:#52be80,color:#e9f7ef
+    classDef P3_ stroke:#f5eef8,stroke-width:3px,fill:#884ea0,color:#f5eef8
+    classDef R3_ stroke:#f9ebea,stroke-width:3px,fill:#A93226,color:#f9ebea
+    classDef U7_ stroke:#154360,stroke-width:3px,fill:#5499c7,color:#eaf2f8
+    linkStyle 3 stroke:#000000,stroke-width:1px,color:red;
+    linkStyle 4 stroke:#000000,stroke-width:1px,color:red;</pre>
+</div>
+<h2 id="preparation">Preparation</h2>
+<p>There are a few things we need to do before starting on a new release.</p>
+<p>For these examples, imagine that the current release is <code>R27.1</code> and we are preparing for the next release, <code>R27.2</code>.</p>
+<h3 id="1-archive-the-current-release">1. Archive the current release</h3>
+<p>Create a new repository branch for the current release (e.g., <code>R27.1</code>).</p>
+<h3 id="2-update-the-projectinfocs-file">2. Update the <code>ProjectInfo.cs</code> file</h3>
+<p>Update this line in <code>src/ProjectInfo.cs</code> to reflect the new release version (e.g., <code>R27.2</code>):</p>
+<pre><code class="language-csharp">// R27.2.0.0-development</code></pre>
+<h3 id="3-update-the-assemblyinfocs-file">3. Update the <code>AssemblyInfo.cs</code> file</h3>
+<p>Update these lines in <code>src/Properties/AssemblyInfo.cs</code> to reflect the new release version (e.g., <code>R27.2</code>):</p>
+<pre><code class="language-csharp">[assembly: AssemblyVersion(&quot;27.2.0.0&quot;)]
+[assembly: AssemblyFileVersion(&quot;27.2.0.0&quot;)]</code></pre>
+<h3 id="4-update-the-build-setting">4. Update the <code>Build</code> setting</h3>
+<p><strong>Right-click</strong> the <code>TingenWebService</code> project in the Solution Explorer, select <strong>Properties</strong>, and open the <strong>Settings</strong> tab.</p>
+<p>Modify the <code>Build</code> value to reflect the current date in <code>YYMMDD</code> format (e.g., <code>270129</code>). This updates <code>src/Properties/Settings.settings</code> and <code>src/Properties/Settings.Designer.cs</code>.</p>
+<p>Then make sure the <code>Build</code> value in <code>src/Web.config</code> is the same. The value in <code>Web.config</code> is the one the service uses when it runs, so it must match.</p>
+<h3 id="5-update-repository-files">5. Update repository files</h3>
+<blockquote class="alert alert-important">
+<p class="alert-title">Important</p>
+<p>The following documentation is considered to be &quot;living documentation&quot;, and therefore does not display the current release version. These files do not need to be updated:</p>
+<ul>
+<li>User manual</li>
+<li>Development manual</li>
+<li>API documentation</li>
+<li>Development documentation</li>
+</ul>
+</blockquote>
+<p>Throughout the repository, there will be various files that display the current release version. These files need to be updated to reflect the new release version (e.g., <code>R27.2</code>).</p>
+<p>This is what the badge in the <code>README.md</code> file looks like, and should be changed to:</p>
+<pre><code class="language-markdown">![RELEASE](https://img.shields.io/badge/release-27.2-teal)</code></pre>
+<blockquote class="alert alert-note">
+<p class="alert-title">Note</p>
+<p>This <em>should</em> update all the necessary files, but it is a good idea to do a quick search through the repository to make sure that all instances of the previous release version have been updated.</p>
+</blockquote>
+<h3 id="6-setup-changelogmd-and-release-notes">6. Setup CHANGELOG.md and release notes</h3>
+<p>Add a new entry to <code>docs/CHANGELOG.md</code>, and create a new release notes file (e.g., <code>docs/rn/rn27.2.md</code>) in the <code>docs/rn</code> folder.</p>
+<br/>
+<hr>
+<h2 id="codingtesting">Coding/Testing</h2>
+<div align="center">
+<pre class="mermaid">flowchart LR
+  %% Components
+  Coding@{shape: rounded, label: &quot;Coding&quot;}
+  DeployToUat@{shape: rounded, label: &quot;Publish To UAT&quot;}
+  Testing@{shape: rounded, label: &quot;Testing&quot;}
+  %% Layout
+  Coding:::U3_ --&gt; DeployToUat:::E3_ --&gt; Testing:::U3_ --&gt; Coding:::U3_
+  %% Styles
+  classDef Hidden display: none;
+  classDef E3_ stroke:#fdf2e9,stroke-width:3px,fill:#ca6f1e,color:#fdf2e9
+  classDef G3_ stroke:#e9f7ef,stroke-width:3px,fill:#1d8348,color:#e9f7ef
+  classDef U3_ stroke:#eaf2f8,stroke-width:3px,fill:#2471a3,color:#eaf2f8</pre>
+</div>
+<p>The <strong>Coding</strong> and <strong>Testing</strong> stages smooshed together because they are closely intertwined and often happen in parallel.</p>
+<p>For example, when implementing new functionality, testing is done in parallel to ensure the new code works as expected.</p>
+<p>Similarly, when fixing bugs, testing is done in parallel to verify that the bug is fixed and that no new issues are introduced.</p>
+<p>This stage is where the following takes place:</p>
+<ul>
+<li>Implementing new functionality</li>
+<li>Updating existing functionality</li>
+<li>Fixing issues</li>
+<li>Refactors</li>
+<li>Testing all of the above</li>
+<li>Updating documentation</li>
+</ul>
+<p>To <a href="testing/index.html">test</a>, you'll need to <a href="PublishToUat.html">publish</a> the current version of the Tingen Web Service to your UAT environment.</p>
+<br/>
+<hr>
+<h2 id="release">Release</h2>
+<p>New versions of the Tingen Web Service are called <strong>Releases</strong>, and follow this pattern:</p>
+<div align="center">
+<pre class="mermaid">flowchart LR
+    %% Components
+    R26.1@{shape: rounded, label: &quot;R26.1&quot;}
+    R26.2@{shape: rounded, label: &quot;R26.2&quot;}
+    R26.3@{shape: rounded, label: &quot;R26.3&quot;}
+    %% Layout
+    R26.1:::U2_ --&gt; R26.2:::U2_ --&gt; R26.3:::U2_ -.-&gt; HiddenA:::Hidden
+    %% Styles
+    classDef Hidden display: none;
+    classDef U2_ stroke:#eaf2f8,stroke-width:2px,fill:#5499c7,color:#eaf2f8</pre>
+</div>
+<h3 id="versioning">Versioning</h3>
+<p>A release is named <code>RYY.M</code> (e.g., <code>R27.1</code>), and its assembly version uses the format <code>YY.M.0.0</code> (e.g., <code>27.1.0.0</code>).</p>
+<ul>
+<li><code>YY</code> = The year of the release (e.g., <code>27</code>)</li>
+<li><code>M</code> = The release number for that year (e.g., <code>1</code>, <code>2</code>, <code>3</code>...)</li>
+<li>The last two numbers of the assembly version are <code>0</code>.</li>
+</ul>
+<p>A comment in <code>src/ProjectInfo.cs</code> also records the stage of the release (e.g., <code>// R27.1.0.0-development</code>).</p>
+<p>Each build also has a build number in <code>YYMMDD</code> format (e.g., <code>261231</code>). The service reports the version and build number together, for example <code>27.1.0.0 (b261231)</code>.</p>
+<p>In general, releases are made available the last weekday of the release month.</p>
+<br/>
+<hr>
+<h2 id="planning">Planning</h2>
+<p>The planning stage is where we determine the scope of the next release. This includes:</p>
+<ul>
+<li>What new functionality will be implemented</li>
+<li>What existing functionality will be updated</li>
+<li>What issues need to be fixed</li>
+</ul>
+<br/>
+<hr>
+<h2 id="a-word-about-documentation">A word about documentation</h2>
+<p>Documentation is created/updated in parallel with coding.</p>
+<ul>
+<li><strong>XML documentation</strong></li>
+</ul>
+<p>XML comments are written in the code as it is written, following the <a href="Guidelines.html#coding-standards">development guidelines</a>.</p>
+<ul>
+<li><strong>User manual</strong></li>
+</ul>
+<p>The Markdown pages in <code>docs/man/md/</code> are updated first, and the HTML pages in <code>docs/man/html/</code> are generated from them.</p>
+<ul>
+<li><strong>Development manual</strong></li>
+</ul>
+<p>The Markdown pages in <code>docs/devman/md/</code> are updated first, and the HTML pages in <code>docs/devman/html/</code> are generated from them.</p>
+<ul>
+<li><strong>API documentation</strong></li>
+</ul>
+<p>The Markdown pages in <code>docs/api/md/</code> are updated first, and the HTML pages in <code>docs/api/html/</code> are generated from them.</p>
+<ul>
+<li><strong>Development/miscellaneous documentation</strong></li>
+</ul>
+<p>More information soon.</p>
+<p>See the <a href="Guidelines.html#documentation">documentation guidelines</a> for the workflow and the build command.</p>
+<br/>
+<hr>
+<p>❰ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/README.md">Tingen Web Service</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/README.md">Documentation</a> ❬ <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/dev/README.md">Development resources</a> ❬ <a href="index.html">Development manual</a> ❬ Development stages</p>
+<footer>Generated from <a href="https://github.com/spectrum-health-systems/Tingen-WebService/blob/development/docs/devman/md/Stages.md">docs/devman/md/Stages.md</a>. Do not edit this page; edit the Markdown and run <code>node .github/scripts/Build-DocsHtml.js devman</code>.</footer>
+</main>
+</div>
+<script type="module">
+import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+mermaid.initialize({ startOnLoad: true, theme: window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "default" });
+</script>
+</body>
+</html>
